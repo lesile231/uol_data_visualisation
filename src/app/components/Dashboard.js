@@ -2,8 +2,10 @@
 
 import { useState, useEffect } from 'react';
 import ScatterPlot from './ScatterPlot';
+import BoxPlot from './BoxPlot';
 import Statistics from './Statistics';
 import DonutChart from './DonutChart';
+import HorizontalBarChart from './HorizontalBarChart';
 
 export default function Dashboard() {
   const [data, setData] = useState([]);
@@ -59,19 +61,21 @@ export default function Dashboard() {
 
         {/* Visualizations */}
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 mb-8">
-          {/* Scatter Plot: Price vs Sales */}
+          {/* Box Plot: Price vs Sales */}
           <div className="bg-white border border-gray-300 p-8">
             <h2 className="text-lg font-serif font-semibold text-gray-900 mb-6 tracking-tight">
-              Figure 1. Price vs Books Sold
+              Figure 1. Sales Distribution by Price Range
             </h2>
-            <ScatterPlot 
+            <BoxPlot 
               data={data}
               xKey="avg_price"
               yKey="books_sold"
-              xLabel="Average Price ($)"
+              xLabel="Price Range ($)"
               yLabel="Books Sold"
-              color="#3b82f6"
             />
+            <p className="text-xs text-gray-600 mt-3 italic">
+              Note: Similar median values across price ranges indicate price has minimal impact on sales
+            </p>
           </div>
 
           {/* Scatter Plot: Pages vs Sales */}
@@ -99,11 +103,12 @@ export default function Dashboard() {
             labelKey="price_range"
           />
           
-          <DonutChart 
+          <HorizontalBarChart 
             data={pageRangeSales}
-            title="Figure 4. Sales Distribution by Page Count"
+            title="Figure 4. Sales Volume by Page Count"
             valueKey="total_sold"
             labelKey="page_range"
+            color="#10b981"
           />
         </div>
 
