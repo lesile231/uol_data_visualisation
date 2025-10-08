@@ -1,0 +1,32 @@
+[
+  {
+    "status_id": 1,
+    "status_value": "Order Received",
+    "order_count": 7547
+  },
+  {
+    "status_id": 2,
+    "status_value": "Pending Delivery",
+    "order_count": 6800
+  },
+  {
+    "status_id": 3,
+    "status_value": "Delivery In Progress",
+    "order_count": 4000
+  },
+  {
+    "status_id": 4,
+    "status_value": "Delivered",
+    "order_count": 3500
+  },
+  {
+    "status_id": 5,
+    "status_value": "Cancelled",
+    "order_count": 300
+  },
+  {
+    "status_id": 6,
+    "status_value": "Returned",
+    "order_count": 200
+  }
+]

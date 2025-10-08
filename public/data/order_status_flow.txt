@@ -1,0 +1,29 @@
+from_status	to_status	flow_count
+Order Received	Pending Delivery	5072
+Pending Delivery	Delivery In Progress	2220
+Pending Delivery	Delivered	1334
+Order Received	Delivery In Progress	1262
+Delivery In Progress	Delivered	1237
+Pending Delivery	Order Received	840
+Delivery In Progress	Pending Delivery	705
+Delivered	Delivered	421
+Order Received	Delivered	413
+Delivery In Progress	Delivery In Progress	311
+Order Received	Cancelled	207
+Delivered	Delivery In Progress	190
+Delivered	Pending Delivery	159
+Delivered	Returned	134
+Delivery In Progress	Cancelled	64
+Returned	Delivered	52
+Cancelled	Delivered	43
+Delivery In Progress	Returned	36
+Delivered	Cancelled	29
+Pending Delivery	Returned	19
+Delivery In Progress	Order Received	17
+Cancelled	Delivery In Progress	11
+Returned	Delivery In Progress	6
+Order Received	Returned	6
+Delivered	Order Received	5
+Returned	Returned	3
+Returned	Pending Delivery	2
+Cancelled	Returned	2

@@ -1,0 +1,6 @@
+page_range	book_count	total_sold	avg_pages
+Under 100 pages	737	1359	46
+100-200 pages	1302	2374	159
+200-300 pages	1816	3300	248
+300-500 pages	2649	4929	380
+Over 500 pages	1200	2181	734

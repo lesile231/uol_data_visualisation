@@ -1,0 +1,142 @@
+[
+  {
+    "from_status": "Order Received",
+    "to_status": "Pending Delivery",
+    "flow_count": 5072
+  },
+  {
+    "from_status": "Pending Delivery",
+    "to_status": "Delivery In Progress",
+    "flow_count": 2220
+  },
+  {
+    "from_status": "Pending Delivery",
+    "to_status": "Delivered",
+    "flow_count": 1334
+  },
+  {
+    "from_status": "Order Received",
+    "to_status": "Delivery In Progress",
+    "flow_count": 1262
+  },
+  {
+    "from_status": "Delivery In Progress",
+    "to_status": "Delivered",
+    "flow_count": 1237
+  },
+  {
+    "from_status": "Pending Delivery",
+    "to_status": "Order Received",
+    "flow_count": 840
+  },
+  {
+    "from_status": "Delivery In Progress",
+    "to_status": "Pending Delivery",
+    "flow_count": 705
+  },
+  {
+    "from_status": "Delivered",
+    "to_status": "Delivered",
+    "flow_count": 421
+  },
+  {
+    "from_status": "Order Received",
+    "to_status": "Delivered",
+    "flow_count": 413
+  },
+  {
+    "from_status": "Delivery In Progress",
+    "to_status": "Delivery In Progress",
+    "flow_count": 311
+  },
+  {
+    "from_status": "Order Received",
+    "to_status": "Cancelled",
+    "flow_count": 207
+  },
+  {
+    "from_status": "Delivered",
+    "to_status": "Delivery In Progress",
+    "flow_count": 190
+  },
+  {
+    "from_status": "Delivered",
+    "to_status": "Pending Delivery",
+    "flow_count": 159
+  },
+  {
+    "from_status": "Delivered",
+    "to_status": "Returned",
+    "flow_count": 134
+  },
+  {
+    "from_status": "Delivery In Progress",
+    "to_status": "Cancelled",
+    "flow_count": 64
+  },
+  {
+    "from_status": "Returned",
+    "to_status": "Delivered",
+    "flow_count": 52
+  },
+  {
+    "from_status": "Cancelled",
+    "to_status": "Delivered",
+    "flow_count": 43
+  },
+  {
+    "from_status": "Delivery In Progress",
+    "to_status": "Returned",
+    "flow_count": 36
+  },
+  {
+    "from_status": "Delivered",
+    "to_status": "Cancelled",
+    "flow_count": 29
+  },
+  {
+    "from_status": "Pending Delivery",
+    "to_status": "Returned",
+    "flow_count": 19
+  },
+  {
+    "from_status": "Delivery In Progress",
+    "to_status": "Order Received",
+    "flow_count": 17
+  },
+  {
+    "from_status": "Cancelled",
+    "to_status": "Delivery In Progress",
+    "flow_count": 11
+  },
+  {
+    "from_status": "Returned",
+    "to_status": "Delivery In Progress",
+    "flow_count": 6
+  },
+  {
+    "from_status": "Order Received",
+    "to_status": "Returned",
+    "flow_count": 6
+  },
+  {
+    "from_status": "Delivered",
+    "to_status": "Order Received",
+    "flow_count": 5
+  },
+  {
+    "from_status": "Returned",
+    "to_status": "Returned",
+    "flow_count": 3
+  },
+  {
+    "from_status": "Returned",
+    "to_status": "Pending Delivery",
+    "flow_count": 2
+  },
+  {
+    "from_status": "Cancelled",
+    "to_status": "Returned",
+    "flow_count": 2
+  }
+]

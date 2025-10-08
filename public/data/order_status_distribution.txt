@@ -1,0 +1,7 @@
+status_value	order_count	percentage
+Order Received	7547	100.00
+Pending Delivery	6800	90.10
+Delivery In Progress	3466	45.93
+Delivered	2963	39.26
+Cancelled	300	3.98
+Returned	194	2.57

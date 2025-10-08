@@ -1,0 +1,7 @@
+status_value	order_count
+Delivered	2562
+Pending Delivery	2387
+Delivery In Progress	1630
+Order Received	587
+Cancelled	244
+Returned	137

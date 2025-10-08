@@ -1,0 +1,11 @@
+title	books_sold	avg_price	total_revenue
+The Village of Stepanchikovo	11	6.690000	73.61
+Memoirs of a Geisha	8	9.780000	78.21
+Unpainted to the Last: "Moby Dick" and Twentieth-century American Art	8	9.400000	75.20
+Secrets of San Francisco: A 1920s Sourcebook for the City by the Bay (Call of Cthulhu RPG)	7	5.880000	41.14
+Last Bite	7	10.790000	75.55
+Mansfield Park	7	8.730000	61.12
+The 6th Target (Women's Murder Club  #6)	7	16.720000	117.06
+Queen of Babble (Queen of Babble  #1)	7	13.230000	92.62
+Dirty White Boys	7	12.550000	87.83
+Shadows and Wind: A View of Modern Vietnam	7	7.660000	53.60

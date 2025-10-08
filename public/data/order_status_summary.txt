@@ -1,0 +1,7 @@
+status_id	status_value	order_count
+1	Order Received	7547
+2	Pending Delivery	6800
+3	Delivery In Progress	4000
+4	Delivered	3500
+5	Cancelled	300
+6	Returned	200

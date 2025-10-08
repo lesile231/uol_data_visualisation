@@ -1,0 +1,38 @@
+[
+  {
+    "status_value": "Order Received",
+    "total_orders": 7547,
+    "total_items": 30786,
+    "total_revenue": 309227.19
+  },
+  {
+    "status_value": "Pending Delivery",
+    "total_orders": 6800,
+    "total_items": 27762,
+    "total_revenue": 278724.21
+  },
+  {
+    "status_value": "Delivery In Progress",
+    "total_orders": 3466,
+    "total_items": 16345,
+    "total_revenue": 164233.0
+  },
+  {
+    "status_value": "Delivered",
+    "total_orders": 2963,
+    "total_items": 14143,
+    "total_revenue": 141825.78
+  },
+  {
+    "status_value": "Cancelled",
+    "total_orders": 300,
+    "total_items": 1204,
+    "total_revenue": 11955.54
+  },
+  {
+    "status_value": "Returned",
+    "total_orders": 194,
+    "total_items": 793,
+    "total_revenue": 7880.26
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "title": "The Village of Stepanchikovo",
+    "books_sold": 11,
+    "avg_price": 6.69,
+    "total_revenue": 73.61
+  },
+  {
+    "title": "Memoirs of a Geisha",
+    "books_sold": 8,
+    "avg_price": 9.78,
+    "total_revenue": 78.21
+  },
+  {
+    "title": "Unpainted to the Last: \"Moby Dick\" and Twentieth-century American Art",
+    "books_sold": 8,
+    "avg_price": 9.4,
+    "total_revenue": 75.2
+  },
+  {
+    "title": "Secrets of San Francisco: A 1920s Sourcebook for the City by the Bay (Call of Cthulhu RPG)",
+    "books_sold": 7,
+    "avg_price": 5.88,
+    "total_revenue": 41.14
+  },
+  {
+    "title": "Last Bite",
+    "books_sold": 7,
+    "avg_price": 10.79,
+    "total_revenue": 75.55
+  },
+  {
+    "title": "Mansfield Park",
+    "books_sold": 7,
+    "avg_price": 8.73,
+    "total_revenue": 61.12
+  },
+  {
+    "title": "The 6th Target (Women's Murder Club  #6)",
+    "books_sold": 7,
+    "avg_price": 16.72,
+    "total_revenue": 117.06
+  },
+  {
+    "title": "Queen of Babble (Queen of Babble  #1)",
+    "books_sold": 7,
+    "avg_price": 13.23,
+    "total_revenue": 92.62
+  },
+  {
+    "title": "Dirty White Boys",
+    "books_sold": 7,
+    "avg_price": 12.55,
+    "total_revenue": 87.83
+  },
+  {
+    "title": "Shadows and Wind: A View of Modern Vietnam",
+    "books_sold": 7,
+    "avg_price": 7.66,
+    "total_revenue": 53.6
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "status_value": "Order Received",
+    "order_count": 7547,
+    "percentage": 100.0
+  },
+  {
+    "status_value": "Pending Delivery",
+    "order_count": 6800,
+    "percentage": 90.1
+  },
+  {
+    "status_value": "Delivery In Progress",
+    "order_count": 3466,
+    "percentage": 45.93
+  },
+  {
+    "status_value": "Delivered",
+    "order_count": 2963,
+    "percentage": 39.26
+  },
+  {
+    "status_value": "Cancelled",
+    "order_count": 300,
+    "percentage": 3.98
+  },
+  {
+    "status_value": "Returned",
+    "order_count": 194,
+    "percentage": 2.57
+  }
+]

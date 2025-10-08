@@ -1,0 +1,7 @@
+status_value	total_orders	total_items	total_revenue
+Order Received	7547	30786	309227.19
+Pending Delivery	6800	27762	278724.21
+Delivery In Progress	3466	16345	164233.00
+Delivered	2963	14143	141825.78
+Cancelled	300	1204	11955.54
+Returned	194	793	7880.26
