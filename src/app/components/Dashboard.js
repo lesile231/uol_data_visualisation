@@ -77,7 +77,7 @@ export default function Dashboard() {
         {/* Academic Header */}
         <div className="border-b-2 border-gray-800 pb-6 mb-12">
           <h1 className="text-4xl font-serif font-bold text-center mb-3 text-gray-900">
-            Book Sales Data Visualization Analysis
+            Book Sales Data Visualisation Analysis
           </h1>
           <p className="text-center text-gray-600 text-sm font-serif">
             A Comprehensive Study of Sales Patterns, Trends, and Geographic Distribution
