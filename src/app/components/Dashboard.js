@@ -230,10 +230,10 @@ export default function Dashboard() {
                 <strong>3. Strategic Pricing Trumps Physical Attributes:</strong> The stark contrast between price sensitivity 
                 and page count neutrality reveals that pricing strategy is the primary controllable factor affecting sales 
                 performance. With a 28% sales advantage for medium-priced books over high-priced ones (1.61 vs 1.26 copies 
-                per title), optimizing price points within the $10-$15 range should be prioritized over concerns about book 
+                per title), optimising price points within the $10-$15 range should be prioritised over concerns about book 
                 length. This insight is critical for publishers and retailers: focus resources on competitive pricing strategies 
                 rather than adjusting book length to influence sales, as the latter shows no measurable impact on customer 
-                purchasing behavior.
+                purchasing behaviour.
               </p>
             </div>
           </div>
