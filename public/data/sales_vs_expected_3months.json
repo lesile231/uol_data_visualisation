@@ -1,0 +1,23 @@
+[
+  {
+    "month": "July 2025",
+    "actualSales": 218,
+    "expectedSales": 338,
+    "actualRevenue": 2151.67,
+    "expectedRevenue": 3504.87
+  },
+  {
+    "month": "August 2025",
+    "actualSales": 363,
+    "expectedSales": 342,
+    "actualRevenue": 3557.35,
+    "expectedRevenue": 3671.44
+  },
+  {
+    "month": "September 2025",
+    "actualSales": 150,
+    "expectedSales": 322,
+    "actualRevenue": 1555.91,
+    "expectedRevenue": 3215.31
+  }
+]

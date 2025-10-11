@@ -1,32 +1,10 @@
 [
-  {
-    "page_range": "Under 100 pages",
-    "book_count": 737,
-    "total_sold": 1359,
-    "avg_pages": 46
-  },
-  {
-    "page_range": "100-200 pages",
-    "book_count": 1302,
-    "total_sold": 2374,
-    "avg_pages": 159
-  },
-  {
-    "page_range": "200-300 pages",
-    "book_count": 1816,
-    "total_sold": 3300,
-    "avg_pages": 248
-  },
-  {
-    "page_range": "300-500 pages",
-    "book_count": 2649,
-    "total_sold": 4929,
-    "avg_pages": 380
-  },
-  {
-    "page_range": "Over 500 pages",
-    "book_count": 1200,
-    "total_sold": 2181,
-    "avg_pages": 734
-  }
+  {"page_range": "Unknown", "books_sold": 75, "avg_price": 10.96},
+  {"page_range": "0-99", "books_sold": 963, "avg_price": 10.32},
+  {"page_range": "100-199", "books_sold": 1822, "avg_price": 10.08},
+  {"page_range": "200-299", "books_sold": 2577, "avg_price": 9.96},
+  {"page_range": "300-399", "books_sold": 2332, "avg_price": 10.06},
+  {"page_range": "400-499", "books_sold": 1412, "avg_price": 10.05},
+  {"page_range": "500-599", "books_sold": 653, "avg_price": 10.05},
+  {"page_range": "600+", "books_sold": 1038, "avg_price": 9.89}
 ]

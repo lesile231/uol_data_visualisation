@@ -1,0 +1,252 @@
+[
+  {
+    "country_name": "China",
+    "language_code": "eng",
+    "total_books_sold": 9620
+  },
+  {
+    "country_name": "China",
+    "language_code": "en-US",
+    "total_books_sold": 1592
+  },
+  {
+    "country_name": "China",
+    "language_code": "en-GB",
+    "total_books_sold": 243
+  },
+  {
+    "country_name": "China",
+    "language_code": "spa",
+    "total_books_sold": 238
+  },
+  {
+    "country_name": "China",
+    "language_code": "fre",
+    "total_books_sold": 144
+  },
+  {
+    "country_name": "Indonesia",
+    "language_code": "eng",
+    "total_books_sold": 7286
+  },
+  {
+    "country_name": "Indonesia",
+    "language_code": "en-US",
+    "total_books_sold": 1161
+  },
+  {
+    "country_name": "Indonesia",
+    "language_code": "spa",
+    "total_books_sold": 170
+  },
+  {
+    "country_name": "Indonesia",
+    "language_code": "en-GB",
+    "total_books_sold": 160
+  },
+  {
+    "country_name": "Indonesia",
+    "language_code": "fre",
+    "total_books_sold": 145
+  },
+  {
+    "country_name": "Russia",
+    "language_code": "eng",
+    "total_books_sold": 3503
+  },
+  {
+    "country_name": "Russia",
+    "language_code": "en-US",
+    "total_books_sold": 542
+  },
+  {
+    "country_name": "Russia",
+    "language_code": "spa",
+    "total_books_sold": 97
+  },
+  {
+    "country_name": "Russia",
+    "language_code": "en-GB",
+    "total_books_sold": 86
+  },
+  {
+    "country_name": "Russia",
+    "language_code": "fre",
+    "total_books_sold": 62
+  },
+  {
+    "country_name": "Philippines",
+    "language_code": "eng",
+    "total_books_sold": 2303
+  },
+  {
+    "country_name": "Philippines",
+    "language_code": "en-US",
+    "total_books_sold": 374
+  },
+  {
+    "country_name": "Philippines",
+    "language_code": "spa",
+    "total_books_sold": 61
+  },
+  {
+    "country_name": "Philippines",
+    "language_code": "en-GB",
+    "total_books_sold": 48
+  },
+  {
+    "country_name": "Philippines",
+    "language_code": "fre",
+    "total_books_sold": 40
+  },
+  {
+    "country_name": "Brazil",
+    "language_code": "eng",
+    "total_books_sold": 2279
+  },
+  {
+    "country_name": "Brazil",
+    "language_code": "en-US",
+    "total_books_sold": 364
+  },
+  {
+    "country_name": "Brazil",
+    "language_code": "en-GB",
+    "total_books_sold": 66
+  },
+  {
+    "country_name": "Brazil",
+    "language_code": "spa",
+    "total_books_sold": 66
+  },
+  {
+    "country_name": "Brazil",
+    "language_code": "fre",
+    "total_books_sold": 36
+  },
+  {
+    "country_name": "Poland",
+    "language_code": "eng",
+    "total_books_sold": 2256
+  },
+  {
+    "country_name": "Poland",
+    "language_code": "en-US",
+    "total_books_sold": 327
+  },
+  {
+    "country_name": "Poland",
+    "language_code": "en-GB",
+    "total_books_sold": 66
+  },
+  {
+    "country_name": "Poland",
+    "language_code": "spa",
+    "total_books_sold": 61
+  },
+  {
+    "country_name": "Poland",
+    "language_code": "fre",
+    "total_books_sold": 38
+  },
+  {
+    "country_name": "France",
+    "language_code": "eng",
+    "total_books_sold": 1981
+  },
+  {
+    "country_name": "France",
+    "language_code": "en-US",
+    "total_books_sold": 335
+  },
+  {
+    "country_name": "France",
+    "language_code": "en-GB",
+    "total_books_sold": 42
+  },
+  {
+    "country_name": "France",
+    "language_code": "spa",
+    "total_books_sold": 39
+  },
+  {
+    "country_name": "France",
+    "language_code": "fre",
+    "total_books_sold": 35
+  },
+  {
+    "country_name": "United States of America",
+    "language_code": "eng",
+    "total_books_sold": 1960
+  },
+  {
+    "country_name": "United States of America",
+    "language_code": "en-US",
+    "total_books_sold": 337
+  },
+  {
+    "country_name": "United States of America",
+    "language_code": "en-GB",
+    "total_books_sold": 43
+  },
+  {
+    "country_name": "United States of America",
+    "language_code": "spa",
+    "total_books_sold": 38
+  },
+  {
+    "country_name": "United States of America",
+    "language_code": "ger",
+    "total_books_sold": 24
+  },
+  {
+    "country_name": "Portugal",
+    "language_code": "eng",
+    "total_books_sold": 1906
+  },
+  {
+    "country_name": "Portugal",
+    "language_code": "en-US",
+    "total_books_sold": 304
+  },
+  {
+    "country_name": "Portugal",
+    "language_code": "en-GB",
+    "total_books_sold": 57
+  },
+  {
+    "country_name": "Portugal",
+    "language_code": "spa",
+    "total_books_sold": 42
+  },
+  {
+    "country_name": "Portugal",
+    "language_code": "ger",
+    "total_books_sold": 24
+  },
+  {
+    "country_name": "Sweden",
+    "language_code": "eng",
+    "total_books_sold": 1551
+  },
+  {
+    "country_name": "Sweden",
+    "language_code": "en-US",
+    "total_books_sold": 281
+  },
+  {
+    "country_name": "Sweden",
+    "language_code": "en-GB",
+    "total_books_sold": 33
+  },
+  {
+    "country_name": "Sweden",
+    "language_code": "spa",
+    "total_books_sold": 30
+  },
+  {
+    "country_name": "Sweden",
+    "language_code": "fre",
+    "total_books_sold": 21
+  }
+]

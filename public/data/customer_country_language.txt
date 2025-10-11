@@ -1,0 +1,935 @@
+country_name	language_code	num_books	total_books_sold	avg_books_sold_per_title
+Afghanistan	eng	339	343	1.0117994100295
+Afghanistan	en-US	34	34	1
+Afghanistan	spa	12	12	1
+Afghanistan	fre	9	10	1.11111111111111
+Afghanistan	en-GB	7	7	1
+Afghanistan	ger	3	3	1
+Afghanistan	grc	1	1	1
+Afghanistan	mul	1	1	1
+Albania	eng	121	122	1.00826446280992
+Albania	en-US	21	21	1
+Albania	fre	5	5	1
+Albania	ger	3	3	1
+Albania	spa	3	3	1
+Albania	en-GB	3	3	1
+Albania	jpn	1	1	1
+Argentina	eng	365	372	1.01917808219178
+Argentina	en-US	58	59	1.01724137931034
+Argentina	spa	10	10	1
+Argentina	fre	8	8	1
+Argentina	ger	6	6	1
+Argentina	en-GB	4	4	1
+Argentina	en-CA	2	2	1
+Argentina	ita	1	1	1
+Argentina	jpn	1	1	1
+Argentina	swe	1	1	1
+Armenia	eng	656	673	1.02591463414634
+Armenia	en-US	91	93	1.02197802197802
+Armenia	en-GB	16	16	1
+Armenia	fre	10	10	1
+Armenia	ger	10	10	1
+Armenia	spa	8	8	1
+Armenia	jpn	4	4	1
+Armenia	mul	2	2	1
+Armenia	por	2	2	1
+Armenia	grc	2	2	1
+Armenia	zho	1	1	1
+Armenia	ara	1	1	1
+Australia	eng	92	93	1.01086956521739
+Australia	en-US	15	15	1
+Australia	en-GB	3	3	1
+Australia	fre	1	1	1
+Australia	ger	1	1	1
+Australia	jpn	1	1	1
+Australia	lat	1	1	1
+Australia	mul	1	1	1
+Australia	spa	1	1	1
+Azerbaijan	eng	305	310	1.01639344262295
+Azerbaijan	en-US	42	42	1
+Azerbaijan	en-GB	8	8	1
+Azerbaijan	spa	6	6	1
+Azerbaijan	jpn	3	3	1
+Azerbaijan	fre	2	2	1
+Azerbaijan	ger	2	2	1
+Azerbaijan	zho	1	1	1
+Azerbaijan	por	1	1	1
+Bangladesh	eng	135	136	1.00740740740741
+Bangladesh	en-US	22	22	1
+Bangladesh	spa	6	6	1
+Bangladesh	fre	3	3	1
+Bangladesh	en-GB	2	2	1
+Bangladesh	jpn	1	1	1
+Bangladesh	nl	1	1	1
+Bangladesh	zho	1	1	1
+Belarus	eng	280	283	1.01071428571429
+Belarus	en-US	65	65	1
+Belarus	en-GB	9	9	1
+Belarus	spa	6	6	1
+Belarus	fre	4	4	1
+Belarus	ger	4	4	1
+Belarus	ita	1	1	1
+Belarus	lat	1	1	1
+Belarus	mul	1	1	1
+Bhutan	eng	138	139	1.00724637681159
+Bhutan	en-US	24	24	1
+Bhutan	fre	3	4	1.33333333333333
+Bhutan	spa	4	4	1
+Bhutan	jpn	2	2	1
+Bhutan	en-GB	2	2	1
+Bhutan	por	1	1	1
+Bhutan	ita	1	1	1
+Brazil	eng	2041	2279	1.11660950514454
+Brazil	en-US	324	364	1.12345679012346
+Brazil	en-GB	54	66	1.22222222222222
+Brazil	spa	56	66	1.17857142857143
+Brazil	fre	32	36	1.125
+Brazil	ger	20	27	1.35
+Brazil	jpn	7	9	1.28571428571429
+Brazil	en-CA	2	4	2
+Brazil	grc	3	3	1
+Brazil	ita	3	3	1
+Brazil	por	3	3	1
+Brazil	wel	1	2	2
+Brazil	zho	2	2	1
+Brazil	mul	1	1	1
+Brazil	glg	1	1	1
+Bulgaria	eng	174	174	1
+Bulgaria	en-US	27	27	1
+Bulgaria	spa	6	6	1
+Bulgaria	jpn	3	3	1
+Bulgaria	ger	2	2	1
+Bulgaria	en-GB	2	2	1
+Bulgaria	fre	1	1	1
+Bulgaria	en-CA	1	1	1
+Burkina Faso	eng	64	64	1
+Burkina Faso	en-US	6	6	1
+Burkina Faso	en-GB	3	3	1
+Burkina Faso	jpn	1	1	1
+Burkina Faso	spa	1	1	1
+Cameroon	eng	331	357	1.0785498489426
+Cameroon	en-US	59	66	1.11864406779661
+Cameroon	spa	13	14	1.07692307692308
+Cameroon	en-GB	9	9	1
+Cameroon	ger	4	4	1
+Cameroon	fre	2	2	1
+Cameroon	ita	1	1	1
+Cameroon	jpn	1	1	1
+Cameroon	zho	1	1	1
+Canada	eng	805	888	1.10310559006211
+Canada	en-US	119	132	1.10924369747899
+Canada	en-GB	22	24	1.09090909090909
+Canada	fre	12	14	1.16666666666667
+Canada	spa	13	14	1.07692307692308
+Canada	ger	10	10	1
+Canada	mul	3	5	1.66666666666667
+Canada	jpn	3	3	1
+Canada	srp	1	1	1
+Canada	ita	1	1	1
+Canada	en-CA	1	1	1
+China	eng	5680	9620	1.69366197183099
+China	en-US	937	1592	1.69903948772679
+China	en-GB	143	243	1.6993006993007
+China	spa	136	238	1.75
+China	fre	84	144	1.71428571428571
+China	ger	67	121	1.80597014925373
+China	jpn	29	38	1.31034482758621
+China	zho	8	20	2.5
+China	mul	12	19	1.58333333333333
+China	grc	6	11	1.83333333333333
+China	por	6	10	1.66666666666667
+China	en-CA	5	7	1.4
+China	ita	4	5	1.25
+China	lat	1	2	2
+China	enm	2	2	1
+China	ara	1	2	2
+China	srp	1	2	2
+China	glg	1	2	2
+China	swe	1	1	1
+China	tur	1	1	1
+China	wel	1	1	1
+China	gla	1	1	1
+China	rus	1	1	1
+China	nl	1	1	1
+China	nor	1	1	1
+Colombia	eng	962	1021	1.06133056133056
+Colombia	en-US	130	133	1.02307692307692
+Colombia	en-GB	24	25	1.04166666666667
+Colombia	spa	23	23	1
+Colombia	fre	16	16	1
+Colombia	ger	14	14	1
+Colombia	jpn	10	10	1
+Colombia	grc	5	5	1
+Colombia	mul	3	3	1
+Colombia	zho	2	2	1
+Colombia	ita	1	2	2
+Colombia	por	1	1	1
+Comoros	eng	275	281	1.02181818181818
+Comoros	en-US	42	42	1
+Comoros	spa	8	8	1
+Comoros	en-GB	6	6	1
+Comoros	ger	4	4	1
+Comoros	fre	3	3	1
+Comoros	ita	1	1	1
+Comoros	jpn	1	1	1
+Costa Rica	eng	248	252	1.01612903225806
+Costa Rica	en-US	43	43	1
+Costa Rica	spa	9	9	1
+Costa Rica	en-GB	4	5	1.25
+Costa Rica	fre	4	4	1
+Costa Rica	ger	2	2	1
+Costa Rica	grc	1	1	1
+Costa Rica	jpn	1	1	1
+Costa Rica	mul	1	1	1
+Costa Rica	en-CA	1	1	1
+Croatia	eng	227	230	1.01321585903084
+Croatia	en-US	31	32	1.03225806451613
+Croatia	spa	5	5	1
+Croatia	en-GB	4	4	1
+Croatia	ger	3	3	1
+Croatia	mul	1	1	1
+Croatia	fre	1	1	1
+Cuba	eng	130	130	1
+Cuba	en-US	16	16	1
+Cuba	fre	3	3	1
+Cuba	ger	3	3	1
+Cuba	jpn	3	3	1
+Cuba	en-GB	3	3	1
+Cuba	spa	2	2	1
+Cyprus	eng	197	198	1.00507614213198
+Cyprus	en-US	15	15	1
+Cyprus	en-GB	7	7	1
+Cyprus	spa	4	4	1
+Cyprus	fre	2	2	1
+Cyprus	ger	2	2	1
+Cyprus	jpn	1	1	1
+Cyprus	srp	1	1	1
+Czech Republic	eng	888	919	1.03490990990991
+Czech Republic	en-US	127	133	1.04724409448819
+Czech Republic	spa	23	23	1
+Czech Republic	en-GB	17	18	1.05882352941176
+Czech Republic	fre	13	13	1
+Czech Republic	ger	11	11	1
+Czech Republic	jpn	5	5	1
+Czech Republic	mul	3	3	1
+Czech Republic	zho	2	2	1
+Czech Republic	grc	1	1	1
+Czech Republic	en-CA	1	1	1
+Democratic Republic of the Congo	eng	157	159	1.01273885350318
+Democratic Republic of the Congo	en-US	26	27	1.03846153846154
+Democratic Republic of the Congo	en-GB	10	10	1
+Democratic Republic of the Congo	fre	3	3	1
+Democratic Republic of the Congo	spa	3	3	1
+Democratic Republic of the Congo	ger	2	2	1
+Democratic Republic of the Congo	jpn	1	2	2
+Denmark	eng	49	50	1.02040816326531
+Denmark	en-US	10	10	1
+Denmark	spa	3	3	1
+Denmark	en-GB	2	2	1
+Dominican Republic	eng	89	89	1
+Dominican Republic	en-US	9	9	1
+Dominican Republic	en-GB	4	4	1
+Dominican Republic	spa	2	2	1
+Dominican Republic	fre	1	1	1
+Dominican Republic	jpn	1	1	1
+Dominican Republic	por	1	1	1
+Ecuador	eng	33	33	1
+Ecuador	en-US	4	4	1
+Ecuador	jpn	2	2	1
+Ecuador	mul	1	1	1
+Ecuador	ger	1	1	1
+Egypt	eng	67	67	1
+Egypt	en-US	9	9	1
+Egypt	fre	2	2	1
+Egypt	ger	1	1	1
+Egypt	spa	1	1	1
+Egypt	en-GB	1	1	1
+Equatorial Guinea	eng	61	61	1
+Equatorial Guinea	en-US	5	5	1
+Equatorial Guinea	en-GB	3	3	1
+Equatorial Guinea	fre	1	1	1
+Equatorial Guinea	spa	1	1	1
+Estonia	eng	42	42	1
+Estonia	en-US	7	7	1
+Estonia	jpn	2	2	1
+Estonia	en-GB	1	1	1
+Estonia	en-CA	1	1	1
+Ethiopia	eng	69	69	1
+Ethiopia	en-US	16	16	1
+Ethiopia	en-GB	3	3	1
+Ethiopia	spa	3	3	1
+Ethiopia	fre	1	1	1
+Ethiopia	jpn	1	1	1
+Finland	eng	322	325	1.00931677018634
+Finland	en-US	44	44	1
+Finland	spa	10	10	1
+Finland	fre	5	5	1
+Finland	en-GB	5	5	1
+Finland	jpn	3	4	1.33333333333333
+Finland	ger	2	2	1
+Finland	grc	1	1	1
+Finland	mul	1	1	1
+Finland	zho	1	1	1
+France	eng	1765	1981	1.12237960339943
+France	en-US	298	335	1.1241610738255
+France	en-GB	37	42	1.13513513513514
+France	spa	36	39	1.08333333333333
+France	fre	30	35	1.16666666666667
+France	ger	21	22	1.04761904761905
+France	jpn	9	9	1
+France	mul	4	4	1
+France	grc	3	4	1.33333333333333
+France	zho	4	4	1
+France	por	2	3	1.5
+France	ita	1	1	1
+France	gla	1	1	1
+France	en-CA	1	1	1
+France	wel	1	1	1
+French Polynesia	eng	37	37	1
+French Polynesia	en-US	5	5	1
+Georgia	eng	60	60	1
+Georgia	en-US	5	5	1
+Georgia	ger	2	2	1
+Georgia	spa	2	2	1
+Georgia	srp	1	1	1
+Georgia	jpn	1	1	1
+Germany	eng	42	42	1
+Germany	en-US	6	6	1
+Germany	fre	2	2	1
+Germany	jpn	1	1	1
+Ghana	eng	40	40	1
+Ghana	en-US	3	3	1
+Ghana	msa	1	1	1
+Ghana	spa	1	1	1
+Greece	eng	736	781	1.06114130434783
+Greece	en-US	110	118	1.07272727272727
+Greece	spa	20	21	1.05
+Greece	en-GB	18	19	1.05555555555556
+Greece	fre	10	12	1.2
+Greece	ger	5	5	1
+Greece	ita	2	3	1.5
+Greece	jpn	3	3	1
+Greece	grc	2	2	1
+Greece	lat	1	1	1
+Greece	mul	1	1	1
+Greece	swe	1	1	1
+Guatemala	eng	334	342	1.02395209580838
+Guatemala	en-US	45	48	1.06666666666667
+Guatemala	spa	10	11	1.1
+Guatemala	ger	6	6	1
+Guatemala	en-GB	5	5	1
+Guatemala	fre	3	3	1
+Guatemala	enm	1	1	1
+Guatemala	en-CA	1	1	1
+Guatemala	gla	1	1	1
+Guatemala	jpn	1	1	1
+Guatemala	srp	1	1	1
+Guatemala	zho	1	1	1
+Guinea	eng	96	98	1.02083333333333
+Guinea	en-US	13	13	1
+Guinea	spa	3	3	1
+Guinea	fre	2	2	1
+Guinea	ger	2	2	1
+Guinea	en-GB	2	2	1
+Guinea	mul	1	1	1
+Haiti	eng	126	128	1.01587301587302
+Haiti	en-US	36	36	1
+Haiti	spa	5	5	1
+Haiti	en-GB	4	4	1
+Haiti	mul	2	2	1
+Haiti	fre	1	1	1
+Haiti	jpn	1	1	1
+Honduras	eng	178	178	1
+Honduras	en-US	31	31	1
+Honduras	spa	7	7	1
+Honduras	en-GB	4	4	1
+Honduras	ger	2	2	1
+Honduras	fre	1	1	1
+Hungary	eng	82	82	1
+Hungary	en-US	12	12	1
+Hungary	spa	3	3	1
+Hungary	en-GB	2	2	1
+Hungary	jpn	1	1	1
+Indonesia	eng	4882	7286	1.49242113887751
+Indonesia	en-US	772	1161	1.50388601036269
+Indonesia	spa	114	170	1.49122807017544
+Indonesia	en-GB	110	160	1.45454545454545
+Indonesia	fre	90	145	1.61111111111111
+Indonesia	ger	61	101	1.65573770491803
+Indonesia	jpn	29	41	1.41379310344828
+Indonesia	zho	9	14	1.55555555555556
+Indonesia	por	7	12	1.71428571428571
+Indonesia	mul	6	6	1
+Indonesia	grc	4	4	1
+Indonesia	en-CA	4	4	1
+Indonesia	ita	3	3	1
+Indonesia	ara	1	3	3
+Indonesia	enm	2	2	1
+Indonesia	wel	1	2	2
+Indonesia	rus	1	1	1
+Indonesia	tur	1	1	1
+Indonesia	nl	1	1	1
+Indonesia	lat	1	1	1
+Indonesia	ale	1	1	1
+Indonesia	gla	1	1	1
+Iran	eng	530	542	1.02264150943396
+Iran	en-US	76	77	1.01315789473684
+Iran	spa	19	19	1
+Iran	en-GB	15	15	1
+Iran	fre	11	11	1
+Iran	ger	8	8	1
+Iran	jpn	5	5	1
+Iran	zho	3	3	1
+Iran	grc	1	1	1
+Iran	ita	1	1	1
+Iran	mul	1	1	1
+Iran	rus	1	1	1
+Ireland	eng	164	165	1.00609756097561
+Ireland	en-US	26	26	1
+Ireland	fre	4	4	1
+Ireland	en-GB	3	3	1
+Ireland	ger	2	2	1
+Ireland	ita	1	1	1
+Ireland	por	1	1	1
+Ireland	spa	1	1	1
+Israel	eng	65	65	1
+Israel	en-US	9	9	1
+Israel	ger	2	2	1
+Israel	spa	2	2	1
+Israel	zho	1	1	1
+Ivory Coast	eng	31	31	1
+Ivory Coast	en-US	5	5	1
+Ivory Coast	en-GB	1	1	1
+Japan	eng	716	738	1.03072625698324
+Japan	en-US	118	122	1.03389830508475
+Japan	en-GB	15	17	1.13333333333333
+Japan	spa	12	13	1.08333333333333
+Japan	fre	10	10	1
+Japan	ger	4	4	1
+Japan	jpn	1	1	1
+Japan	lat	1	1	1
+Japan	mul	1	1	1
+Japan	por	1	1	1
+Japan	enm	1	1	1
+Kazakhstan	eng	43	43	1
+Kazakhstan	en-US	10	10	1
+Kazakhstan	en-GB	3	3	1
+Kazakhstan	ger	1	1	1
+Kazakhstan	spa	1	1	1
+Kenya	eng	227	227	1
+Kenya	en-US	45	45	1
+Kenya	spa	7	7	1
+Kenya	fre	5	5	1
+Kenya	ger	3	4	1.33333333333333
+Kenya	en-GB	3	3	1
+Kenya	enm	1	1	1
+Kenya	jpn	1	1	1
+Kenya	por	1	1	1
+Kiribati	eng	78	78	1
+Kiribati	en-US	10	10	1
+Kiribati	en-GB	4	4	1
+Kiribati	jpn	2	2	1
+Kiribati	spa	1	1	1
+Kiribati	zho	1	1	1
+Kiribati	ger	1	1	1
+Kiribati	ita	1	1	1
+Kosovo	eng	50	50	1
+Kosovo	en-US	10	10	1
+Kosovo	en-GB	2	2	1
+Kosovo	mul	1	1	1
+Kyrgyzstan	eng	56	56	1
+Kyrgyzstan	en-US	9	9	1
+Kyrgyzstan	spa	2	2	1
+Kyrgyzstan	fre	1	1	1
+Kyrgyzstan	jpn	1	1	1
+Kyrgyzstan	en-GB	1	1	1
+Latvia	eng	54	54	1
+Latvia	en-US	3	3	1
+Latvia	fre	2	2	1
+Latvia	spa	2	2	1
+Latvia	en-GB	2	2	1
+Latvia	gla	1	1	1
+Lesotho	eng	63	63	1
+Lesotho	en-US	9	9	1
+Lesotho	fre	2	2	1
+Lesotho	en-GB	2	2	1
+Lesotho	ger	1	1	1
+Lesotho	grc	1	1	1
+Lesotho	spa	1	1	1
+Libya	eng	38	38	1
+Libya	en-US	9	9	1
+Libya	spa	2	2	1
+Libya	fre	1	1	1
+Libya	ger	1	1	1
+Luxembourg	eng	47	48	1.02127659574468
+Luxembourg	en-US	8	8	1
+Luxembourg	spa	3	3	1
+Luxembourg	en-GB	2	2	1
+Macedonia	eng	75	75	1
+Macedonia	en-US	14	14	1
+Macedonia	fre	3	3	1
+Macedonia	ger	3	3	1
+Macedonia	en-GB	2	2	1
+Macedonia	jpn	1	1	1
+Macedonia	por	1	1	1
+Madagascar	eng	307	313	1.01954397394137
+Madagascar	en-US	44	45	1.02272727272727
+Madagascar	spa	8	8	1
+Madagascar	en-GB	6	6	1
+Madagascar	ger	4	4	1
+Madagascar	fre	2	2	1
+Madagascar	grc	1	1	1
+Madagascar	ita	1	1	1
+Madagascar	jpn	1	1	1
+Madagascar	mul	1	1	1
+Madagascar	srp	1	1	1
+Malaysia	eng	280	281	1.00357142857143
+Malaysia	en-US	46	46	1
+Malaysia	en-GB	7	7	1
+Malaysia	fre	5	5	1
+Malaysia	spa	4	4	1
+Malaysia	swe	1	1	1
+Malaysia	zho	1	1	1
+Malaysia	ger	1	1	1
+Malaysia	lat	1	1	1
+Malaysia	mul	1	1	1
+Malaysia	ara	1	1	1
+Mali	eng	103	104	1.00970873786408
+Mali	en-US	15	15	1
+Mali	spa	5	5	1
+Mali	ger	2	2	1
+Mali	en-GB	2	2	1
+Mali	fre	1	1	1
+Mali	en-CA	1	1	1
+Mali	mul	1	1	1
+Mali	swe	1	1	1
+Malta	eng	54	54	1
+Malta	en-US	8	8	1
+Malta	spa	3	3	1
+Malta	ger	1	1	1
+Malta	jpn	1	1	1
+Malta	en-GB	1	1	1
+Mexico	eng	648	660	1.01851851851852
+Mexico	en-US	115	118	1.02608695652174
+Mexico	en-GB	16	17	1.0625
+Mexico	spa	14	15	1.07142857142857
+Mexico	ger	9	9	1
+Mexico	fre	8	8	1
+Mexico	jpn	5	5	1
+Mexico	por	4	4	1
+Mexico	rus	1	1	1
+Mexico	grc	1	1	1
+Mexico	en-CA	1	1	1
+Micronesia	eng	82	83	1.01219512195122
+Micronesia	en-US	13	13	1
+Micronesia	spa	6	6	1
+Micronesia	fre	2	2	1
+Micronesia	en-GB	2	2	1
+Micronesia	jpn	2	2	1
+Micronesia	ger	1	1	1
+Moldova	eng	91	92	1.01098901098901
+Moldova	en-US	12	12	1
+Moldova	en-GB	5	5	1
+Moldova	fre	2	2	1
+Moldova	ger	1	1	1
+Moldova	jpn	1	1	1
+Moldova	en-CA	1	1	1
+Mongolia	eng	234	235	1.0042735042735
+Mongolia	en-US	33	33	1
+Mongolia	en-GB	11	11	1
+Mongolia	spa	5	5	1
+Mongolia	ger	5	5	1
+Mongolia	fre	4	4	1
+Mongolia	por	1	1	1
+Montenegro	eng	90	90	1
+Montenegro	en-US	16	16	1
+Montenegro	fre	1	1	1
+Montenegro	ita	1	1	1
+Montenegro	mul	1	1	1
+Morocco	eng	114	116	1.01754385964912
+Morocco	en-US	14	14	1
+Morocco	mul	2	2	1
+Morocco	spa	2	2	1
+Morocco	ger	2	2	1
+Morocco	ita	1	1	1
+Morocco	fre	1	1	1
+Morocco	en-GB	1	1	1
+Myanmar	eng	79	79	1
+Myanmar	en-US	7	7	1
+Myanmar	spa	4	4	1
+Myanmar	zho	1	1	1
+Myanmar	en-GB	1	1	1
+Myanmar	ger	1	1	1
+Myanmar	grc	1	1	1
+Myanmar	jpn	1	1	1
+Namibia	eng	75	75	1
+Namibia	en-US	9	9	1
+Namibia	ger	1	1	1
+Namibia	spa	1	1	1
+Nepal	eng	42	42	1
+Nepal	en-US	9	10	1.11111111111111
+Nepal	ger	1	1	1
+Nepal	jpn	1	1	1
+Nepal	por	1	1	1
+Netherlands	eng	204	208	1.01960784313725
+Netherlands	en-US	25	25	1
+Netherlands	fre	4	4	1
+Netherlands	en-GB	3	4	1.33333333333333
+Netherlands	ger	2	2	1
+Netherlands	jpn	1	1	1
+Netherlands	mul	1	1	1
+Netherlands	spa	1	1	1
+Netherlands	wel	1	1	1
+New Zealand	eng	200	202	1.01
+New Zealand	en-US	29	29	1
+New Zealand	en-GB	7	7	1
+New Zealand	fre	2	2	1
+New Zealand	grc	1	1	1
+New Zealand	jpn	1	1	1
+New Zealand	rus	1	1	1
+New Zealand	spa	1	1	1
+Nigeria	eng	736	764	1.03804347826087
+Nigeria	en-US	112	115	1.02678571428571
+Nigeria	spa	17	19	1.11764705882353
+Nigeria	fre	17	17	1
+Nigeria	en-GB	16	16	1
+Nigeria	ger	3	3	1
+Nigeria	ita	3	3	1
+Nigeria	jpn	3	3	1
+Nigeria	por	2	2	1
+Nigeria	grc	2	2	1
+Nigeria	rus	1	1	1
+Nigeria	mul	1	1	1
+North Korea	eng	54	54	1
+North Korea	en-US	7	7	1
+North Korea	en-GB	2	2	1
+North Korea	spa	2	2	1
+North Korea	fre	1	1	1
+North Korea	ger	1	1	1
+North Korea	en-CA	1	1	1
+Norway	eng	289	291	1.00692041522491
+Norway	en-US	42	44	1.04761904761905
+Norway	fre	9	9	1
+Norway	ger	5	5	1
+Norway	spa	5	5	1
+Norway	zho	1	1	1
+Norway	en-GB	1	1	1
+Norway	ita	1	1	1
+Norway	jpn	1	1	1
+Norway	nl	1	1	1
+Pakistan	eng	243	243	1
+Pakistan	en-US	39	39	1
+Pakistan	spa	5	5	1
+Pakistan	fre	4	4	1
+Pakistan	ger	4	4	1
+Pakistan	jpn	3	3	1
+Pakistan	en-GB	3	3	1
+Pakistan	mul	1	1	1
+Pakistan	por	1	1	1
+Pakistan	srp	1	1	1
+Palestine	eng	81	81	1
+Palestine	en-US	10	10	1
+Palestine	en-GB	2	2	1
+Palestine	fre	1	1	1
+Palestine	jpn	1	1	1
+Palestine	mul	1	1	1
+Palestine	spa	1	1	1
+Panama	eng	200	201	1.005
+Panama	en-US	36	37	1.02777777777778
+Panama	fre	5	5	1
+Panama	spa	5	5	1
+Panama	en-GB	5	5	1
+Panama	ger	2	2	1
+Panama	ita	1	1	1
+Panama	jpn	1	1	1
+Paraguay	eng	33	33	1
+Paraguay	en-US	5	5	1
+Paraguay	fre	1	1	1
+Paraguay	ger	1	1	1
+Paraguay	en-GB	1	1	1
+Peru	eng	1281	1399	1.09211553473849
+Peru	en-US	189	208	1.1005291005291
+Peru	en-GB	36	37	1.02777777777778
+Peru	spa	31	31	1
+Peru	fre	21	24	1.14285714285714
+Peru	ger	11	12	1.09090909090909
+Peru	jpn	5	6	1.2
+Peru	mul	4	4	1
+Peru	zho	2	3	1.5
+Peru	por	2	2	1
+Peru	rus	1	1	1
+Peru	enm	1	1	1
+Peru	glg	1	1	1
+Peru	en-CA	1	1	1
+Philippines	eng	1992	2303	1.15612449799197
+Philippines	en-US	322	374	1.16149068322981
+Philippines	spa	56	61	1.08928571428571
+Philippines	en-GB	39	48	1.23076923076923
+Philippines	fre	33	40	1.21212121212121
+Philippines	ger	26	28	1.07692307692308
+Philippines	jpn	11	16	1.45454545454545
+Philippines	mul	8	8	1
+Philippines	grc	6	7	1.16666666666667
+Philippines	en-CA	4	5	1.25
+Philippines	zho	4	4	1
+Philippines	por	3	3	1
+Philippines	rus	2	2	1
+Philippines	srp	1	2	2
+Philippines	swe	1	1	1
+Philippines	tur	1	1	1
+Philippines	ita	1	1	1
+Philippines	gla	1	1	1
+Philippines	ale	1	1	1
+Poland	eng	2005	2256	1.12518703241895
+Poland	en-US	295	327	1.10847457627119
+Poland	en-GB	62	66	1.06451612903226
+Poland	spa	58	61	1.05172413793103
+Poland	fre	33	38	1.15151515151515
+Poland	ger	19	23	1.21052631578947
+Poland	jpn	11	12	1.09090909090909
+Poland	mul	5	5	1
+Poland	grc	3	4	1.33333333333333
+Poland	ita	2	3	1.5
+Poland	zho	3	3	1
+Poland	por	2	3	1.5
+Poland	nl	1	1	1
+Poland	srp	1	1	1
+Poland	lat	1	1	1
+Poland	msa	1	1	1
+Poland	en-CA	1	1	1
+Portugal	eng	1706	1906	1.11723329425557
+Portugal	en-US	267	304	1.13857677902622
+Portugal	en-GB	49	57	1.16326530612245
+Portugal	spa	39	42	1.07692307692308
+Portugal	ger	20	24	1.2
+Portugal	fre	21	23	1.0952380952381
+Portugal	jpn	10	10	1
+Portugal	grc	4	4	1
+Portugal	mul	3	4	1.33333333333333
+Portugal	en-CA	2	3	1.5
+Portugal	zho	2	2	1
+Portugal	ita	2	2	1
+Portugal	lat	1	1	1
+Portugal	por	1	1	1
+Portugal	enm	1	1	1
+Portugal	glg	1	1	1
+Russia	eng	2934	3503	1.19393319700068
+Russia	en-US	451	542	1.20177383592018
+Russia	spa	80	97	1.2125
+Russia	en-GB	75	86	1.14666666666667
+Russia	fre	50	62	1.24
+Russia	ger	41	49	1.19512195121951
+Russia	jpn	14	15	1.07142857142857
+Russia	mul	5	6	1.2
+Russia	zho	4	6	1.5
+Russia	grc	4	5	1.25
+Russia	ita	2	3	1.5
+Russia	lat	2	3	1.5
+Russia	por	3	3	1
+Russia	rus	2	3	1.5
+Russia	en-CA	2	2	1
+Russia	glg	1	1	1
+Russia	swe	1	1	1
+Russia	tur	1	1	1
+Russia	nor	1	1	1
+Rwanda	eng	62	62	1
+Rwanda	en-US	12	12	1
+Rwanda	spa	2	2	1
+Rwanda	ger	1	1	1
+Rwanda	en-GB	1	1	1
+Samoa	eng	55	55	1
+Samoa	en-US	6	6	1
+Samoa	spa	2	2	1
+Samoa	zho	1	1	1
+Samoa	ger	1	1	1
+Serbia	eng	506	514	1.01581027667984
+Serbia	en-US	89	91	1.02247191011236
+Serbia	spa	12	13	1.08333333333333
+Serbia	en-GB	10	11	1.1
+Serbia	ger	10	11	1.1
+Serbia	fre	9	9	1
+Serbia	mul	2	2	1
+Serbia	en-CA	2	2	1
+Serbia	grc	1	1	1
+Serbia	ita	1	1	1
+Serbia	jpn	1	1	1
+Sierra Leone	eng	127	128	1.00787401574803
+Sierra Leone	en-US	17	17	1
+Sierra Leone	spa	4	4	1
+Sierra Leone	fre	3	3	1
+Sierra Leone	en-GB	2	2	1
+Sierra Leone	ger	1	1	1
+Sierra Leone	gla	1	1	1
+Sierra Leone	lat	1	1	1
+Slovakia	eng	10	10	1
+Slovakia	en-US	2	2	1
+Slovakia	en-GB	1	1	1
+Slovenia	eng	188	190	1.01063829787234
+Slovenia	en-US	23	23	1
+Slovenia	en-GB	5	5	1
+Slovenia	spa	4	4	1
+Slovenia	fre	3	3	1
+Slovenia	ger	3	3	1
+Slovenia	por	1	1	1
+South Africa	eng	303	305	1.00660066006601
+South Africa	en-US	37	37	1
+South Africa	en-GB	7	7	1
+South Africa	spa	5	5	1
+South Africa	fre	4	4	1
+South Africa	ger	3	3	1
+South Africa	grc	1	1	1
+South Africa	jpn	1	1	1
+South Africa	mul	1	1	1
+South Africa	por	1	1	1
+South Korea	eng	94	95	1.01063829787234
+South Korea	en-US	13	13	1
+South Korea	en-GB	6	6	1
+South Korea	spa	2	2	1
+South Korea	fre	2	2	1
+South Korea	ger	2	2	1
+South Korea	grc	1	1	1
+Spain	eng	76	76	1
+Spain	en-US	9	9	1
+Spain	en-GB	3	3	1
+Spain	ger	1	1	1
+Spain	rus	1	1	1
+Spain	spa	1	1	1
+Spain	srp	1	1	1
+Sweden	eng	1393	1551	1.11342426417803
+Sweden	en-US	251	281	1.1195219123506
+Sweden	en-GB	31	33	1.06451612903226
+Sweden	spa	28	30	1.07142857142857
+Sweden	fre	18	21	1.16666666666667
+Sweden	ger	12	14	1.16666666666667
+Sweden	jpn	7	8	1.14285714285714
+Sweden	zho	3	4	1.33333333333333
+Sweden	mul	2	2	1
+Sweden	grc	2	2	1
+Sweden	en-CA	1	2	2
+Sweden	por	1	1	1
+Sweden	enm	1	1	1
+Syria	eng	278	282	1.01438848920863
+Syria	en-US	36	36	1
+Syria	en-GB	8	8	1
+Syria	ger	7	7	1
+Syria	fre	5	5	1
+Syria	spa	5	5	1
+Syria	jpn	2	2	1
+Syria	mul	1	1	1
+Syria	por	1	1	1
+Syria	zho	1	1	1
+Syria	grc	1	1	1
+Syria	en-CA	1	1	1
+Taiwan	eng	69	69	1
+Taiwan	en-US	9	9	1
+Taiwan	spa	3	3	1
+Taiwan	en-GB	2	2	1
+Tajikistan	eng	144	146	1.01388888888889
+Tajikistan	en-US	18	18	1
+Tajikistan	en-GB	2	3	1.5
+Tajikistan	fre	2	2	1
+Tajikistan	ger	1	1	1
+Tajikistan	jpn	1	1	1
+Tajikistan	spa	1	1	1
+Tanzania	eng	134	136	1.01492537313433
+Tanzania	en-US	21	22	1.04761904761905
+Tanzania	en-GB	3	3	1
+Tanzania	fre	2	2	1
+Tanzania	ger	2	2	1
+Tanzania	nor	1	1	1
+Tanzania	en-CA	1	1	1
+Thailand	eng	577	590	1.02253032928943
+Thailand	en-US	74	78	1.05405405405405
+Thailand	en-GB	18	18	1
+Thailand	spa	13	14	1.07692307692308
+Thailand	fre	12	12	1
+Thailand	ger	10	10	1
+Thailand	por	2	2	1
+Thailand	gla	1	1	1
+Thailand	jpn	1	1	1
+Tunisia	eng	352	356	1.01136363636364
+Tunisia	en-US	55	55	1
+Tunisia	fre	7	8	1.14285714285714
+Tunisia	en-GB	7	7	1
+Tunisia	spa	6	6	1
+Tunisia	ger	5	5	1
+Tunisia	zho	2	2	1
+Tunisia	grc	1	1	1
+Tunisia	mul	1	1	1
+Tunisia	ara	1	1	1
+Uganda	eng	21	21	1
+Uganda	en-US	5	5	1
+Uganda	spa	2	2	1
+Uganda	fre	1	1	1
+Ukraine	eng	853	885	1.03751465416178
+Ukraine	en-US	120	124	1.03333333333333
+Ukraine	en-GB	28	29	1.03571428571429
+Ukraine	fre	21	22	1.04761904761905
+Ukraine	spa	18	19	1.05555555555556
+Ukraine	ger	14	16	1.14285714285714
+Ukraine	ita	3	3	1
+Ukraine	jpn	3	3	1
+Ukraine	zho	3	3	1
+Ukraine	mul	1	2	2
+Ukraine	por	2	2	1
+Ukraine	rus	1	1	1
+Ukraine	gla	1	1	1
+Ukraine	grc	1	1	1
+Ukraine	srp	1	1	1
+United Kingdom	eng	95	95	1
+United Kingdom	en-US	18	18	1
+United Kingdom	spa	1	1	1
+United Kingdom	en-GB	1	1	1
+United States of America	eng	1761	1960	1.1130039750142
+United States of America	en-US	297	337	1.13468013468013
+United States of America	en-GB	41	43	1.04878048780488
+United States of America	spa	35	38	1.08571428571429
+United States of America	ger	23	24	1.04347826086957
+United States of America	fre	20	23	1.15
+United States of America	jpn	14	17	1.21428571428571
+United States of America	mul	6	7	1.16666666666667
+United States of America	por	4	4	1
+United States of America	grc	4	4	1
+United States of America	zho	2	2	1
+United States of America	srp	1	1	1
+United States of America	rus	1	1	1
+United States of America	lat	1	1	1
+United States of America	ita	1	1	1
+United States of America	gla	1	1	1
+United States of America	glg	1	1	1
+United States of America	enm	1	1	1
+Uzbekistan	eng	140	141	1.00714285714286
+Uzbekistan	en-US	13	13	1
+Uzbekistan	spa	4	4	1
+Uzbekistan	ger	3	3	1
+Uzbekistan	fre	2	2	1
+Uzbekistan	en-GB	2	2	1
+Uzbekistan	jpn	1	1	1
+Venezuela	eng	77	79	1.02597402597403
+Venezuela	en-US	11	11	1
+Venezuela	en-GB	4	4	1
+Venezuela	spa	3	3	1
+Venezuela	fre	1	1	1
+Venezuela	ger	1	1	1
+Venezuela	lat	1	1	1
+Venezuela	mul	1	1	1
+Vietnam	eng	530	559	1.05471698113208
+Vietnam	en-US	89	93	1.04494382022472
+Vietnam	spa	18	18	1
+Vietnam	en-GB	11	11	1
+Vietnam	fre	8	8	1
+Vietnam	ger	7	7	1
+Vietnam	jpn	3	3	1
+Vietnam	mul	1	1	1
+Vietnam	srp	1	1	1
+Yemen	eng	172	176	1.02325581395349
+Yemen	en-US	19	19	1
+Yemen	fre	5	5	1
+Yemen	spa	5	5	1
+Yemen	en-GB	3	3	1
+Yemen	ger	2	2	1
+Yemen	mul	2	2	1
+Yemen	srp	1	1	1
+Yemen	zho	1	1	1
+Yemen	gla	1	1	1
+Yemen	jpn	1	1	1

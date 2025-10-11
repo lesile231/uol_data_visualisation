@@ -1,26 +1,22 @@
 [
   {
-    "price_range": "Under $5",
-    "book_count": 2671,
-    "total_sold": 3535,
-    "total_revenue": 8942.98
+    "price_range": "$0-4.99",
+    "books_sold": 2698,
+    "avg_pages": 339
   },
   {
-    "price_range": "$5 - $10",
-    "book_count": 2604,
-    "total_sold": 3457,
-    "total_revenue": 25934.62
+    "price_range": "$5-9.99",
+    "books_sold": 2675,
+    "avg_pages": 333
   },
   {
-    "price_range": "$10 - $15",
-    "book_count": 2731,
-    "total_sold": 3595,
-    "total_revenue": 44721.51
+    "price_range": "$10-14.99",
+    "books_sold": 2734,
+    "avg_pages": 344
   },
   {
-    "price_range": "$15 - $20",
-    "book_count": 2692,
-    "total_sold": 3556,
-    "total_revenue": 62226.67
+    "price_range": "$15-19.99",
+    "books_sold": 2765,
+    "avg_pages": 327
   }
 ]

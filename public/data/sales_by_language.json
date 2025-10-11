@@ -1,0 +1,134 @@
+[
+  {
+    "language_name": "Latin",
+    "num_books": 1,
+    "total_books_sold": 2,
+    "avg_books_sold_per_title": 2
+  },
+  {
+    "language_name": "Swedish",
+    "num_books": 1,
+    "total_books_sold": 2,
+    "avg_books_sold_per_title": 2
+  },
+  {
+    "language_name": "Russian",
+    "num_books": 2,
+    "total_books_sold": 4,
+    "avg_books_sold_per_title": 2
+  },
+  {
+    "language_name": "Serbian",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "language_name": "Spanish",
+    "num_books": 139,
+    "total_books_sold": 222,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "language_name": "Turkish",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "language_name": "United States English",
+    "num_books": 926,
+    "total_books_sold": 1350,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "language_name": "Welsh",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "language_name": "Middle English",
+    "num_books": 3,
+    "total_books_sold": 4,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "language_name": "Multiple Languages",
+    "num_books": 12,
+    "total_books_sold": 19,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "language_name": "Norwegian",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "language_name": "Portuguese",
+    "num_books": 8,
+    "total_books_sold": 14,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "language_name": "British English",
+    "num_books": 142,
+    "total_books_sold": 220,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "language_name": "Canadian English",
+    "num_books": 4,
+    "total_books_sold": 5,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "language_name": "Chinese",
+    "num_books": 10,
+    "total_books_sold": 14,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "language_name": "Dutch",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "language_name": "English",
+    "num_books": 5835,
+    "total_books_sold": 8700,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "language_name": "French",
+    "num_books": 96,
+    "total_books_sold": 160,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "language_name": "German",
+    "num_books": 65,
+    "total_books_sold": 95,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "language_name": "Greek",
+    "num_books": 7,
+    "total_books_sold": 10,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "language_name": "Italian",
+    "num_books": 4,
+    "total_books_sold": 5,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "language_name": "Japanese",
+    "num_books": 30,
+    "total_books_sold": 41,
+    "avg_books_sold_per_title": 1
+  }
+]

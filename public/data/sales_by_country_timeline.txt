@@ -1,0 +1,1803 @@
+country_name	month	books_sold
+Afghanistan	2023-10	3
+Afghanistan	2023-11	10
+Afghanistan	2024-01	3
+Afghanistan	2024-02	4
+Afghanistan	2024-03	12
+Afghanistan	2024-04	7
+Afghanistan	2024-06	37
+Afghanistan	2024-07	24
+Afghanistan	2024-08	10
+Afghanistan	2024-09	13
+Afghanistan	2024-10	29
+Afghanistan	2024-11	4
+Afghanistan	2024-12	4
+Afghanistan	2025-01	22
+Afghanistan	2025-02	4
+Afghanistan	2025-03	12
+Afghanistan	2025-04	15
+Afghanistan	2025-05	5
+Afghanistan	2025-06	25
+Afghanistan	2025-07	9
+Afghanistan	2025-08	25
+Albania	2023-10	4
+Albania	2023-12	9
+Albania	2024-03	9
+Albania	2024-04	7
+Albania	2024-06	11
+Albania	2024-07	5
+Albania	2024-09	5
+Albania	2024-10	4
+Albania	2024-11	12
+Albania	2025-01	2
+Albania	2025-03	4
+Albania	2025-04	4
+Albania	2025-05	5
+Albania	2025-06	7
+Albania	2025-07	5
+Albania	2025-08	4
+Argentina	2023-10	12
+Argentina	2023-11	10
+Argentina	2024-01	4
+Argentina	2024-02	22
+Argentina	2024-03	8
+Argentina	2024-05	12
+Argentina	2024-06	4
+Argentina	2024-07	6
+Argentina	2024-08	22
+Argentina	2024-09	12
+Argentina	2024-10	15
+Argentina	2024-11	4
+Argentina	2024-12	18
+Argentina	2025-01	9
+Argentina	2025-02	39
+Argentina	2025-03	21
+Argentina	2025-04	18
+Argentina	2025-05	17
+Argentina	2025-06	19
+Argentina	2025-07	3
+Argentina	2025-08	15
+Argentina	2025-09	6
+Armenia	2023-10	19
+Armenia	2023-11	11
+Armenia	2023-12	27
+Armenia	2024-01	23
+Armenia	2024-02	14
+Armenia	2024-03	35
+Armenia	2024-04	31
+Armenia	2024-05	37
+Armenia	2024-06	20
+Armenia	2024-07	21
+Armenia	2024-08	8
+Armenia	2024-09	8
+Armenia	2024-10	35
+Armenia	2024-11	9
+Armenia	2024-12	31
+Armenia	2025-01	16
+Armenia	2025-02	25
+Armenia	2025-03	22
+Armenia	2025-04	19
+Armenia	2025-05	38
+Armenia	2025-06	17
+Armenia	2025-07	39
+Armenia	2025-08	26
+Armenia	2025-09	17
+Australia	2023-10	3
+Australia	2024-01	4
+Australia	2024-03	6
+Australia	2024-04	4
+Australia	2024-06	4
+Australia	2024-08	4
+Australia	2024-10	4
+Australia	2024-11	3
+Australia	2024-12	2
+Australia	2025-02	6
+Australia	2025-03	4
+Australia	2025-04	10
+Australia	2025-05	8
+Australia	2025-07	10
+Azerbaijan	2023-11	6
+Azerbaijan	2023-12	5
+Azerbaijan	2024-01	15
+Azerbaijan	2024-02	8
+Azerbaijan	2024-03	25
+Azerbaijan	2024-04	16
+Azerbaijan	2024-05	19
+Azerbaijan	2024-06	8
+Azerbaijan	2024-07	4
+Azerbaijan	2024-08	7
+Azerbaijan	2024-09	14
+Azerbaijan	2024-10	9
+Azerbaijan	2024-11	9
+Azerbaijan	2024-12	14
+Azerbaijan	2025-01	14
+Azerbaijan	2025-02	8
+Azerbaijan	2025-03	4
+Azerbaijan	2025-04	7
+Azerbaijan	2025-05	7
+Azerbaijan	2025-06	8
+Azerbaijan	2025-07	13
+Azerbaijan	2025-08	22
+Azerbaijan	2025-09	15
+Bangladesh	2023-10	6
+Bangladesh	2023-11	5
+Bangladesh	2023-12	4
+Bangladesh	2024-01	3
+Bangladesh	2024-02	3
+Bangladesh	2024-03	9
+Bangladesh	2024-05	14
+Bangladesh	2024-06	6
+Bangladesh	2024-07	5
+Bangladesh	2024-08	9
+Bangladesh	2024-09	9
+Bangladesh	2024-10	4
+Bangladesh	2024-12	16
+Bangladesh	2025-01	5
+Bangladesh	2025-02	10
+Bangladesh	2025-03	6
+Bangladesh	2025-04	9
+Bangladesh	2025-06	6
+Bangladesh	2025-07	4
+Bangladesh	2025-08	4
+Bangladesh	2025-09	3
+Belarus	2023-10	6
+Belarus	2023-11	15
+Belarus	2023-12	8
+Belarus	2024-01	14
+Belarus	2024-02	5
+Belarus	2024-04	6
+Belarus	2024-05	2
+Belarus	2024-06	8
+Belarus	2024-07	4
+Belarus	2024-08	20
+Belarus	2024-09	4
+Belarus	2024-10	8
+Belarus	2024-11	6
+Belarus	2024-12	23
+Belarus	2025-01	3
+Belarus	2025-02	9
+Belarus	2025-03	7
+Belarus	2025-04	11
+Belarus	2025-05	7
+Belarus	2025-06	9
+Belarus	2025-07	14
+Belarus	2025-08	14
+Bhutan	2023-10	3
+Bhutan	2023-11	6
+Bhutan	2024-01	15
+Bhutan	2024-06	7
+Bhutan	2024-07	3
+Bhutan	2024-08	10
+Bhutan	2024-09	14
+Bhutan	2024-11	8
+Bhutan	2024-12	3
+Bhutan	2025-01	5
+Bhutan	2025-03	4
+Bhutan	2025-04	8
+Bhutan	2025-05	9
+Bhutan	2025-06	11
+Bhutan	2025-08	4
+Brazil	2023-10	56
+Brazil	2023-11	56
+Brazil	2023-12	77
+Brazil	2024-01	61
+Brazil	2024-02	63
+Brazil	2024-03	79
+Brazil	2024-04	100
+Brazil	2024-05	52
+Brazil	2024-06	93
+Brazil	2024-07	112
+Brazil	2024-08	58
+Brazil	2024-09	105
+Brazil	2024-10	107
+Brazil	2024-11	56
+Brazil	2024-12	75
+Brazil	2025-01	104
+Brazil	2025-02	66
+Brazil	2025-03	94
+Brazil	2025-04	71
+Brazil	2025-05	87
+Brazil	2025-06	80
+Brazil	2025-07	78
+Brazil	2025-08	72
+Brazil	2025-09	38
+Bulgaria	2023-12	14
+Bulgaria	2024-02	4
+Bulgaria	2024-03	6
+Bulgaria	2024-05	8
+Bulgaria	2024-06	4
+Bulgaria	2024-07	3
+Bulgaria	2024-09	7
+Bulgaria	2024-10	7
+Bulgaria	2024-11	6
+Bulgaria	2024-12	17
+Bulgaria	2025-01	12
+Bulgaria	2025-02	12
+Bulgaria	2025-03	16
+Bulgaria	2025-04	5
+Bulgaria	2025-05	5
+Bulgaria	2025-06	5
+Bulgaria	2025-07	3
+Bulgaria	2025-08	4
+Bulgaria	2025-09	4
+Burkina Faso	2023-11	6
+Burkina Faso	2023-12	4
+Burkina Faso	2024-01	5
+Burkina Faso	2024-03	4
+Burkina Faso	2024-08	8
+Burkina Faso	2024-09	6
+Burkina Faso	2024-11	4
+Burkina Faso	2024-12	5
+Burkina Faso	2025-03	3
+Burkina Faso	2025-05	5
+Burkina Faso	2025-08	3
+Cameroon	2023-10	7
+Cameroon	2023-11	20
+Cameroon	2024-01	5
+Cameroon	2024-02	14
+Cameroon	2024-03	15
+Cameroon	2024-04	11
+Cameroon	2024-05	22
+Cameroon	2024-06	11
+Cameroon	2024-07	9
+Cameroon	2024-08	10
+Cameroon	2024-09	14
+Cameroon	2024-10	11
+Cameroon	2024-11	8
+Cameroon	2024-12	8
+Cameroon	2025-01	3
+Cameroon	2025-02	8
+Cameroon	2025-03	22
+Cameroon	2025-04	7
+Cameroon	2025-05	33
+Cameroon	2025-06	26
+Cameroon	2025-07	9
+Cameroon	2025-08	23
+Cameroon	2025-09	7
+Canada	2023-10	9
+Canada	2023-11	30
+Canada	2023-12	26
+Canada	2024-01	20
+Canada	2024-02	26
+Canada	2024-03	35
+Canada	2024-04	32
+Canada	2024-05	55
+Canada	2024-06	20
+Canada	2024-07	22
+Canada	2024-08	46
+Canada	2024-09	27
+Canada	2024-10	43
+Canada	2024-11	33
+Canada	2024-12	18
+Canada	2025-01	49
+Canada	2025-02	52
+Canada	2025-03	14
+Canada	2025-04	34
+Canada	2025-05	28
+Canada	2025-06	26
+Canada	2025-07	22
+Canada	2025-08	27
+Canada	2025-09	8
+China	2023-10	236
+China	2023-11	319
+China	2023-12	331
+China	2024-01	367
+China	2024-02	306
+China	2024-03	349
+China	2024-04	315
+China	2024-05	350
+China	2024-06	412
+China	2024-07	296
+China	2024-08	342
+China	2024-09	305
+China	2024-10	363
+China	2024-11	387
+China	2024-12	397
+China	2025-01	317
+China	2025-02	288
+China	2025-03	402
+China	2025-04	222
+China	2025-05	299
+China	2025-06	399
+China	2025-07	409
+China	2025-08	359
+China	2025-09	176
+Colombia	2023-10	34
+Colombia	2023-11	51
+Colombia	2023-12	26
+Colombia	2024-01	52
+Colombia	2024-02	18
+Colombia	2024-03	17
+Colombia	2024-04	32
+Colombia	2024-05	33
+Colombia	2024-06	13
+Colombia	2024-07	41
+Colombia	2024-08	32
+Colombia	2024-09	25
+Colombia	2024-10	63
+Colombia	2024-11	36
+Colombia	2024-12	23
+Colombia	2025-01	39
+Colombia	2025-02	45
+Colombia	2025-03	50
+Colombia	2025-04	34
+Colombia	2025-05	52
+Colombia	2025-06	18
+Colombia	2025-07	57
+Colombia	2025-08	29
+Colombia	2025-09	14
+Comoros	2023-10	6
+Comoros	2023-11	3
+Comoros	2023-12	14
+Comoros	2024-01	17
+Comoros	2024-02	4
+Comoros	2024-03	3
+Comoros	2024-04	19
+Comoros	2024-05	19
+Comoros	2024-06	4
+Comoros	2024-07	9
+Comoros	2024-08	9
+Comoros	2024-09	15
+Comoros	2024-10	15
+Comoros	2024-11	7
+Comoros	2024-12	9
+Comoros	2025-01	4
+Comoros	2025-02	3
+Comoros	2025-03	15
+Comoros	2025-04	19
+Comoros	2025-05	8
+Comoros	2025-06	8
+Comoros	2025-07	4
+Comoros	2025-08	11
+Comoros	2025-09	10
+Costa Rica	2023-10	10
+Costa Rica	2023-11	12
+Costa Rica	2023-12	14
+Costa Rica	2024-01	10
+Costa Rica	2024-02	12
+Costa Rica	2024-05	25
+Costa Rica	2024-06	9
+Costa Rica	2024-07	4
+Costa Rica	2024-09	17
+Costa Rica	2024-10	25
+Costa Rica	2024-11	3
+Costa Rica	2024-12	7
+Costa Rica	2025-01	14
+Costa Rica	2025-02	6
+Costa Rica	2025-04	11
+Costa Rica	2025-05	9
+Costa Rica	2025-06	15
+Costa Rica	2025-07	7
+Costa Rica	2025-08	6
+Costa Rica	2025-09	3
+Croatia	2023-10	16
+Croatia	2023-11	5
+Croatia	2023-12	3
+Croatia	2024-01	3
+Croatia	2024-03	20
+Croatia	2024-04	5
+Croatia	2024-05	17
+Croatia	2024-06	20
+Croatia	2024-07	8
+Croatia	2024-08	14
+Croatia	2024-09	4
+Croatia	2024-10	8
+Croatia	2024-11	15
+Croatia	2024-12	10
+Croatia	2025-01	16
+Croatia	2025-02	4
+Croatia	2025-03	3
+Croatia	2025-04	9
+Croatia	2025-05	7
+Croatia	2025-06	8
+Croatia	2025-07	7
+Croatia	2025-08	10
+Cuba	2023-10	5
+Cuba	2023-11	17
+Cuba	2023-12	5
+Cuba	2024-01	4
+Cuba	2024-02	6
+Cuba	2024-03	10
+Cuba	2024-04	14
+Cuba	2024-05	5
+Cuba	2024-08	2
+Cuba	2024-11	4
+Cuba	2025-02	10
+Cuba	2025-03	15
+Cuba	2025-06	7
+Cuba	2025-07	6
+Cuba	2025-08	8
+Cuba	2025-09	3
+Cyprus	2023-10	3
+Cyprus	2023-11	3
+Cyprus	2023-12	7
+Cyprus	2024-01	11
+Cyprus	2024-03	9
+Cyprus	2024-04	8
+Cyprus	2024-05	7
+Cyprus	2024-06	10
+Cyprus	2024-07	7
+Cyprus	2024-08	6
+Cyprus	2024-09	6
+Cyprus	2024-11	4
+Cyprus	2024-12	10
+Cyprus	2025-01	8
+Cyprus	2025-03	4
+Cyprus	2025-04	14
+Cyprus	2025-05	9
+Cyprus	2025-06	4
+Cyprus	2025-07	3
+Cyprus	2025-08	4
+Czech Republic	2023-10	28
+Czech Republic	2023-11	24
+Czech Republic	2023-12	51
+Czech Republic	2024-01	21
+Czech Republic	2024-02	28
+Czech Republic	2024-03	51
+Czech Republic	2024-04	18
+Czech Republic	2024-05	42
+Czech Republic	2024-06	29
+Czech Republic	2024-07	37
+Czech Republic	2024-08	32
+Czech Republic	2024-09	44
+Czech Republic	2024-10	30
+Czech Republic	2024-11	22
+Czech Republic	2024-12	35
+Czech Republic	2025-01	37
+Czech Republic	2025-02	32
+Czech Republic	2025-03	52
+Czech Republic	2025-04	18
+Czech Republic	2025-05	18
+Czech Republic	2025-06	35
+Czech Republic	2025-07	23
+Czech Republic	2025-08	22
+Czech Republic	2025-09	10
+Democratic Republic of the Congo	2023-10	3
+Democratic Republic of the Congo	2023-11	18
+Democratic Republic of the Congo	2023-12	9
+Democratic Republic of the Congo	2024-01	2
+Democratic Republic of the Congo	2024-04	4
+Democratic Republic of the Congo	2024-05	3
+Democratic Republic of the Congo	2024-07	13
+Democratic Republic of the Congo	2024-09	7
+Democratic Republic of the Congo	2024-10	7
+Democratic Republic of the Congo	2024-12	4
+Democratic Republic of the Congo	2025-02	3
+Democratic Republic of the Congo	2025-04	11
+Democratic Republic of the Congo	2025-05	14
+Democratic Republic of the Congo	2025-06	3
+Democratic Republic of the Congo	2025-07	10
+Democratic Republic of the Congo	2025-08	10
+Democratic Republic of the Congo	2025-09	3
+Denmark	2024-03	3
+Denmark	2024-04	4
+Denmark	2024-06	9
+Denmark	2024-07	3
+Denmark	2025-01	5
+Denmark	2025-03	3
+Denmark	2025-04	6
+Dominican Republic	2023-11	4
+Dominican Republic	2023-12	2
+Dominican Republic	2024-01	3
+Dominican Republic	2024-02	6
+Dominican Republic	2024-03	3
+Dominican Republic	2024-04	2
+Dominican Republic	2024-06	5
+Dominican Republic	2024-07	2
+Dominican Republic	2024-08	7
+Dominican Republic	2024-09	7
+Dominican Republic	2024-10	12
+Dominican Republic	2024-11	4
+Dominican Republic	2025-01	5
+Dominican Republic	2025-03	4
+Dominican Republic	2025-05	3
+Dominican Republic	2025-06	5
+Dominican Republic	2025-07	4
+Ecuador	2023-10	5
+Ecuador	2024-07	5
+Ecuador	2025-03	5
+Ecuador	2025-06	6
+Ecuador	2025-07	5
+Egypt	2023-12	8
+Egypt	2024-01	5
+Egypt	2024-02	11
+Egypt	2024-07	7
+Egypt	2024-09	8
+Egypt	2025-01	4
+Egypt	2025-04	9
+Equatorial Guinea	2024-01	5
+Equatorial Guinea	2024-04	5
+Equatorial Guinea	2024-05	4
+Equatorial Guinea	2024-08	7
+Equatorial Guinea	2024-10	8
+Equatorial Guinea	2024-12	9
+Equatorial Guinea	2025-03	4
+Equatorial Guinea	2025-06	3
+Estonia	2023-11	3
+Estonia	2023-12	7
+Estonia	2024-03	3
+Estonia	2024-05	5
+Estonia	2024-08	8
+Estonia	2024-09	9
+Estonia	2024-12	5
+Estonia	2025-01	4
+Ethiopia	2023-10	8
+Ethiopia	2024-03	4
+Ethiopia	2024-04	5
+Ethiopia	2024-05	8
+Ethiopia	2024-06	13
+Ethiopia	2024-10	15
+Ethiopia	2024-11	4
+Ethiopia	2025-01	3
+Ethiopia	2025-05	5
+Ethiopia	2025-08	8
+Ethiopia	2025-09	5
+Finland	2023-11	19
+Finland	2023-12	18
+Finland	2024-01	11
+Finland	2024-02	14
+Finland	2024-03	12
+Finland	2024-04	12
+Finland	2024-05	9
+Finland	2024-06	16
+Finland	2024-07	12
+Finland	2024-08	7
+Finland	2024-09	9
+Finland	2024-10	26
+Finland	2024-11	15
+Finland	2024-12	11
+Finland	2025-01	9
+Finland	2025-02	15
+Finland	2025-03	16
+Finland	2025-04	11
+Finland	2025-05	9
+Finland	2025-06	11
+Finland	2025-07	4
+Finland	2025-08	13
+France	2023-10	33
+France	2023-11	45
+France	2023-12	51
+France	2024-01	93
+France	2024-02	83
+France	2024-03	66
+France	2024-04	56
+France	2024-05	73
+France	2024-06	93
+France	2024-07	53
+France	2024-08	85
+France	2024-09	79
+France	2024-10	28
+France	2024-11	65
+France	2024-12	95
+France	2025-01	47
+France	2025-02	69
+France	2025-03	115
+France	2025-04	33
+France	2025-05	54
+France	2025-06	83
+France	2025-07	89
+France	2025-08	58
+France	2025-09	42
+French Polynesia	2023-10	8
+French Polynesia	2024-06	4
+French Polynesia	2024-07	2
+French Polynesia	2025-01	3
+French Polynesia	2025-03	5
+French Polynesia	2025-07	5
+Georgia	2024-03	6
+Georgia	2024-04	4
+Georgia	2024-07	4
+Georgia	2024-08	6
+Georgia	2025-01	5
+Georgia	2025-02	3
+Georgia	2025-04	4
+Georgia	2025-05	4
+Georgia	2025-06	4
+Georgia	2025-08	4
+Germany	2024-01	5
+Germany	2024-04	5
+Germany	2024-05	3
+Germany	2024-08	4
+Germany	2024-09	7
+Germany	2024-11	3
+Germany	2024-12	2
+Germany	2025-04	4
+Germany	2025-05	3
+Germany	2025-06	4
+Germany	2025-07	4
+Ghana	2023-11	3
+Ghana	2024-03	5
+Ghana	2024-04	7
+Ghana	2024-07	5
+Ghana	2025-01	3
+Greece	2023-10	3
+Greece	2023-11	32
+Greece	2023-12	35
+Greece	2024-01	15
+Greece	2024-02	30
+Greece	2024-03	20
+Greece	2024-04	29
+Greece	2024-05	43
+Greece	2024-06	22
+Greece	2024-07	24
+Greece	2024-08	18
+Greece	2024-09	68
+Greece	2024-10	11
+Greece	2024-11	42
+Greece	2024-12	25
+Greece	2025-01	9
+Greece	2025-02	12
+Greece	2025-03	56
+Greece	2025-04	23
+Greece	2025-05	31
+Greece	2025-06	20
+Greece	2025-07	20
+Greece	2025-08	17
+Greece	2025-09	11
+Guatemala	2023-10	10
+Guatemala	2023-11	21
+Guatemala	2023-12	10
+Guatemala	2024-01	5
+Guatemala	2024-02	12
+Guatemala	2024-03	6
+Guatemala	2024-04	19
+Guatemala	2024-05	15
+Guatemala	2024-06	16
+Guatemala	2024-07	17
+Guatemala	2024-08	13
+Guatemala	2024-09	12
+Guatemala	2024-10	8
+Guatemala	2024-11	19
+Guatemala	2024-12	4
+Guatemala	2025-01	22
+Guatemala	2025-02	4
+Guatemala	2025-03	15
+Guatemala	2025-04	7
+Guatemala	2025-05	10
+Guatemala	2025-06	12
+Guatemala	2025-07	3
+Guatemala	2025-08	12
+Guatemala	2025-09	11
+Guinea	2023-10	3
+Guinea	2023-11	3
+Guinea	2024-01	4
+Guinea	2024-04	5
+Guinea	2024-05	6
+Guinea	2024-08	3
+Guinea	2024-10	4
+Guinea	2024-11	4
+Guinea	2024-12	5
+Guinea	2025-01	4
+Guinea	2025-02	3
+Guinea	2025-03	4
+Guinea	2025-04	12
+Guinea	2025-07	15
+Guinea	2025-09	6
+Haiti	2023-10	5
+Haiti	2023-11	7
+Haiti	2023-12	4
+Haiti	2024-02	19
+Haiti	2024-03	5
+Haiti	2024-04	18
+Haiti	2024-05	8
+Haiti	2024-06	10
+Haiti	2024-07	4
+Haiti	2024-08	5
+Haiti	2024-11	6
+Haiti	2024-12	7
+Haiti	2025-01	11
+Haiti	2025-02	3
+Haiti	2025-07	4
+Haiti	2025-08	6
+Haiti	2025-09	9
+Honduras	2023-11	9
+Honduras	2023-12	7
+Honduras	2024-02	15
+Honduras	2024-03	8
+Honduras	2024-04	11
+Honduras	2024-05	6
+Honduras	2024-06	12
+Honduras	2024-07	4
+Honduras	2024-09	8
+Honduras	2024-10	3
+Honduras	2024-11	3
+Honduras	2024-12	4
+Honduras	2025-01	3
+Honduras	2025-04	10
+Honduras	2025-05	8
+Honduras	2025-06	6
+Honduras	2025-08	5
+Honduras	2025-09	10
+Hungary	2023-11	4
+Hungary	2023-12	5
+Hungary	2024-01	13
+Hungary	2024-05	3
+Hungary	2024-06	4
+Hungary	2024-07	4
+Hungary	2024-10	4
+Hungary	2024-12	8
+Hungary	2025-02	5
+Hungary	2025-03	9
+Hungary	2025-04	3
+Hungary	2025-08	10
+Indonesia	2023-10	160
+Indonesia	2023-11	329
+Indonesia	2023-12	269
+Indonesia	2024-01	268
+Indonesia	2024-02	231
+Indonesia	2024-03	272
+Indonesia	2024-04	279
+Indonesia	2024-05	238
+Indonesia	2024-06	277
+Indonesia	2024-07	235
+Indonesia	2024-08	271
+Indonesia	2024-09	224
+Indonesia	2024-10	302
+Indonesia	2024-11	293
+Indonesia	2024-12	257
+Indonesia	2025-01	237
+Indonesia	2025-02	233
+Indonesia	2025-03	270
+Indonesia	2025-04	230
+Indonesia	2025-05	198
+Indonesia	2025-06	242
+Indonesia	2025-07	264
+Indonesia	2025-08	248
+Indonesia	2025-09	101
+Iran	2023-10	21
+Iran	2023-11	18
+Iran	2023-12	12
+Iran	2024-01	26
+Iran	2024-03	15
+Iran	2024-04	3
+Iran	2024-05	20
+Iran	2024-06	22
+Iran	2024-07	27
+Iran	2024-08	30
+Iran	2024-09	13
+Iran	2024-10	14
+Iran	2024-11	27
+Iran	2024-12	39
+Iran	2025-01	26
+Iran	2025-02	14
+Iran	2025-03	25
+Iran	2025-04	12
+Iran	2025-05	13
+Iran	2025-06	8
+Iran	2025-07	24
+Iran	2025-08	27
+Iran	2025-09	12
+Ireland	2023-12	7
+Ireland	2024-01	10
+Ireland	2024-02	6
+Ireland	2024-03	9
+Ireland	2024-04	15
+Ireland	2024-06	7
+Ireland	2024-08	9
+Ireland	2024-09	17
+Ireland	2024-10	15
+Ireland	2024-12	3
+Ireland	2025-03	9
+Ireland	2025-06	11
+Ireland	2025-07	8
+Israel	2023-10	4
+Israel	2023-11	6
+Israel	2023-12	6
+Israel	2024-03	6
+Israel	2024-05	3
+Israel	2024-08	7
+Israel	2024-09	13
+Israel	2025-04	4
+Israel	2025-05	4
+Israel	2025-06	4
+Israel	2025-07	3
+Ivory Coast	2024-01	4
+Ivory Coast	2024-05	4
+Ivory Coast	2025-03	4
+Ivory Coast	2025-09	4
+Japan	2023-10	18
+Japan	2023-11	53
+Japan	2023-12	24
+Japan	2024-01	41
+Japan	2024-02	26
+Japan	2024-03	16
+Japan	2024-04	22
+Japan	2024-05	25
+Japan	2024-06	13
+Japan	2024-07	21
+Japan	2024-08	17
+Japan	2024-09	22
+Japan	2024-10	28
+Japan	2024-11	23
+Japan	2024-12	33
+Japan	2025-01	7
+Japan	2025-02	26
+Japan	2025-03	31
+Japan	2025-04	11
+Japan	2025-05	30
+Japan	2025-06	49
+Japan	2025-07	32
+Japan	2025-08	16
+Japan	2025-09	6
+Kazakhstan	2023-12	3
+Kazakhstan	2024-01	4
+Kazakhstan	2024-02	3
+Kazakhstan	2024-08	4
+Kazakhstan	2024-09	5
+Kazakhstan	2024-10	4
+Kazakhstan	2025-01	3
+Kazakhstan	2025-03	7
+Kazakhstan	2025-04	4
+Kazakhstan	2025-05	2
+Kazakhstan	2025-08	5
+Kenya	2023-10	9
+Kenya	2023-11	3
+Kenya	2023-12	8
+Kenya	2024-01	7
+Kenya	2024-02	24
+Kenya	2024-03	4
+Kenya	2024-04	13
+Kenya	2024-05	2
+Kenya	2024-06	12
+Kenya	2024-07	14
+Kenya	2024-09	3
+Kenya	2024-10	4
+Kenya	2024-11	12
+Kenya	2024-12	5
+Kenya	2025-01	7
+Kenya	2025-02	5
+Kenya	2025-03	7
+Kenya	2025-04	6
+Kenya	2025-05	4
+Kenya	2025-06	8
+Kenya	2025-07	5
+Kenya	2025-08	14
+Kenya	2025-09	6
+Kiribati	2023-10	4
+Kiribati	2024-01	6
+Kiribati	2024-02	8
+Kiribati	2024-04	3
+Kiribati	2024-05	5
+Kiribati	2024-06	3
+Kiribati	2024-07	3
+Kiribati	2024-08	2
+Kiribati	2024-09	4
+Kiribati	2024-10	4
+Kiribati	2024-12	3
+Kiribati	2025-03	4
+Kiribati	2025-04	13
+Kiribati	2025-05	4
+Kiribati	2025-08	4
+Kosovo	2023-12	7
+Kosovo	2024-07	4
+Kosovo	2024-09	14
+Kosovo	2025-02	10
+Kosovo	2025-03	3
+Kosovo	2025-04	5
+Kyrgyzstan	2023-12	3
+Kyrgyzstan	2024-02	8
+Kyrgyzstan	2024-03	10
+Kyrgyzstan	2024-08	5
+Kyrgyzstan	2024-12	2
+Kyrgyzstan	2025-02	6
+Kyrgyzstan	2025-04	3
+Kyrgyzstan	2025-05	3
+Kyrgyzstan	2025-09	4
+Latvia	2023-11	6
+Latvia	2023-12	3
+Latvia	2024-03	3
+Latvia	2024-07	9
+Latvia	2025-02	3
+Latvia	2025-08	2
+Lesotho	2023-12	4
+Lesotho	2024-05	4
+Lesotho	2024-07	5
+Lesotho	2024-08	12
+Lesotho	2024-09	2
+Lesotho	2024-11	4
+Lesotho	2025-01	4
+Lesotho	2025-03	4
+Lesotho	2025-04	5
+Lesotho	2025-05	8
+Lesotho	2025-08	3
+Libya	2024-02	4
+Libya	2024-03	6
+Libya	2024-04	9
+Libya	2024-09	3
+Libya	2024-11	4
+Libya	2025-02	3
+Libya	2025-06	3
+Luxembourg	2024-03	3
+Luxembourg	2024-04	4
+Luxembourg	2024-06	9
+Luxembourg	2024-07	3
+Luxembourg	2024-11	3
+Luxembourg	2025-03	3
+Luxembourg	2025-04	6
+Luxembourg	2025-09	4
+Macedonia	2023-11	4
+Macedonia	2023-12	4
+Macedonia	2024-01	3
+Macedonia	2024-03	5
+Macedonia	2024-04	6
+Macedonia	2024-07	2
+Macedonia	2024-09	6
+Macedonia	2024-10	3
+Macedonia	2024-11	9
+Macedonia	2024-12	4
+Macedonia	2025-02	3
+Macedonia	2025-03	4
+Macedonia	2025-05	6
+Macedonia	2025-07	6
+Madagascar	2023-10	11
+Madagascar	2023-11	12
+Madagascar	2023-12	11
+Madagascar	2024-01	15
+Madagascar	2024-02	10
+Madagascar	2024-03	8
+Madagascar	2024-04	12
+Madagascar	2024-05	14
+Madagascar	2024-06	22
+Madagascar	2024-07	17
+Madagascar	2024-08	5
+Madagascar	2024-09	12
+Madagascar	2024-10	7
+Madagascar	2024-11	11
+Madagascar	2024-12	12
+Madagascar	2025-01	9
+Madagascar	2025-02	15
+Madagascar	2025-03	6
+Madagascar	2025-04	3
+Madagascar	2025-05	8
+Madagascar	2025-06	11
+Madagascar	2025-07	20
+Madagascar	2025-08	3
+Madagascar	2025-09	6
+Malaysia	2023-10	10
+Malaysia	2023-11	24
+Malaysia	2023-12	19
+Malaysia	2024-02	4
+Malaysia	2024-03	19
+Malaysia	2024-04	12
+Malaysia	2024-05	12
+Malaysia	2024-06	22
+Malaysia	2024-07	4
+Malaysia	2024-08	9
+Malaysia	2024-09	16
+Malaysia	2024-11	16
+Malaysia	2024-12	15
+Malaysia	2025-02	13
+Malaysia	2025-03	8
+Malaysia	2025-04	6
+Malaysia	2025-05	15
+Malaysia	2025-06	5
+Malaysia	2025-07	6
+Malaysia	2025-08	8
+Mali	2023-10	13
+Mali	2023-12	6
+Mali	2024-01	9
+Mali	2024-04	6
+Mali	2024-05	7
+Mali	2024-06	4
+Mali	2024-07	6
+Mali	2024-09	15
+Mali	2024-10	4
+Mali	2025-01	3
+Mali	2025-02	12
+Mali	2025-03	9
+Mali	2025-08	8
+Mali	2025-09	2
+Malta	2023-12	3
+Malta	2024-02	3
+Malta	2024-04	6
+Malta	2024-05	5
+Malta	2024-06	4
+Malta	2024-08	4
+Malta	2024-10	4
+Malta	2024-11	3
+Malta	2025-01	3
+Malta	2025-05	3
+Malta	2025-07	8
+Malta	2025-09	5
+Mexico	2023-10	5
+Mexico	2023-11	49
+Mexico	2023-12	25
+Mexico	2024-01	11
+Mexico	2024-02	11
+Mexico	2024-03	18
+Mexico	2024-04	22
+Mexico	2024-05	3
+Mexico	2024-06	45
+Mexico	2024-07	46
+Mexico	2024-08	15
+Mexico	2024-09	7
+Mexico	2024-10	33
+Mexico	2024-11	28
+Mexico	2024-12	8
+Mexico	2025-01	20
+Mexico	2025-02	27
+Mexico	2025-03	23
+Mexico	2025-04	10
+Mexico	2025-05	23
+Mexico	2025-06	25
+Mexico	2025-07	22
+Mexico	2025-08	28
+Mexico	2025-09	10
+Micronesia	2023-10	4
+Micronesia	2023-12	12
+Micronesia	2024-02	4
+Micronesia	2024-03	11
+Micronesia	2024-08	5
+Micronesia	2024-10	4
+Micronesia	2024-11	6
+Micronesia	2024-12	11
+Micronesia	2025-01	8
+Micronesia	2025-02	3
+Micronesia	2025-05	3
+Micronesia	2025-07	5
+Moldova	2023-10	2
+Moldova	2023-11	3
+Moldova	2023-12	7
+Moldova	2024-01	6
+Moldova	2024-03	9
+Moldova	2024-04	5
+Moldova	2024-06	6
+Moldova	2024-08	5
+Moldova	2024-10	4
+Moldova	2024-12	13
+Moldova	2025-01	5
+Moldova	2025-06	7
+Moldova	2025-07	4
+Moldova	2025-08	8
+Mongolia	2023-10	5
+Mongolia	2023-11	18
+Mongolia	2023-12	14
+Mongolia	2024-01	17
+Mongolia	2024-03	10
+Mongolia	2024-04	4
+Mongolia	2024-05	4
+Mongolia	2024-06	11
+Mongolia	2024-07	11
+Mongolia	2024-08	8
+Mongolia	2024-09	10
+Mongolia	2024-11	4
+Mongolia	2024-12	15
+Mongolia	2025-01	9
+Mongolia	2025-02	15
+Mongolia	2025-03	12
+Mongolia	2025-05	7
+Mongolia	2025-06	14
+Mongolia	2025-07	27
+Montenegro	2023-12	3
+Montenegro	2024-01	4
+Montenegro	2024-02	2
+Montenegro	2024-03	5
+Montenegro	2024-04	4
+Montenegro	2024-08	8
+Montenegro	2024-09	8
+Montenegro	2024-10	4
+Montenegro	2025-02	5
+Montenegro	2025-05	4
+Morocco	2023-10	13
+Morocco	2023-11	8
+Morocco	2024-04	9
+Morocco	2024-09	3
+Morocco	2024-10	3
+Morocco	2024-12	3
+Morocco	2025-02	7
+Morocco	2025-04	5
+Morocco	2025-07	9
+Morocco	2025-08	8
+Morocco	2025-09	11
+Myanmar	2023-10	5
+Myanmar	2023-12	5
+Myanmar	2024-01	4
+Myanmar	2024-03	7
+Myanmar	2024-07	10
+Myanmar	2024-10	5
+Myanmar	2024-11	3
+Myanmar	2024-12	2
+Myanmar	2025-02	5
+Myanmar	2025-03	5
+Myanmar	2025-05	6
+Myanmar	2025-07	4
+Myanmar	2025-08	3
+Myanmar	2025-09	3
+Namibia	2023-11	2
+Namibia	2024-01	7
+Namibia	2024-03	3
+Namibia	2024-08	15
+Namibia	2024-09	6
+Namibia	2024-11	4
+Namibia	2024-12	5
+Namibia	2025-01	2
+Namibia	2025-02	8
+Namibia	2025-03	4
+Namibia	2025-04	4
+Namibia	2025-05	3
+Namibia	2025-06	3
+Namibia	2025-07	4
+Namibia	2025-08	3
+Nepal	2023-10	5
+Nepal	2023-11	2
+Nepal	2023-12	4
+Nepal	2024-01	4
+Nepal	2024-05	5
+Nepal	2024-08	3
+Nepal	2024-11	8
+Nepal	2025-02	5
+Nepal	2025-07	2
+Nepal	2025-08	4
+Netherlands	2023-10	5
+Netherlands	2023-11	6
+Netherlands	2023-12	15
+Netherlands	2024-01	6
+Netherlands	2024-02	5
+Netherlands	2024-03	5
+Netherlands	2024-05	3
+Netherlands	2024-06	8
+Netherlands	2024-07	6
+Netherlands	2024-08	7
+Netherlands	2024-09	18
+Netherlands	2024-10	3
+Netherlands	2024-11	3
+Netherlands	2024-12	5
+Netherlands	2025-01	15
+Netherlands	2025-02	3
+Netherlands	2025-03	4
+Netherlands	2025-05	5
+Netherlands	2025-06	16
+Netherlands	2025-07	13
+New Zealand	2023-10	4
+New Zealand	2024-01	7
+New Zealand	2024-02	16
+New Zealand	2024-03	4
+New Zealand	2024-04	4
+New Zealand	2024-05	10
+New Zealand	2024-06	10
+New Zealand	2024-07	7
+New Zealand	2024-08	3
+New Zealand	2024-09	9
+New Zealand	2024-10	11
+New Zealand	2024-11	10
+New Zealand	2024-12	14
+New Zealand	2025-01	3
+New Zealand	2025-02	9
+New Zealand	2025-04	9
+New Zealand	2025-05	4
+New Zealand	2025-06	8
+New Zealand	2025-07	11
+New Zealand	2025-08	11
+New Zealand	2025-09	13
+Nigeria	2023-10	9
+Nigeria	2023-11	34
+Nigeria	2023-12	37
+Nigeria	2024-01	13
+Nigeria	2024-02	22
+Nigeria	2024-03	19
+Nigeria	2024-04	19
+Nigeria	2024-05	29
+Nigeria	2024-06	45
+Nigeria	2024-07	24
+Nigeria	2024-08	19
+Nigeria	2024-09	35
+Nigeria	2024-10	28
+Nigeria	2024-11	37
+Nigeria	2024-12	27
+Nigeria	2025-01	33
+Nigeria	2025-02	33
+Nigeria	2025-03	30
+Nigeria	2025-04	24
+Nigeria	2025-05	16
+Nigeria	2025-06	23
+Nigeria	2025-07	26
+Nigeria	2025-08	44
+Nigeria	2025-09	11
+North Korea	2024-05	8
+North Korea	2024-07	6
+North Korea	2024-11	7
+North Korea	2025-02	6
+North Korea	2025-04	3
+North Korea	2025-05	7
+North Korea	2025-07	3
+North Korea	2025-08	3
+Norway	2023-10	3
+Norway	2023-11	13
+Norway	2023-12	10
+Norway	2024-01	14
+Norway	2024-03	7
+Norway	2024-04	14
+Norway	2024-05	16
+Norway	2024-07	8
+Norway	2024-08	21
+Norway	2024-09	14
+Norway	2024-10	20
+Norway	2024-11	16
+Norway	2024-12	8
+Norway	2025-01	12
+Norway	2025-02	3
+Norway	2025-03	4
+Norway	2025-04	21
+Norway	2025-05	11
+Norway	2025-06	14
+Norway	2025-07	4
+Norway	2025-08	20
+Pakistan	2023-10	5
+Pakistan	2023-11	5
+Pakistan	2023-12	16
+Pakistan	2024-01	3
+Pakistan	2024-03	6
+Pakistan	2024-04	8
+Pakistan	2024-05	3
+Pakistan	2024-06	9
+Pakistan	2024-07	7
+Pakistan	2024-08	11
+Pakistan	2024-09	8
+Pakistan	2024-10	3
+Pakistan	2024-12	9
+Pakistan	2025-01	13
+Pakistan	2025-02	14
+Pakistan	2025-03	21
+Pakistan	2025-04	15
+Pakistan	2025-05	8
+Pakistan	2025-06	5
+Pakistan	2025-07	19
+Pakistan	2025-08	12
+Pakistan	2025-09	5
+Palestine	2023-10	5
+Palestine	2023-11	11
+Palestine	2023-12	4
+Palestine	2024-01	4
+Palestine	2024-05	5
+Palestine	2024-06	5
+Palestine	2024-07	5
+Palestine	2024-08	7
+Palestine	2024-11	4
+Palestine	2024-12	6
+Palestine	2025-02	13
+Palestine	2025-05	7
+Palestine	2025-06	3
+Palestine	2025-07	3
+Panama	2023-11	5
+Panama	2023-12	8
+Panama	2024-01	11
+Panama	2024-02	14
+Panama	2024-03	10
+Panama	2024-05	6
+Panama	2024-06	10
+Panama	2024-07	26
+Panama	2024-08	14
+Panama	2024-09	15
+Panama	2024-10	13
+Panama	2024-11	6
+Panama	2025-03	4
+Panama	2025-04	16
+Panama	2025-05	5
+Panama	2025-06	10
+Panama	2025-07	4
+Panama	2025-08	3
+Paraguay	2023-11	4
+Paraguay	2023-12	3
+Paraguay	2024-07	3
+Paraguay	2024-10	4
+Paraguay	2024-12	3
+Paraguay	2025-01	2
+Paraguay	2025-04	2
+Paraguay	2025-07	4
+Paraguay	2025-08	4
+Peru	2023-10	32
+Peru	2023-11	35
+Peru	2023-12	52
+Peru	2024-01	39
+Peru	2024-02	42
+Peru	2024-03	79
+Peru	2024-04	23
+Peru	2024-05	53
+Peru	2024-06	41
+Peru	2024-07	48
+Peru	2024-08	80
+Peru	2024-09	59
+Peru	2024-10	58
+Peru	2024-11	56
+Peru	2024-12	63
+Peru	2025-01	56
+Peru	2025-02	38
+Peru	2025-03	50
+Peru	2025-04	33
+Peru	2025-05	54
+Peru	2025-06	43
+Peru	2025-07	36
+Peru	2025-08	33
+Peru	2025-09	26
+Philippines	2023-10	67
+Philippines	2023-11	108
+Philippines	2023-12	78
+Philippines	2024-01	65
+Philippines	2024-02	55
+Philippines	2024-03	111
+Philippines	2024-04	99
+Philippines	2024-05	60
+Philippines	2024-06	89
+Philippines	2024-07	115
+Philippines	2024-08	65
+Philippines	2024-09	84
+Philippines	2024-10	114
+Philippines	2024-11	95
+Philippines	2024-12	92
+Philippines	2025-01	72
+Philippines	2025-02	77
+Philippines	2025-03	120
+Philippines	2025-04	91
+Philippines	2025-05	58
+Philippines	2025-06	48
+Philippines	2025-07	87
+Philippines	2025-08	120
+Philippines	2025-09	44
+Poland	2023-10	38
+Poland	2023-11	70
+Poland	2023-12	71
+Poland	2024-01	79
+Poland	2024-02	50
+Poland	2024-03	142
+Poland	2024-04	86
+Poland	2024-05	87
+Poland	2024-06	60
+Poland	2024-07	70
+Poland	2024-08	88
+Poland	2024-09	77
+Poland	2024-10	79
+Poland	2024-11	89
+Poland	2024-12	111
+Poland	2025-01	83
+Poland	2025-02	45
+Poland	2025-03	107
+Poland	2025-04	70
+Poland	2025-05	50
+Poland	2025-06	135
+Poland	2025-07	90
+Poland	2025-08	76
+Poland	2025-09	19
+Portugal	2023-10	44
+Portugal	2023-11	99
+Portugal	2023-12	75
+Portugal	2024-01	57
+Portugal	2024-02	61
+Portugal	2024-03	50
+Portugal	2024-04	64
+Portugal	2024-05	78
+Portugal	2024-06	69
+Portugal	2024-07	80
+Portugal	2024-08	67
+Portugal	2024-09	79
+Portugal	2024-10	101
+Portugal	2024-11	104
+Portugal	2024-12	63
+Portugal	2025-01	80
+Portugal	2025-02	49
+Portugal	2025-03	94
+Portugal	2025-04	74
+Portugal	2025-05	36
+Portugal	2025-06	61
+Portugal	2025-07	70
+Portugal	2025-08	82
+Portugal	2025-09	28
+Russia	2023-10	94
+Russia	2023-11	116
+Russia	2023-12	110
+Russia	2024-01	115
+Russia	2024-02	127
+Russia	2024-03	120
+Russia	2024-04	116
+Russia	2024-05	119
+Russia	2024-06	117
+Russia	2024-07	156
+Russia	2024-08	101
+Russia	2024-09	145
+Russia	2024-10	139
+Russia	2024-11	82
+Russia	2024-12	123
+Russia	2025-01	138
+Russia	2025-02	105
+Russia	2025-03	147
+Russia	2025-04	102
+Russia	2025-05	98
+Russia	2025-06	122
+Russia	2025-07	147
+Russia	2025-08	116
+Russia	2025-09	52
+Rwanda	2023-10	4
+Rwanda	2023-11	4
+Rwanda	2023-12	14
+Rwanda	2024-03	5
+Rwanda	2024-05	9
+Rwanda	2024-10	5
+Rwanda	2025-02	4
+Rwanda	2025-06	3
+Rwanda	2025-07	5
+Rwanda	2025-08	7
+Samoa	2024-01	3
+Samoa	2024-02	4
+Samoa	2024-04	7
+Samoa	2024-07	3
+Samoa	2024-09	4
+Samoa	2024-10	5
+Samoa	2024-11	3
+Samoa	2025-03	4
+Samoa	2025-05	3
+Samoa	2025-08	8
+Serbia	2023-10	9
+Serbia	2023-11	8
+Serbia	2023-12	9
+Serbia	2024-01	29
+Serbia	2024-02	11
+Serbia	2024-04	27
+Serbia	2024-05	31
+Serbia	2024-06	13
+Serbia	2024-07	34
+Serbia	2024-08	10
+Serbia	2024-09	20
+Serbia	2024-10	28
+Serbia	2024-11	25
+Serbia	2024-12	45
+Serbia	2025-01	16
+Serbia	2025-02	17
+Serbia	2025-03	14
+Serbia	2025-04	20
+Serbia	2025-05	11
+Serbia	2025-06	15
+Serbia	2025-07	16
+Serbia	2025-08	12
+Serbia	2025-09	5
+Sierra Leone	2023-11	10
+Sierra Leone	2023-12	17
+Sierra Leone	2024-02	3
+Sierra Leone	2024-03	5
+Sierra Leone	2024-05	8
+Sierra Leone	2024-06	6
+Sierra Leone	2024-10	5
+Sierra Leone	2024-11	4
+Sierra Leone	2024-12	4
+Sierra Leone	2025-01	10
+Sierra Leone	2025-02	16
+Sierra Leone	2025-05	7
+Sierra Leone	2025-07	5
+Sierra Leone	2025-09	4
+Slovakia	2024-03	2
+Slovakia	2025-04	3
+Slovenia	2023-10	11
+Slovenia	2023-11	8
+Slovenia	2023-12	7
+Slovenia	2024-01	20
+Slovenia	2024-02	5
+Slovenia	2024-03	11
+Slovenia	2024-04	8
+Slovenia	2024-05	4
+Slovenia	2024-06	15
+Slovenia	2024-07	4
+Slovenia	2024-08	8
+Slovenia	2024-09	7
+Slovenia	2024-10	4
+Slovenia	2024-11	19
+Slovenia	2024-12	4
+Slovenia	2025-01	12
+Slovenia	2025-02	9
+Slovenia	2025-03	11
+Slovenia	2025-04	5
+Slovenia	2025-05	5
+Slovenia	2025-06	6
+Slovenia	2025-07	8
+Slovenia	2025-08	7
+South Africa	2023-10	7
+South Africa	2023-11	4
+South Africa	2023-12	12
+South Africa	2024-01	16
+South Africa	2024-02	13
+South Africa	2024-03	4
+South Africa	2024-04	10
+South Africa	2024-05	3
+South Africa	2024-06	24
+South Africa	2024-07	4
+South Africa	2024-08	5
+South Africa	2024-09	5
+South Africa	2024-10	8
+South Africa	2024-11	9
+South Africa	2024-12	15
+South Africa	2025-02	8
+South Africa	2025-03	8
+South Africa	2025-04	12
+South Africa	2025-05	12
+South Africa	2025-06	4
+South Africa	2025-07	15
+South Africa	2025-08	9
+South Korea	2023-12	3
+South Korea	2024-01	3
+South Korea	2024-03	3
+South Korea	2024-05	6
+South Korea	2024-10	4
+South Korea	2024-12	5
+South Korea	2025-01	4
+South Korea	2025-02	8
+South Korea	2025-03	13
+South Korea	2025-04	8
+South Korea	2025-06	4
+South Korea	2025-07	9
+South Korea	2025-09	7
+Spain	2023-11	7
+Spain	2024-05	16
+Spain	2024-08	4
+Spain	2024-09	4
+Spain	2025-02	5
+Spain	2025-03	3
+Spain	2025-04	9
+Spain	2025-07	4
+Spain	2025-08	9
+Sweden	2023-10	44
+Sweden	2023-11	45
+Sweden	2023-12	52
+Sweden	2024-01	61
+Sweden	2024-02	46
+Sweden	2024-03	58
+Sweden	2024-04	50
+Sweden	2024-05	34
+Sweden	2024-06	49
+Sweden	2024-07	40
+Sweden	2024-08	62
+Sweden	2024-09	30
+Sweden	2024-10	57
+Sweden	2024-11	53
+Sweden	2024-12	52
+Sweden	2025-01	54
+Sweden	2025-02	88
+Sweden	2025-03	94
+Sweden	2025-04	38
+Sweden	2025-05	37
+Sweden	2025-06	68
+Sweden	2025-07	36
+Sweden	2025-08	69
+Sweden	2025-09	37
+Syria	2023-11	11
+Syria	2023-12	8
+Syria	2024-01	3
+Syria	2024-02	10
+Syria	2024-03	11
+Syria	2024-05	4
+Syria	2024-06	17
+Syria	2024-07	15
+Syria	2024-08	4
+Syria	2024-09	15
+Syria	2024-10	26
+Syria	2024-12	24
+Syria	2025-01	7
+Syria	2025-03	12
+Syria	2025-04	14
+Syria	2025-05	8
+Syria	2025-07	5
+Syria	2025-08	14
+Syria	2025-09	6
+Taiwan	2023-11	4
+Taiwan	2024-02	6
+Taiwan	2024-03	9
+Taiwan	2024-10	4
+Taiwan	2024-12	5
+Taiwan	2025-01	4
+Taiwan	2025-02	3
+Taiwan	2025-03	4
+Taiwan	2025-04	4
+Taiwan	2025-06	4
+Tajikistan	2023-10	11
+Tajikistan	2023-11	14
+Tajikistan	2023-12	4
+Tajikistan	2024-01	5
+Tajikistan	2024-02	3
+Tajikistan	2024-03	11
+Tajikistan	2024-05	9
+Tajikistan	2024-06	8
+Tajikistan	2024-08	5
+Tajikistan	2024-09	14
+Tajikistan	2024-10	9
+Tajikistan	2024-11	9
+Tajikistan	2025-01	6
+Tajikistan	2025-03	5
+Tajikistan	2025-04	8
+Tajikistan	2025-05	12
+Tajikistan	2025-07	6
+Tajikistan	2025-09	5
+Tanzania	2023-11	4
+Tanzania	2023-12	13
+Tanzania	2024-01	7
+Tanzania	2024-02	8
+Tanzania	2024-05	2
+Tanzania	2024-06	4
+Tanzania	2024-07	3
+Tanzania	2024-09	4
+Tanzania	2024-10	3
+Tanzania	2024-11	16
+Tanzania	2024-12	4
+Tanzania	2025-03	4
+Tanzania	2025-05	12
+Tanzania	2025-07	11
+Tanzania	2025-09	3
+Thailand	2023-10	6
+Thailand	2023-11	21
+Thailand	2023-12	14
+Thailand	2024-01	31
+Thailand	2024-02	20
+Thailand	2024-03	15
+Thailand	2024-04	15
+Thailand	2024-05	7
+Thailand	2024-06	37
+Thailand	2024-07	27
+Thailand	2024-08	24
+Thailand	2024-09	18
+Thailand	2024-10	20
+Thailand	2024-11	19
+Thailand	2024-12	20
+Thailand	2025-01	31
+Thailand	2025-02	29
+Thailand	2025-03	25
+Thailand	2025-04	18
+Thailand	2025-05	12
+Thailand	2025-06	17
+Thailand	2025-07	20
+Thailand	2025-08	15
+Thailand	2025-09	9
+Tunisia	2023-11	7
+Tunisia	2023-12	12
+Tunisia	2024-01	8
+Tunisia	2024-02	19
+Tunisia	2024-03	17
+Tunisia	2024-04	3
+Tunisia	2024-05	7
+Tunisia	2024-06	14
+Tunisia	2024-07	9
+Tunisia	2024-08	23
+Tunisia	2024-09	21
+Tunisia	2024-11	21
+Tunisia	2024-12	4
+Tunisia	2025-01	4
+Tunisia	2025-02	8
+Tunisia	2025-03	12
+Tunisia	2025-04	16
+Tunisia	2025-05	14
+Tunisia	2025-06	18
+Tunisia	2025-07	18
+Tunisia	2025-08	8
+Tunisia	2025-09	9
+Uganda	2023-12	7
+Uganda	2024-10	2
+Uganda	2024-12	3
+Uganda	2025-01	5
+Ukraine	2023-10	11
+Ukraine	2023-11	37
+Ukraine	2023-12	53
+Ukraine	2024-01	15
+Ukraine	2024-02	12
+Ukraine	2024-03	25
+Ukraine	2024-04	34
+Ukraine	2024-05	33
+Ukraine	2024-06	33
+Ukraine	2024-07	30
+Ukraine	2024-08	38
+Ukraine	2024-09	27
+Ukraine	2024-10	33
+Ukraine	2024-11	18
+Ukraine	2024-12	37
+Ukraine	2025-01	53
+Ukraine	2025-02	43
+Ukraine	2025-03	37
+Ukraine	2025-04	8
+Ukraine	2025-05	49
+Ukraine	2025-06	25
+Ukraine	2025-07	17
+Ukraine	2025-08	37
+Ukraine	2025-09	17
+United Kingdom	2023-10	2
+United Kingdom	2023-11	8
+United Kingdom	2024-02	25
+United Kingdom	2024-03	4
+United Kingdom	2024-07	3
+United Kingdom	2024-10	3
+United Kingdom	2024-12	4
+United Kingdom	2025-01	4
+United Kingdom	2025-03	13
+United Kingdom	2025-04	5
+United Kingdom	2025-06	8
+United Kingdom	2025-07	8
+United Kingdom	2025-08	4
+United Kingdom	2025-09	4
+United States of America	2023-10	72
+United States of America	2023-11	98
+United States of America	2023-12	57
+United States of America	2024-01	62
+United States of America	2024-02	56
+United States of America	2024-03	83
+United States of America	2024-04	96
+United States of America	2024-05	56
+United States of America	2024-06	80
+United States of America	2024-07	31
+United States of America	2024-08	88
+United States of America	2024-09	75
+United States of America	2024-10	97
+United States of America	2024-11	55
+United States of America	2024-12	77
+United States of America	2025-01	86
+United States of America	2025-02	86
+United States of America	2025-03	92
+United States of America	2025-04	63
+United States of America	2025-05	44
+United States of America	2025-06	36
+United States of America	2025-07	92
+United States of America	2025-08	40
+United States of America	2025-09	29
+Uzbekistan	2023-11	4
+Uzbekistan	2023-12	9
+Uzbekistan	2024-03	6
+Uzbekistan	2024-04	5
+Uzbekistan	2024-06	7
+Uzbekistan	2024-08	5
+Uzbekistan	2024-10	4
+Uzbekistan	2024-11	22
+Uzbekistan	2024-12	3
+Uzbekistan	2025-01	5
+Uzbekistan	2025-02	9
+Uzbekistan	2025-03	4
+Uzbekistan	2025-04	5
+Uzbekistan	2025-06	10
+Uzbekistan	2025-08	16
+Venezuela	2023-10	3
+Venezuela	2024-04	6
+Venezuela	2024-05	4
+Venezuela	2024-06	5
+Venezuela	2024-07	8
+Venezuela	2024-08	4
+Venezuela	2024-09	4
+Venezuela	2024-11	4
+Venezuela	2024-12	6
+Venezuela	2025-01	4
+Venezuela	2025-02	3
+Venezuela	2025-04	6
+Venezuela	2025-05	4
+Venezuela	2025-08	2
+Venezuela	2025-09	3
+Vietnam	2023-10	21
+Vietnam	2023-11	22
+Vietnam	2023-12	12
+Vietnam	2024-01	18
+Vietnam	2024-02	35
+Vietnam	2024-03	19
+Vietnam	2024-04	39
+Vietnam	2024-05	7
+Vietnam	2024-06	23
+Vietnam	2024-07	23
+Vietnam	2024-08	4
+Vietnam	2024-09	8
+Vietnam	2024-10	28
+Vietnam	2024-11	3
+Vietnam	2024-12	42
+Vietnam	2025-01	20
+Vietnam	2025-02	17
+Vietnam	2025-03	25
+Vietnam	2025-04	24
+Vietnam	2025-05	4
+Vietnam	2025-06	37
+Vietnam	2025-07	7
+Vietnam	2025-08	29
+Vietnam	2025-09	3
+Yemen	2023-10	11
+Yemen	2023-11	6
+Yemen	2023-12	14
+Yemen	2024-02	5
+Yemen	2024-03	10
+Yemen	2024-04	10
+Yemen	2024-05	4
+Yemen	2024-06	4
+Yemen	2024-07	4
+Yemen	2024-08	10
+Yemen	2024-10	8
+Yemen	2024-11	6
+Yemen	2025-02	10
+Yemen	2025-03	5
+Yemen	2025-04	9
+Yemen	2025-05	8
+Yemen	2025-06	3
+Yemen	2025-09	10

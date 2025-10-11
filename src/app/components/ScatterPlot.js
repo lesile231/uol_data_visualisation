@@ -3,9 +3,9 @@
 import { useMemo } from 'react';
 
 export default function ScatterPlot({ data, xKey, yKey, xLabel, yLabel, color = '#3b82f6' }) {
-  const { points, xScale, yScale, xTicks, yTicks } = useMemo(() => {
+  const { points, xScale, yScale, xTicks, yTicks, trendLine, coloredPoints } = useMemo(() => {
     if (!data || data.length === 0) {
-      return { points: [], xScale: () => 0, yScale: () => 0, xTicks: [], yTicks: [] };
+      return { points: [], xScale: () => 0, yScale: () => 0, xTicks: [], yTicks: [], trendLine: null, coloredPoints: [] };
     }
 
     const width = 600;
@@ -29,10 +29,38 @@ export default function ScatterPlot({ data, xKey, yKey, xLabel, yLabel, color = 
     const yScale = (value) => 
       height - padding.bottom - ((value - yMin) / yRange) * (height - padding.top - padding.bottom);
 
-    const points = data.map(d => ({
+    // Calculate linear regression for trend line
+    const n = data.length;
+    const sumX = xValues.reduce((a, b) => a + b, 0);
+    const sumY = yValues.reduce((a, b) => a + b, 0);
+    const sumXY = data.reduce((sum, d) => sum + d[xKey] * d[yKey], 0);
+    const sumX2 = xValues.reduce((sum, x) => sum + x * x, 0);
+    
+    const slope = (n * sumXY - sumX * sumY) / (n * sumX2 - sumX * sumX);
+    const intercept = (sumY - slope * sumX) / n;
+    
+    const trendLine = {
+      x1: xScale(xMin),
+      y1: yScale(slope * xMin + intercept),
+      x2: xScale(xMax),
+      y2: yScale(slope * xMax + intercept)
+    };
+
+    // Color code points based on price range (for price chart)
+    const getPointColor = (d) => {
+      if (xKey === 'avg_price') {
+        if (d[xKey] < 10) return '#60a5fa'; // Light blue - Low price
+        if (d[xKey] < 15) return '#f59e0b'; // Orange - Medium price
+        return '#ef4444'; // Red - High price
+      }
+      return color;
+    };
+
+    const coloredPoints = data.map(d => ({
       x: xScale(d[xKey]),
       y: yScale(d[yKey]),
-      data: d
+      data: d,
+      color: getPointColor(d)
     }));
 
     // Generate ticks
@@ -48,8 +76,8 @@ export default function ScatterPlot({ data, xKey, yKey, xLabel, yLabel, color = 
       label: value.toFixed(0)
     }));
 
-    return { points, xScale, yScale, xTicks, yTicks, width, height, padding };
-  }, [data, xKey, yKey]);
+    return { points: coloredPoints, xScale, yScale, xTicks, yTicks, width, height, padding, trendLine, coloredPoints };
+  }, [data, xKey, yKey, color]);
 
   if (!data || data.length === 0) {
     return (
@@ -185,6 +213,20 @@ export default function ScatterPlot({ data, xKey, yKey, xLabel, yLabel, color = 
           {yLabel}
         </text>
 
+        {/* Trend line */}
+        {trendLine && (
+          <line
+            x1={trendLine.x1}
+            y1={trendLine.y1}
+            x2={trendLine.x2}
+            y2={trendLine.y2}
+            stroke="#dc2626"
+            strokeWidth="2"
+            strokeDasharray="5,5"
+            opacity="0.6"
+          />
+        )}
+
         {/* Data points */}
         {points.map((point, i) => (
           <circle
@@ -192,8 +234,8 @@ export default function ScatterPlot({ data, xKey, yKey, xLabel, yLabel, color = 
             cx={point.x}
             cy={point.y}
             r="3"
-            fill={color}
-            opacity="0.7"
+            fill={point.color}
+            opacity="0.6"
             stroke="#000000"
             strokeWidth="0.5"
             className="hover:opacity-100 transition-opacity cursor-pointer"
@@ -201,6 +243,23 @@ export default function ScatterPlot({ data, xKey, yKey, xLabel, yLabel, color = 
             <title>{`${point.data.title}\n${xLabel}: ${point.data[xKey]}\n${yLabel}: ${point.data[yKey]}`}</title>
           </circle>
         ))}
+
+        {/* Legend for price chart */}
+        {xKey === 'avg_price' && (
+          <g transform={`translate(${width - 150}, ${padding.top + 10})`}>
+            <rect x="0" y="0" width="140" height="75" fill="white" stroke="#d1d5db" strokeWidth="1" rx="4" />
+            <text x="10" y="15" fontSize="11" fontWeight="600" fontFamily="serif" fill="#374151">Price Range</text>
+            
+            <circle cx="15" cy="30" r="4" fill="#60a5fa" />
+            <text x="25" y="34" fontSize="10" fontFamily="serif" fill="#374151">Low (&lt;$10)</text>
+            
+            <circle cx="15" cy="48" r="4" fill="#f59e0b" />
+            <text x="25" y="52" fontSize="10" fontFamily="serif" fill="#374151">Medium ($10-$15)</text>
+            
+            <circle cx="15" cy="66" r="4" fill="#ef4444" />
+            <text x="25" y="70" fontSize="10" fontFamily="serif" fill="#374151">High (&gt;$15)</text>
+          </g>
+        )}
       </svg>
     </div>
   );

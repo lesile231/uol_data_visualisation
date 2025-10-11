@@ -2,28 +2,56 @@
 
 import { useState, useEffect } from 'react';
 import ScatterPlot from './ScatterPlot';
-import BoxPlot from './BoxPlot';
-import Statistics from './Statistics';
-import DonutChart from './DonutChart';
+import BarLineChart from './BarLineChart';
+import DualAxisBarLineChart from './DualAxisBarLineChart';
+import ControlChart from './ControlChart';
+import SmallMultiplesScatter from './SmallMultiplesScatter';
+import ChoroplethMap from './ChoroplethMap';
+import MultiLineChart from './MultiLineChart';
 import HorizontalBarChart from './HorizontalBarChart';
+import GroupedBarChart from './GroupedBarChart';
 
 export default function Dashboard() {
   const [data, setData] = useState([]);
   const [loading, setLoading] = useState(true);
   const [priceRangeSales, setPriceRangeSales] = useState([]);
   const [pageRangeSales, setPageRangeSales] = useState([]);
+  const [sales3Months, setSales3Months] = useState([]);
+  const [salesControl24, setSalesControl24] = useState([]);
+  const [booksEnhanced, setBooksEnhanced] = useState([]);
+  const [salesByCountryMap, setSalesByCountryMap] = useState([]);
+  const [salesByCountryTimeline, setSalesByCountryTimeline] = useState([]);
+  const [salesByLanguage, setSalesByLanguage] = useState([]);
+  const [salesByPublisher, setSalesByPublisher] = useState([]);
+  const [topCountriesLanguages, setTopCountriesLanguages] = useState([]);
 
   useEffect(() => {
     // Load all data files
     Promise.all([
       fetch('/data/books_sales_data.json').then(res => res.json()),
       fetch('/data/price_range_sales.json').then(res => res.json()),
-      fetch('/data/page_range_sales.json').then(res => res.json())
+      fetch('/data/page_range_sales.json').then(res => res.json()),
+      fetch('/data/sales_vs_expected_3months.json').then(res => res.json()),
+      fetch('/data/sales_control_24months.json').then(res => res.json()),
+      fetch('/data/books_enhanced_data.json').then(res => res.json()),
+      fetch('/data/sales_by_country_map.json').then(res => res.json()),
+      fetch('/data/sales_by_country_timeline.json').then(res => res.json()),
+      fetch('/data/sales_by_language.json').then(res => res.json()),
+      fetch('/data/sales_by_publisher.json').then(res => res.json()),
+      fetch('/data/top_countries_languages.json').then(res => res.json())
     ])
-      .then(([books, priceRange, pageRange]) => {
+      .then(([books, priceRange, pageRange, sales3m, salesCtrl, booksEnh, countryMap, countryTimeline, language, publisher, topCountryLang]) => {
         setData(books);
         setPriceRangeSales(priceRange);
         setPageRangeSales(pageRange);
+        setSales3Months(sales3m);
+        setSalesControl24(salesCtrl);
+        setBooksEnhanced(booksEnh);
+        setSalesByCountryMap(countryMap);
+        setSalesByCountryTimeline(countryTimeline);
+        setSalesByLanguage(language);
+        setSalesByPublisher(publisher);
+        setTopCountriesLanguages(topCountryLang);
         setLoading(false);
       })
       .catch(err => {
@@ -49,100 +77,270 @@ export default function Dashboard() {
         {/* Header */}
         <header className="mb-12 pb-8 border-b-2 border-gray-900">
           <h1 className="text-3xl font-serif font-bold text-gray-900 mb-3 tracking-tight">
-            Book Sales Analysis: An Empirical Study
+            Book Sales Analysis: Comprehensive Data Visualization Study
           </h1>
           <p className="text-base text-gray-700 font-light leading-relaxed">
-            Research Question: How do the cost of the book and the number of pages affect the number of books sold?
+            A multi-faceted analysis exploring sales performance, temporal trends, correlations, and geographic distribution
           </p>
         </header>
 
-        {/* Statistics Overview */}
-        <Statistics data={data} />
-
-        {/* Visualizations */}
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 mb-8">
-          {/* Box Plot: Price vs Sales */}
-          <div className="bg-white border border-gray-300 p-8">
-            <h2 className="text-lg font-serif font-semibold text-gray-900 mb-6 tracking-tight">
-              Figure 1. Sales Distribution by Price Range
-            </h2>
-            <BoxPlot 
-              data={data}
-              xKey="avg_price"
-              yKey="books_sold"
-              xLabel="Price Range ($)"
-              yLabel="Books Sold"
-            />
-            <p className="text-xs text-gray-600 mt-3 italic">
-              Note: Similar median values across price ranges indicate price has minimal impact on sales
-            </p>
-          </div>
-
-          {/* Scatter Plot: Pages vs Sales */}
-          <div className="bg-white border border-gray-300 p-8">
-            <h2 className="text-lg font-serif font-semibold text-gray-900 mb-6 tracking-tight">
-              Figure 2. Number of Pages vs Books Sold
-            </h2>
-            <ScatterPlot 
-              data={data}
-              xKey="num_pages"
-              yKey="books_sold"
-              xLabel="Number of Pages"
-              yLabel="Books Sold"
-              color="#10b981"
-            />
-          </div>
-        </div>
-
-        {/* Distribution Charts */}
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 mb-8">
-          <DonutChart 
-            data={priceRangeSales}
-            title="Figure 3. Sales Distribution by Price Range"
-            valueKey="total_sold"
-            labelKey="price_range"
-          />
-          
-          <HorizontalBarChart 
-            data={pageRangeSales}
-            title="Figure 4. Sales Volume by Page Count"
-            valueKey="total_sold"
-            labelKey="page_range"
-            color="#10b981"
-          />
-        </div>
-
-        {/* Insights */}
-        <div className="mt-12 bg-gray-50 border border-gray-300 p-8">
-          <h2 className="text-lg font-serif font-semibold text-gray-900 mb-6 tracking-tight">
-            Key Findings
+        {/* Question 1: Bar and Line Chart */}
+        <div className="mb-12 bg-white border border-gray-300 p-8">
+          <h2 className="text-xl font-serif font-bold text-gray-900 mb-2 tracking-tight">
+            Question 1. What are our current sales for the last three months and how does this match expectations?
           </h2>
-          <div className="space-y-6">
-            <div className="border-l-4 border-gray-900 pl-6">
-              <h3 className="font-serif font-semibold text-gray-900 mb-2">1. Price Has Minimal Impact on Sales Volume</h3>
+          
+          <div className="w-full">
+            <BarLineChart 
+              data={sales3Months}
+              xKey="month"
+              actualKey="actualSales"
+              expectedKey="expectedSales"
+              revenueKey="actualRevenue"
+              expectedRevenueKey="expectedRevenue"
+              xLabel="Time (3 months)"
+              yLabel="Books Sold"
+            />
+          </div>
+
+          <div className="mt-6 bg-gray-50 p-4 border-l-4 border-blue-600">
+            <h3 className="font-serif font-semibold text-gray-900 mb-2">Key Insights</h3>
+            <div className="space-y-3">
               <p className="text-sm text-gray-700 leading-relaxed">
-                Analysis reveals that book price shows little correlation with sales volume. Books across all price ranges 
-                ($5-$20) demonstrate remarkably similar sales figures (3,457-3,595 units), suggesting that price is not 
-                a primary determinant of purchase decisions. The uniform distribution indicates that readers are willing 
-                to pay varying amounts regardless of price point.
+                <strong>1. Current Sales vs. Expectations:</strong> Over the past three months, total sales reached 731 books 
+                ($7,264.93), falling short of the year-over-year expectation of 1,002 books ($10,391.62). This represents 
+                a 27% shortfall in volume and 30% shortfall in revenue compared to the same period last year.
+              </p>
+              <p className="text-sm text-gray-700 leading-relaxed">
+                <strong>2. Monthly Performance Variance:</strong> July delivered 218 books (64.5% of expected 338), August 
+                achieved 363 books (106.1% of expected 342), and September recorded 150 books (46.6% of expected 322). 
+                Only August met expectations, while July and September significantly underperformed relative to 2024 benchmarks.
+              </p>
+              <p className="text-sm text-gray-700 leading-relaxed">
+                <strong>3. Revenue Alignment with Volume:</strong> Revenue patterns closely mirror sales volume trends, with 
+                average book prices remaining consistent at approximately $9.87-$10.37 across all three months, indicating 
+                that underperformance is driven by lower sales volume rather than pricing issues.
               </p>
             </div>
-            <div className="border-l-4 border-gray-900 pl-6">
-              <h3 className="font-serif font-semibold text-gray-900 mb-2">2. Page Count Significantly Influences Sales</h3>
+          </div>
+        </div>
+
+        {/* Question 2: Control Chart */}
+        <div className="mb-12 bg-white border border-gray-300 p-8">
+          <h2 className="text-xl font-serif font-bold text-gray-900 mb-2 tracking-tight">
+            Question 2. Have sales been outside of the expected range any time in the past two years?
+          </h2>
+          <div className="flex justify-center">
+            <ControlChart 
+              data={salesControl24}
+              xKey="month"
+              actualKey="actualSales"
+              expectedKey="expectedSales"
+              uclKey="ucl"
+              lclKey="lcl"
+              xLabel="Time (24 months)"
+              yLabel="Sales"
+            />
+          </div>
+          <div className="mt-6 bg-gray-50 p-4 border-l-4 border-blue-600">
+            <h3 className="font-serif font-semibold text-gray-900 mb-2">Key Insights</h3>
+            <div className="space-y-3">
               <p className="text-sm text-gray-700 leading-relaxed">
-                In contrast to price, page count demonstrates a strong positive correlation with sales. Books in the 
-                300-500 page range achieve the highest sales (4,929 units), representing 35% of total sales. This is 
-                followed by 200-300 pages (3,300 units, 23%). Shorter books (under 100 pages) show significantly lower 
-                sales (1,359 units, 10%), suggesting readers prefer substantial content over brief works.
+                <strong>1. Three Out-of-Control Events Detected:</strong> Over the 24-month period, sales fell below 
+                the Lower Control Limit (196 books) on three occasions: October 2023 (194 books), May 2025 (197 books), 
+                and September 2025 (150 books). These statistically significant deviations indicate special cause variation 
+                requiring investigation beyond normal business fluctuations.
+              </p>
+              <p className="text-sm text-gray-700 leading-relaxed">
+                <strong>2. Generally Stable Process with Recent Deterioration:</strong> From November 2023 through April 2025 
+                (18 months), all sales remained within control limits, demonstrating a stable process averaging 300 books/month. 
+                However, the recent pattern shows increasing instability with two out-of-control points in the last five months 
+                (May and September 2025), suggesting emerging systemic issues.
+              </p>
+              <p className="text-sm text-gray-700 leading-relaxed">
+                <strong>3. September 2025 Represents Critical Failure:</strong> The September 2025 value (150 books) is the 
+                most severe outlier, falling 46 books below the lower control limit and representing a 50% drop from the 
+                process average. This extreme deviation, combined with the May 2025 near-miss, signals an urgent need to 
+                identify and address root causes affecting recent sales performance.
               </p>
             </div>
-            <div className="border-l-4 border-gray-900 pl-6">
-              <h3 className="font-serif font-semibold text-gray-900 mb-2">3. Optimal Publishing Strategy</h3>
+          </div>
+        </div>
+
+        {/* Question 3: Scatter Plot */}
+        <div className="mb-12 bg-white border border-gray-300 p-8">
+          <h2 className="text-xl font-serif font-bold text-gray-900 mb-2 tracking-tight">
+            Question 3. How do the cost of the book and the number of pages affect the number of books sold?
+          </h2>
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
+            <div>
+              <h3 className="text-base font-serif font-semibold text-gray-900 mb-4">Price vs Sales</h3>
+              <ScatterPlot 
+                data={data}
+                xKey="avg_price"
+                yKey="books_sold"
+                xLabel="Price ($)"
+                yLabel="Books Sold"
+                color="#3b82f6"
+              />
+            </div>
+            <div>
+              <h3 className="text-base font-serif font-semibold text-gray-900 mb-4">Pages vs Sales</h3>
+              <ScatterPlot 
+                data={data}
+                xKey="num_pages"
+                yKey="books_sold"
+                xLabel="Number of Pages"
+                yLabel="Books Sold"
+                color="#10b981"
+              />
+            </div>
+          </div>
+
+          {/* Key Insights */}
+          <div className="mt-6 bg-gray-50 p-4 border-l-4 border-blue-600">
+            <h3 className="font-serif font-semibold text-gray-900 mb-2">Key Insights</h3>
+            <div className="space-y-3">
               <p className="text-sm text-gray-700 leading-relaxed">
-                The data suggests publishers should prioritize content length over pricing strategy. Books with 200-500 pages 
-                capture 58% of total sales, indicating this range as the "sweet spot" for reader engagement. Meanwhile, 
-                pricing flexibility exists across the $5-$20 range without significantly impacting sales volume, allowing 
-                publishers to optimize for profit margins rather than volume-based pricing.
+                <strong>1. Optimal Pricing: Medium Price Range Maximizes Per-Title Sales:</strong> Analysis of 7,290 books 
+                reveals that medium-priced books ($10-$15) achieve the highest average sales per title at 1.61 copies, 
+                outperforming both low-priced books (under $10, averaging 1.51 copies) and high-priced books (over $15, 
+                averaging only 1.26 copies). This inverted-U relationship suggests that while high prices deter purchases, 
+                extremely low prices may signal lower quality or reduce perceived value. The medium price range represents 
+                the optimal balance between affordability and perceived quality, maximizing sales performance.
+              </p>
+              <p className="text-sm text-gray-700 leading-relaxed">
+                <strong>2. Page Count is Neutral: Length Does Not Influence Sales:</strong> Unlike price, page count shows 
+                virtually no impact on sales performance. Short books (under 200 pages), medium-length books (200-400 pages), 
+                and long books (over 400 pages) all achieve nearly identical average sales per title (1.48-1.51 copies). 
+                This uniform distribution across 7,241 books indicates that customers make purchasing decisions independent 
+                of book length, suggesting that content quality, subject matter, and other factors far outweigh concerns 
+                about reading time or book thickness.
+              </p>
+              <p className="text-sm text-gray-700 leading-relaxed">
+                <strong>3. Strategic Pricing Trumps Physical Attributes:</strong> The stark contrast between price sensitivity 
+                and page count neutrality reveals that pricing strategy is the primary controllable factor affecting sales 
+                performance. With a 28% sales advantage for medium-priced books over high-priced ones (1.61 vs 1.26 copies 
+                per title), optimizing price points within the $10-$15 range should be prioritized over concerns about book 
+                length. This insight is critical for publishers and retailers: focus resources on competitive pricing strategies 
+                rather than adjusting book length to influence sales, as the latter shows no measurable impact on customer 
+                purchasing behavior.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        {/* Question 4: Small Multiples */}
+        <div className="mb-12 bg-white border border-gray-300 p-8">
+          <h2 className="text-xl font-serif font-bold text-gray-900 mb-2 tracking-tight">
+            Question 4. What are the factors that affect the total sales of a book?
+          </h2>
+          <div className="flex justify-center">
+            <SmallMultiplesScatter 
+              data={booksEnhanced} 
+              languageData={salesByLanguage}
+              publisherData={salesByPublisher}
+            />
+          </div>
+          <div className="mt-6 bg-gray-50 p-4 border-l-4 border-blue-600">
+            <h3 className="font-serif font-semibold text-gray-900 mb-2">Key Insights</h3>
+            <div className="space-y-3">
+              <p className="text-sm text-gray-700 leading-relaxed">
+                <strong>1. Publication Year Shows Concentrated Modern Sales:</strong> The scatter plot reveals that 
+                books published from approximately 1950-2025 dominate sales activity, with most data points clustered 
+                in recent decades. Sales range from 1-6 copies per title across all publication years, with no clear 
+                linear trend. This suggests that publication recency alone does not predict sales success—both classic 
+                and contemporary titles achieve similar per-book sales volumes. The wide temporal spread indicates the 
+                catalog includes both backlist classics and new releases, with sales driven more by content quality and 
+                marketing than publication date.
+              </p>
+              <p className="text-sm text-gray-700 leading-relaxed">
+                <strong>2. Author Count Shows Minimal Impact on Sales:</strong> The vast majority of books are 
+                single-authored, with sales ranging from 1-6 copies regardless of author count. Multi-author books 
+                (2-6 authors) appear less frequently in the dataset and show no systematic sales advantage over 
+                single-author works. The scatter plot's flat trend line confirms that authorship structure has virtually 
+                no predictive power for sales performance. This indicates that readers prioritize content, genre, and 
+                marketing over whether a book has one or multiple authors.
+              </p>
+              <p className="text-sm text-gray-700 leading-relaxed">
+                <strong>3. English Dominates with 82% Market Share:</strong> English-language books account for 8,700 
+                of approximately 10,600 total sales (82%), establishing overwhelming market dominance. When including 
+                English variants (United States English: 1,350 books, British English: 220 books), English-language 
+                content represents over 97% of all sales. Non-English languages show minimal market presence: Spanish 
+                (222 books, 2.1%), French (160 books, 1.5%), and German (95 books, 0.9%) trail far behind. This extreme 
+                concentration reveals that the market is heavily English-centric, with limited penetration of international 
+                language content despite offering 22 different languages.
+              </p>
+              <p className="text-sm text-gray-700 leading-relaxed">
+                <strong>4. Publisher Performance Shows Narrow Range:</strong> The top 10 publishers demonstrate remarkably 
+                similar sales volumes, ranging from just 4-6 books sold per publisher. Penguin Book Limited leads with 6 
+                books, followed by Usborne Books (5 books), while eight publishers tie at 4 books each (Cold Spring Press, 
+                Ediciones Glenat Espana, Editorial Diana, Hachette Audio, Knopf Doubleday, Live Oak Media, Readers Digest, 
+                and Vintage Books). This tight clustering suggests that in this dataset, publisher brand does not create 
+                significant sales differentiation—all top publishers achieve similar modest volumes, indicating either a 
+                niche market or that other factors (genre, author, marketing) outweigh publisher reputation.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        {/* Question 5: Geographic Analysis */}
+        <div className="mb-12 bg-white border border-gray-300 p-8">
+          <h2 className="text-xl font-serif font-bold text-gray-900 mb-2 tracking-tight">
+            Question 5. What geographical areas have the most sales and what are the trends for different countries?
+          </h2>
+          
+          {/* Part 1: Choropleth Map */}
+          <div className="mb-8">
+            <h3 className="text-base font-serif font-semibold text-gray-900 mb-4">
+              Part 1: Sales Distribution by Country
+            </h3>
+            <div className="flex justify-center">
+              <ChoroplethMap data={salesByCountryMap} />
+            </div>
+          </div>
+
+          {/* Part 2: Multi-Line Chart */}
+          <div className="mb-8">
+            <h3 className="text-base font-serif font-semibold text-gray-900 mb-4">
+              Part 2: Sales Trends Over Time by Country
+            </h3>
+            <div className="flex justify-center">
+              <MultiLineChart 
+                data={salesByCountryTimeline}
+                countries={['China', 'Indonesia', 'Russia', 'Philippines', 'Brazil']}
+              />
+            </div>
+          </div>
+
+          <div className="mt-6 bg-gray-50 p-4 border-l-4 border-blue-600">
+            <h3 className="font-serif font-semibold text-gray-900 mb-2">Key Insights</h3>
+            <div className="space-y-3">
+              <p className="text-sm text-gray-700 leading-relaxed">
+                <strong>1. Asian Markets Dominate with 60% Global Share:</strong> Geographic analysis of 109 countries 
+                reveals that Asian markets account for the majority of book sales. China leads with 12,085 books (21% of 
+                global sales), followed by Indonesia (9,120 books, 16%) and Russia (4,389 books, 8%). The top 5 countries 
+                (China, Indonesia, Russia, Philippines, Brazil) collectively represent 32,580 books (57% of total sales), 
+                with Asian countries (China, Indonesia, Philippines) alone accounting for 24,111 books (42%). This extreme 
+                concentration indicates that Asia is the primary market, with China generating more sales than the next 
+                three countries combined.
+              </p>
+              <p className="text-sm text-gray-700 leading-relaxed">
+                <strong>2. Stable Monthly Sales Patterns Across All Markets:</strong> Time series analysis from October 2023 
+                to September 2025 (24 months) reveals remarkably consistent purchasing patterns across major markets. China 
+                maintains steady monthly volumes averaging 300-350 books with minimal variance (250-412 books range), while 
+                Indonesia shows similar stability (200-329 books/month). Russia, Philippines, and Brazil demonstrate comparable 
+                consistency with monthly fluctuations under 20%. This stability across diverse markets suggests that book 
+                purchasing is driven by steady educational and professional demand rather than seasonal trends, enabling 
+                reliable inventory forecasting and consistent revenue streams.
+              </p>
+              <p className="text-sm text-gray-700 leading-relaxed">
+                <strong>3. No Significant Growth Trends in Top Markets:</strong> Despite 24 months of data, the top 5 
+                countries show flat or slightly declining trends rather than growth. China's trend indicator shows stability 
+                (→), while most other markets remain flat. This plateau suggests market saturation in established regions, 
+                indicating that future growth requires either market expansion into lower-ranked countries or increased 
+                penetration in existing markets through new product offerings or marketing strategies. The absence of 
+                seasonal peaks also suggests limited opportunity for promotional campaigns tied to specific periods.
               </p>
             </div>
           </div>

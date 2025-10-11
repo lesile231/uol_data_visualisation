@@ -1,0 +1,110 @@
+country_name	num_books	total_books_sold
+China	7130	12085
+Indonesia	6101	9120
+Russia	3673	4389
+Philippines	2512	2906
+Brazil	2550	2866
+Poland	2503	2806
+France	2213	2482
+United States of America	2214	2466
+Portugal	2129	2385
+Sweden	1750	1950
+Peru	1586	1730
+Colombia	1191	1255
+Czech Republic	1091	1129
+Ukraine	1070	1112
+Canada	990	1093
+Greece	909	967
+Nigeria	913	946
+Japan	880	909
+Mexico	822	839
+Armenia	803	822
+Thailand	708	726
+Vietnam	668	701
+Iran	671	684
+Serbia	643	656
+Argentina	456	464
+Cameroon	421	455
+Tunisia	437	442
+Guatemala	409	421
+Afghanistan	406	411
+Finland	394	398
+Madagascar	376	383
+Azerbaijan	370	375
+Belarus	371	374
+South Africa	363	365
+Norway	355	359
+Syria	346	350
+Malaysia	348	349
+Comoros	340	346
+Costa Rica	314	319
+Pakistan	304	304
+Mongolia	293	294
+Kenya	293	294
+Croatia	272	276
+Panama	255	257
+Netherlands	242	247
+New Zealand	242	244
+Cyprus	229	230
+Slovenia	227	229
+Honduras	223	223
+Bulgaria	216	216
+Yemen	212	216
+Democratic Republic of the Congo	202	206
+Ireland	202	203
+Haiti	175	177
+Bhutan	175	177
+Bangladesh	171	172
+Tajikistan	169	172
+Tanzania	164	167
+Uzbekistan	165	166
+Cuba	160	160
+Albania	157	158
+Sierra Leone	156	157
+Morocco	137	139
+Mali	131	132
+Guinea	119	121
+South Korea	120	121
+Australia	116	117
+United Kingdom	115	115
+Moldova	113	114
+Micronesia	108	109
+Montenegro	109	109
+Dominican Republic	107	107
+Venezuela	99	101
+Hungary	100	100
+Macedonia	99	99
+Kiribati	98	98
+Palestine	97	97
+Myanmar	95	95
+Ethiopia	93	93
+Spain	92	92
+Namibia	86	86
+Taiwan	83	83
+Egypt	81	81
+Lesotho	79	79
+Israel	79	79
+Rwanda	78	78
+Burkina Faso	75	75
+Equatorial Guinea	71	71
+Georgia	71	71
+Kyrgyzstan	70	70
+Malta	68	68
+North Korea	68	68
+Samoa	65	65
+Denmark	64	65
+Latvia	64	64
+Kosovo	63	63
+Luxembourg	60	61
+Kazakhstan	58	58
+Nepal	54	55
+Estonia	53	53
+Germany	51	51
+Libya	51	51
+Ghana	45	45
+French Polynesia	42	42
+Ecuador	41	41
+Paraguay	41	41
+Ivory Coast	37	37
+Uganda	29	29
+Slovakia	13	13

@@ -1,0 +1,62 @@
+[
+  {
+    "publisher_name": "Penguin Book Limited",
+    "num_books": 1,
+    "total_books_sold": 6,
+    "avg_books_sold_per_title": 6
+  },
+  {
+    "publisher_name": "Usborne Books",
+    "num_books": 1,
+    "total_books_sold": 5,
+    "avg_books_sold_per_title": 5
+  },
+  {
+    "publisher_name": "Cold Spring Press",
+    "num_books": 1,
+    "total_books_sold": 4,
+    "avg_books_sold_per_title": 4
+  },
+  {
+    "publisher_name": "Ediciones Glenat Espana",
+    "num_books": 1,
+    "total_books_sold": 4,
+    "avg_books_sold_per_title": 4
+  },
+  {
+    "publisher_name": "Editorial Diana",
+    "num_books": 1,
+    "total_books_sold": 4,
+    "avg_books_sold_per_title": 4
+  },
+  {
+    "publisher_name": "Hachette Audio",
+    "num_books": 1,
+    "total_books_sold": 4,
+    "avg_books_sold_per_title": 4
+  },
+  {
+    "publisher_name": "Knopf Doubleday Publishing Group",
+    "num_books": 1,
+    "total_books_sold": 4,
+    "avg_books_sold_per_title": 4
+  },
+  {
+    "publisher_name": "Live Oak Media",
+    "num_books": 1,
+    "total_books_sold": 4,
+    "avg_books_sold_per_title": 4
+  },
+  {
+    "publisher_name": "Readers Digest.",
+    "num_books": 1,
+    "total_books_sold": 4,
+    "avg_books_sold_per_title": 4
+  },
+  {
+    "publisher_name": "Vintage Books a division of Random House",
+    "num_books": 1,
+    "total_books_sold": 4,
+    "avg_books_sold_per_title": 4
+  }
+]

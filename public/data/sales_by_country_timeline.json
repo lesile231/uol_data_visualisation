@@ -1,0 +1,9012 @@
+[
+  {
+    "country_name": "Afghanistan",
+    "month": "2023-10",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Afghanistan",
+    "month": "2023-11",
+    "books_sold": 10
+  },
+  {
+    "country_name": "Afghanistan",
+    "month": "2024-01",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Afghanistan",
+    "month": "2024-02",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Afghanistan",
+    "month": "2024-03",
+    "books_sold": 12
+  },
+  {
+    "country_name": "Afghanistan",
+    "month": "2024-04",
+    "books_sold": 7
+  },
+  {
+    "country_name": "Afghanistan",
+    "month": "2024-06",
+    "books_sold": 37
+  },
+  {
+    "country_name": "Afghanistan",
+    "month": "2024-07",
+    "books_sold": 24
+  },
+  {
+    "country_name": "Afghanistan",
+    "month": "2024-08",
+    "books_sold": 10
+  },
+  {
+    "country_name": "Afghanistan",
+    "month": "2024-09",
+    "books_sold": 13
+  },
+  {
+    "country_name": "Afghanistan",
+    "month": "2024-10",
+    "books_sold": 29
+  },
+  {
+    "country_name": "Afghanistan",
+    "month": "2024-11",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Afghanistan",
+    "month": "2024-12",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Afghanistan",
+    "month": "2025-01",
+    "books_sold": 22
+  },
+  {
+    "country_name": "Afghanistan",
+    "month": "2025-02",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Afghanistan",
+    "month": "2025-03",
+    "books_sold": 12
+  },
+  {
+    "country_name": "Afghanistan",
+    "month": "2025-04",
+    "books_sold": 15
+  },
+  {
+    "country_name": "Afghanistan",
+    "month": "2025-05",
+    "books_sold": 5
+  },
+  {
+    "country_name": "Afghanistan",
+    "month": "2025-06",
+    "books_sold": 25
+  },
+  {
+    "country_name": "Afghanistan",
+    "month": "2025-07",
+    "books_sold": 9
+  },
+  {
+    "country_name": "Afghanistan",
+    "month": "2025-08",
+    "books_sold": 25
+  },
+  {
+    "country_name": "Albania",
+    "month": "2023-10",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Albania",
+    "month": "2023-12",
+    "books_sold": 9
+  },
+  {
+    "country_name": "Albania",
+    "month": "2024-03",
+    "books_sold": 9
+  },
+  {
+    "country_name": "Albania",
+    "month": "2024-04",
+    "books_sold": 7
+  },
+  {
+    "country_name": "Albania",
+    "month": "2024-06",
+    "books_sold": 11
+  },
+  {
+    "country_name": "Albania",
+    "month": "2024-07",
+    "books_sold": 5
+  },
+  {
+    "country_name": "Albania",
+    "month": "2024-09",
+    "books_sold": 5
+  },
+  {
+    "country_name": "Albania",
+    "month": "2024-10",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Albania",
+    "month": "2024-11",
+    "books_sold": 12
+  },
+  {
+    "country_name": "Albania",
+    "month": "2025-01",
+    "books_sold": 2
+  },
+  {
+    "country_name": "Albania",
+    "month": "2025-03",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Albania",
+    "month": "2025-04",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Albania",
+    "month": "2025-05",
+    "books_sold": 5
+  },
+  {
+    "country_name": "Albania",
+    "month": "2025-06",
+    "books_sold": 7
+  },
+  {
+    "country_name": "Albania",
+    "month": "2025-07",
+    "books_sold": 5
+  },
+  {
+    "country_name": "Albania",
+    "month": "2025-08",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Argentina",
+    "month": "2023-10",
+    "books_sold": 12
+  },
+  {
+    "country_name": "Argentina",
+    "month": "2023-11",
+    "books_sold": 10
+  },
+  {
+    "country_name": "Argentina",
+    "month": "2024-01",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Argentina",
+    "month": "2024-02",
+    "books_sold": 22
+  },
+  {
+    "country_name": "Argentina",
+    "month": "2024-03",
+    "books_sold": 8
+  },
+  {
+    "country_name": "Argentina",
+    "month": "2024-05",
+    "books_sold": 12
+  },
+  {
+    "country_name": "Argentina",
+    "month": "2024-06",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Argentina",
+    "month": "2024-07",
+    "books_sold": 6
+  },
+  {
+    "country_name": "Argentina",
+    "month": "2024-08",
+    "books_sold": 22
+  },
+  {
+    "country_name": "Argentina",
+    "month": "2024-09",
+    "books_sold": 12
+  },
+  {
+    "country_name": "Argentina",
+    "month": "2024-10",
+    "books_sold": 15
+  },
+  {
+    "country_name": "Argentina",
+    "month": "2024-11",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Argentina",
+    "month": "2024-12",
+    "books_sold": 18
+  },
+  {
+    "country_name": "Argentina",
+    "month": "2025-01",
+    "books_sold": 9
+  },
+  {
+    "country_name": "Argentina",
+    "month": "2025-02",
+    "books_sold": 39
+  },
+  {
+    "country_name": "Argentina",
+    "month": "2025-03",
+    "books_sold": 21
+  },
+  {
+    "country_name": "Argentina",
+    "month": "2025-04",
+    "books_sold": 18
+  },
+  {
+    "country_name": "Argentina",
+    "month": "2025-05",
+    "books_sold": 17
+  },
+  {
+    "country_name": "Argentina",
+    "month": "2025-06",
+    "books_sold": 19
+  },
+  {
+    "country_name": "Argentina",
+    "month": "2025-07",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Argentina",
+    "month": "2025-08",
+    "books_sold": 15
+  },
+  {
+    "country_name": "Argentina",
+    "month": "2025-09",
+    "books_sold": 6
+  },
+  {
+    "country_name": "Armenia",
+    "month": "2023-10",
+    "books_sold": 19
+  },
+  {
+    "country_name": "Armenia",
+    "month": "2023-11",
+    "books_sold": 11
+  },
+  {
+    "country_name": "Armenia",
+    "month": "2023-12",
+    "books_sold": 27
+  },
+  {
+    "country_name": "Armenia",
+    "month": "2024-01",
+    "books_sold": 23
+  },
+  {
+    "country_name": "Armenia",
+    "month": "2024-02",
+    "books_sold": 14
+  },
+  {
+    "country_name": "Armenia",
+    "month": "2024-03",
+    "books_sold": 35
+  },
+  {
+    "country_name": "Armenia",
+    "month": "2024-04",
+    "books_sold": 31
+  },
+  {
+    "country_name": "Armenia",
+    "month": "2024-05",
+    "books_sold": 37
+  },
+  {
+    "country_name": "Armenia",
+    "month": "2024-06",
+    "books_sold": 20
+  },
+  {
+    "country_name": "Armenia",
+    "month": "2024-07",
+    "books_sold": 21
+  },
+  {
+    "country_name": "Armenia",
+    "month": "2024-08",
+    "books_sold": 8
+  },
+  {
+    "country_name": "Armenia",
+    "month": "2024-09",
+    "books_sold": 8
+  },
+  {
+    "country_name": "Armenia",
+    "month": "2024-10",
+    "books_sold": 35
+  },
+  {
+    "country_name": "Armenia",
+    "month": "2024-11",
+    "books_sold": 9
+  },
+  {
+    "country_name": "Armenia",
+    "month": "2024-12",
+    "books_sold": 31
+  },
+  {
+    "country_name": "Armenia",
+    "month": "2025-01",
+    "books_sold": 16
+  },
+  {
+    "country_name": "Armenia",
+    "month": "2025-02",
+    "books_sold": 25
+  },
+  {
+    "country_name": "Armenia",
+    "month": "2025-03",
+    "books_sold": 22
+  },
+  {
+    "country_name": "Armenia",
+    "month": "2025-04",
+    "books_sold": 19
+  },
+  {
+    "country_name": "Armenia",
+    "month": "2025-05",
+    "books_sold": 38
+  },
+  {
+    "country_name": "Armenia",
+    "month": "2025-06",
+    "books_sold": 17
+  },
+  {
+    "country_name": "Armenia",
+    "month": "2025-07",
+    "books_sold": 39
+  },
+  {
+    "country_name": "Armenia",
+    "month": "2025-08",
+    "books_sold": 26
+  },
+  {
+    "country_name": "Armenia",
+    "month": "2025-09",
+    "books_sold": 17
+  },
+  {
+    "country_name": "Australia",
+    "month": "2023-10",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Australia",
+    "month": "2024-01",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Australia",
+    "month": "2024-03",
+    "books_sold": 6
+  },
+  {
+    "country_name": "Australia",
+    "month": "2024-04",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Australia",
+    "month": "2024-06",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Australia",
+    "month": "2024-08",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Australia",
+    "month": "2024-10",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Australia",
+    "month": "2024-11",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Australia",
+    "month": "2024-12",
+    "books_sold": 2
+  },
+  {
+    "country_name": "Australia",
+    "month": "2025-02",
+    "books_sold": 6
+  },
+  {
+    "country_name": "Australia",
+    "month": "2025-03",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Australia",
+    "month": "2025-04",
+    "books_sold": 10
+  },
+  {
+    "country_name": "Australia",
+    "month": "2025-05",
+    "books_sold": 8
+  },
+  {
+    "country_name": "Australia",
+    "month": "2025-07",
+    "books_sold": 10
+  },
+  {
+    "country_name": "Azerbaijan",
+    "month": "2023-11",
+    "books_sold": 6
+  },
+  {
+    "country_name": "Azerbaijan",
+    "month": "2023-12",
+    "books_sold": 5
+  },
+  {
+    "country_name": "Azerbaijan",
+    "month": "2024-01",
+    "books_sold": 15
+  },
+  {
+    "country_name": "Azerbaijan",
+    "month": "2024-02",
+    "books_sold": 8
+  },
+  {
+    "country_name": "Azerbaijan",
+    "month": "2024-03",
+    "books_sold": 25
+  },
+  {
+    "country_name": "Azerbaijan",
+    "month": "2024-04",
+    "books_sold": 16
+  },
+  {
+    "country_name": "Azerbaijan",
+    "month": "2024-05",
+    "books_sold": 19
+  },
+  {
+    "country_name": "Azerbaijan",
+    "month": "2024-06",
+    "books_sold": 8
+  },
+  {
+    "country_name": "Azerbaijan",
+    "month": "2024-07",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Azerbaijan",
+    "month": "2024-08",
+    "books_sold": 7
+  },
+  {
+    "country_name": "Azerbaijan",
+    "month": "2024-09",
+    "books_sold": 14
+  },
+  {
+    "country_name": "Azerbaijan",
+    "month": "2024-10",
+    "books_sold": 9
+  },
+  {
+    "country_name": "Azerbaijan",
+    "month": "2024-11",
+    "books_sold": 9
+  },
+  {
+    "country_name": "Azerbaijan",
+    "month": "2024-12",
+    "books_sold": 14
+  },
+  {
+    "country_name": "Azerbaijan",
+    "month": "2025-01",
+    "books_sold": 14
+  },
+  {
+    "country_name": "Azerbaijan",
+    "month": "2025-02",
+    "books_sold": 8
+  },
+  {
+    "country_name": "Azerbaijan",
+    "month": "2025-03",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Azerbaijan",
+    "month": "2025-04",
+    "books_sold": 7
+  },
+  {
+    "country_name": "Azerbaijan",
+    "month": "2025-05",
+    "books_sold": 7
+  },
+  {
+    "country_name": "Azerbaijan",
+    "month": "2025-06",
+    "books_sold": 8
+  },
+  {
+    "country_name": "Azerbaijan",
+    "month": "2025-07",
+    "books_sold": 13
+  },
+  {
+    "country_name": "Azerbaijan",
+    "month": "2025-08",
+    "books_sold": 22
+  },
+  {
+    "country_name": "Azerbaijan",
+    "month": "2025-09",
+    "books_sold": 15
+  },
+  {
+    "country_name": "Bangladesh",
+    "month": "2023-10",
+    "books_sold": 6
+  },
+  {
+    "country_name": "Bangladesh",
+    "month": "2023-11",
+    "books_sold": 5
+  },
+  {
+    "country_name": "Bangladesh",
+    "month": "2023-12",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Bangladesh",
+    "month": "2024-01",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Bangladesh",
+    "month": "2024-02",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Bangladesh",
+    "month": "2024-03",
+    "books_sold": 9
+  },
+  {
+    "country_name": "Bangladesh",
+    "month": "2024-05",
+    "books_sold": 14
+  },
+  {
+    "country_name": "Bangladesh",
+    "month": "2024-06",
+    "books_sold": 6
+  },
+  {
+    "country_name": "Bangladesh",
+    "month": "2024-07",
+    "books_sold": 5
+  },
+  {
+    "country_name": "Bangladesh",
+    "month": "2024-08",
+    "books_sold": 9
+  },
+  {
+    "country_name": "Bangladesh",
+    "month": "2024-09",
+    "books_sold": 9
+  },
+  {
+    "country_name": "Bangladesh",
+    "month": "2024-10",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Bangladesh",
+    "month": "2024-12",
+    "books_sold": 16
+  },
+  {
+    "country_name": "Bangladesh",
+    "month": "2025-01",
+    "books_sold": 5
+  },
+  {
+    "country_name": "Bangladesh",
+    "month": "2025-02",
+    "books_sold": 10
+  },
+  {
+    "country_name": "Bangladesh",
+    "month": "2025-03",
+    "books_sold": 6
+  },
+  {
+    "country_name": "Bangladesh",
+    "month": "2025-04",
+    "books_sold": 9
+  },
+  {
+    "country_name": "Bangladesh",
+    "month": "2025-06",
+    "books_sold": 6
+  },
+  {
+    "country_name": "Bangladesh",
+    "month": "2025-07",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Bangladesh",
+    "month": "2025-08",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Bangladesh",
+    "month": "2025-09",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Belarus",
+    "month": "2023-10",
+    "books_sold": 6
+  },
+  {
+    "country_name": "Belarus",
+    "month": "2023-11",
+    "books_sold": 15
+  },
+  {
+    "country_name": "Belarus",
+    "month": "2023-12",
+    "books_sold": 8
+  },
+  {
+    "country_name": "Belarus",
+    "month": "2024-01",
+    "books_sold": 14
+  },
+  {
+    "country_name": "Belarus",
+    "month": "2024-02",
+    "books_sold": 5
+  },
+  {
+    "country_name": "Belarus",
+    "month": "2024-04",
+    "books_sold": 6
+  },
+  {
+    "country_name": "Belarus",
+    "month": "2024-05",
+    "books_sold": 2
+  },
+  {
+    "country_name": "Belarus",
+    "month": "2024-06",
+    "books_sold": 8
+  },
+  {
+    "country_name": "Belarus",
+    "month": "2024-07",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Belarus",
+    "month": "2024-08",
+    "books_sold": 20
+  },
+  {
+    "country_name": "Belarus",
+    "month": "2024-09",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Belarus",
+    "month": "2024-10",
+    "books_sold": 8
+  },
+  {
+    "country_name": "Belarus",
+    "month": "2024-11",
+    "books_sold": 6
+  },
+  {
+    "country_name": "Belarus",
+    "month": "2024-12",
+    "books_sold": 23
+  },
+  {
+    "country_name": "Belarus",
+    "month": "2025-01",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Belarus",
+    "month": "2025-02",
+    "books_sold": 9
+  },
+  {
+    "country_name": "Belarus",
+    "month": "2025-03",
+    "books_sold": 7
+  },
+  {
+    "country_name": "Belarus",
+    "month": "2025-04",
+    "books_sold": 11
+  },
+  {
+    "country_name": "Belarus",
+    "month": "2025-05",
+    "books_sold": 7
+  },
+  {
+    "country_name": "Belarus",
+    "month": "2025-06",
+    "books_sold": 9
+  },
+  {
+    "country_name": "Belarus",
+    "month": "2025-07",
+    "books_sold": 14
+  },
+  {
+    "country_name": "Belarus",
+    "month": "2025-08",
+    "books_sold": 14
+  },
+  {
+    "country_name": "Bhutan",
+    "month": "2023-10",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Bhutan",
+    "month": "2023-11",
+    "books_sold": 6
+  },
+  {
+    "country_name": "Bhutan",
+    "month": "2024-01",
+    "books_sold": 15
+  },
+  {
+    "country_name": "Bhutan",
+    "month": "2024-06",
+    "books_sold": 7
+  },
+  {
+    "country_name": "Bhutan",
+    "month": "2024-07",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Bhutan",
+    "month": "2024-08",
+    "books_sold": 10
+  },
+  {
+    "country_name": "Bhutan",
+    "month": "2024-09",
+    "books_sold": 14
+  },
+  {
+    "country_name": "Bhutan",
+    "month": "2024-11",
+    "books_sold": 8
+  },
+  {
+    "country_name": "Bhutan",
+    "month": "2024-12",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Bhutan",
+    "month": "2025-01",
+    "books_sold": 5
+  },
+  {
+    "country_name": "Bhutan",
+    "month": "2025-03",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Bhutan",
+    "month": "2025-04",
+    "books_sold": 8
+  },
+  {
+    "country_name": "Bhutan",
+    "month": "2025-05",
+    "books_sold": 9
+  },
+  {
+    "country_name": "Bhutan",
+    "month": "2025-06",
+    "books_sold": 11
+  },
+  {
+    "country_name": "Bhutan",
+    "month": "2025-08",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Brazil",
+    "month": "2023-10",
+    "books_sold": 56
+  },
+  {
+    "country_name": "Brazil",
+    "month": "2023-11",
+    "books_sold": 56
+  },
+  {
+    "country_name": "Brazil",
+    "month": "2023-12",
+    "books_sold": 77
+  },
+  {
+    "country_name": "Brazil",
+    "month": "2024-01",
+    "books_sold": 61
+  },
+  {
+    "country_name": "Brazil",
+    "month": "2024-02",
+    "books_sold": 63
+  },
+  {
+    "country_name": "Brazil",
+    "month": "2024-03",
+    "books_sold": 79
+  },
+  {
+    "country_name": "Brazil",
+    "month": "2024-04",
+    "books_sold": 100
+  },
+  {
+    "country_name": "Brazil",
+    "month": "2024-05",
+    "books_sold": 52
+  },
+  {
+    "country_name": "Brazil",
+    "month": "2024-06",
+    "books_sold": 93
+  },
+  {
+    "country_name": "Brazil",
+    "month": "2024-07",
+    "books_sold": 112
+  },
+  {
+    "country_name": "Brazil",
+    "month": "2024-08",
+    "books_sold": 58
+  },
+  {
+    "country_name": "Brazil",
+    "month": "2024-09",
+    "books_sold": 105
+  },
+  {
+    "country_name": "Brazil",
+    "month": "2024-10",
+    "books_sold": 107
+  },
+  {
+    "country_name": "Brazil",
+    "month": "2024-11",
+    "books_sold": 56
+  },
+  {
+    "country_name": "Brazil",
+    "month": "2024-12",
+    "books_sold": 75
+  },
+  {
+    "country_name": "Brazil",
+    "month": "2025-01",
+    "books_sold": 104
+  },
+  {
+    "country_name": "Brazil",
+    "month": "2025-02",
+    "books_sold": 66
+  },
+  {
+    "country_name": "Brazil",
+    "month": "2025-03",
+    "books_sold": 94
+  },
+  {
+    "country_name": "Brazil",
+    "month": "2025-04",
+    "books_sold": 71
+  },
+  {
+    "country_name": "Brazil",
+    "month": "2025-05",
+    "books_sold": 87
+  },
+  {
+    "country_name": "Brazil",
+    "month": "2025-06",
+    "books_sold": 80
+  },
+  {
+    "country_name": "Brazil",
+    "month": "2025-07",
+    "books_sold": 78
+  },
+  {
+    "country_name": "Brazil",
+    "month": "2025-08",
+    "books_sold": 72
+  },
+  {
+    "country_name": "Brazil",
+    "month": "2025-09",
+    "books_sold": 38
+  },
+  {
+    "country_name": "Bulgaria",
+    "month": "2023-12",
+    "books_sold": 14
+  },
+  {
+    "country_name": "Bulgaria",
+    "month": "2024-02",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Bulgaria",
+    "month": "2024-03",
+    "books_sold": 6
+  },
+  {
+    "country_name": "Bulgaria",
+    "month": "2024-05",
+    "books_sold": 8
+  },
+  {
+    "country_name": "Bulgaria",
+    "month": "2024-06",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Bulgaria",
+    "month": "2024-07",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Bulgaria",
+    "month": "2024-09",
+    "books_sold": 7
+  },
+  {
+    "country_name": "Bulgaria",
+    "month": "2024-10",
+    "books_sold": 7
+  },
+  {
+    "country_name": "Bulgaria",
+    "month": "2024-11",
+    "books_sold": 6
+  },
+  {
+    "country_name": "Bulgaria",
+    "month": "2024-12",
+    "books_sold": 17
+  },
+  {
+    "country_name": "Bulgaria",
+    "month": "2025-01",
+    "books_sold": 12
+  },
+  {
+    "country_name": "Bulgaria",
+    "month": "2025-02",
+    "books_sold": 12
+  },
+  {
+    "country_name": "Bulgaria",
+    "month": "2025-03",
+    "books_sold": 16
+  },
+  {
+    "country_name": "Bulgaria",
+    "month": "2025-04",
+    "books_sold": 5
+  },
+  {
+    "country_name": "Bulgaria",
+    "month": "2025-05",
+    "books_sold": 5
+  },
+  {
+    "country_name": "Bulgaria",
+    "month": "2025-06",
+    "books_sold": 5
+  },
+  {
+    "country_name": "Bulgaria",
+    "month": "2025-07",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Bulgaria",
+    "month": "2025-08",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Bulgaria",
+    "month": "2025-09",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Burkina Faso",
+    "month": "2023-11",
+    "books_sold": 6
+  },
+  {
+    "country_name": "Burkina Faso",
+    "month": "2023-12",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Burkina Faso",
+    "month": "2024-01",
+    "books_sold": 5
+  },
+  {
+    "country_name": "Burkina Faso",
+    "month": "2024-03",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Burkina Faso",
+    "month": "2024-08",
+    "books_sold": 8
+  },
+  {
+    "country_name": "Burkina Faso",
+    "month": "2024-09",
+    "books_sold": 6
+  },
+  {
+    "country_name": "Burkina Faso",
+    "month": "2024-11",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Burkina Faso",
+    "month": "2024-12",
+    "books_sold": 5
+  },
+  {
+    "country_name": "Burkina Faso",
+    "month": "2025-03",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Burkina Faso",
+    "month": "2025-05",
+    "books_sold": 5
+  },
+  {
+    "country_name": "Burkina Faso",
+    "month": "2025-08",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Cameroon",
+    "month": "2023-10",
+    "books_sold": 7
+  },
+  {
+    "country_name": "Cameroon",
+    "month": "2023-11",
+    "books_sold": 20
+  },
+  {
+    "country_name": "Cameroon",
+    "month": "2024-01",
+    "books_sold": 5
+  },
+  {
+    "country_name": "Cameroon",
+    "month": "2024-02",
+    "books_sold": 14
+  },
+  {
+    "country_name": "Cameroon",
+    "month": "2024-03",
+    "books_sold": 15
+  },
+  {
+    "country_name": "Cameroon",
+    "month": "2024-04",
+    "books_sold": 11
+  },
+  {
+    "country_name": "Cameroon",
+    "month": "2024-05",
+    "books_sold": 22
+  },
+  {
+    "country_name": "Cameroon",
+    "month": "2024-06",
+    "books_sold": 11
+  },
+  {
+    "country_name": "Cameroon",
+    "month": "2024-07",
+    "books_sold": 9
+  },
+  {
+    "country_name": "Cameroon",
+    "month": "2024-08",
+    "books_sold": 10
+  },
+  {
+    "country_name": "Cameroon",
+    "month": "2024-09",
+    "books_sold": 14
+  },
+  {
+    "country_name": "Cameroon",
+    "month": "2024-10",
+    "books_sold": 11
+  },
+  {
+    "country_name": "Cameroon",
+    "month": "2024-11",
+    "books_sold": 8
+  },
+  {
+    "country_name": "Cameroon",
+    "month": "2024-12",
+    "books_sold": 8
+  },
+  {
+    "country_name": "Cameroon",
+    "month": "2025-01",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Cameroon",
+    "month": "2025-02",
+    "books_sold": 8
+  },
+  {
+    "country_name": "Cameroon",
+    "month": "2025-03",
+    "books_sold": 22
+  },
+  {
+    "country_name": "Cameroon",
+    "month": "2025-04",
+    "books_sold": 7
+  },
+  {
+    "country_name": "Cameroon",
+    "month": "2025-05",
+    "books_sold": 33
+  },
+  {
+    "country_name": "Cameroon",
+    "month": "2025-06",
+    "books_sold": 26
+  },
+  {
+    "country_name": "Cameroon",
+    "month": "2025-07",
+    "books_sold": 9
+  },
+  {
+    "country_name": "Cameroon",
+    "month": "2025-08",
+    "books_sold": 23
+  },
+  {
+    "country_name": "Cameroon",
+    "month": "2025-09",
+    "books_sold": 7
+  },
+  {
+    "country_name": "Canada",
+    "month": "2023-10",
+    "books_sold": 9
+  },
+  {
+    "country_name": "Canada",
+    "month": "2023-11",
+    "books_sold": 30
+  },
+  {
+    "country_name": "Canada",
+    "month": "2023-12",
+    "books_sold": 26
+  },
+  {
+    "country_name": "Canada",
+    "month": "2024-01",
+    "books_sold": 20
+  },
+  {
+    "country_name": "Canada",
+    "month": "2024-02",
+    "books_sold": 26
+  },
+  {
+    "country_name": "Canada",
+    "month": "2024-03",
+    "books_sold": 35
+  },
+  {
+    "country_name": "Canada",
+    "month": "2024-04",
+    "books_sold": 32
+  },
+  {
+    "country_name": "Canada",
+    "month": "2024-05",
+    "books_sold": 55
+  },
+  {
+    "country_name": "Canada",
+    "month": "2024-06",
+    "books_sold": 20
+  },
+  {
+    "country_name": "Canada",
+    "month": "2024-07",
+    "books_sold": 22
+  },
+  {
+    "country_name": "Canada",
+    "month": "2024-08",
+    "books_sold": 46
+  },
+  {
+    "country_name": "Canada",
+    "month": "2024-09",
+    "books_sold": 27
+  },
+  {
+    "country_name": "Canada",
+    "month": "2024-10",
+    "books_sold": 43
+  },
+  {
+    "country_name": "Canada",
+    "month": "2024-11",
+    "books_sold": 33
+  },
+  {
+    "country_name": "Canada",
+    "month": "2024-12",
+    "books_sold": 18
+  },
+  {
+    "country_name": "Canada",
+    "month": "2025-01",
+    "books_sold": 49
+  },
+  {
+    "country_name": "Canada",
+    "month": "2025-02",
+    "books_sold": 52
+  },
+  {
+    "country_name": "Canada",
+    "month": "2025-03",
+    "books_sold": 14
+  },
+  {
+    "country_name": "Canada",
+    "month": "2025-04",
+    "books_sold": 34
+  },
+  {
+    "country_name": "Canada",
+    "month": "2025-05",
+    "books_sold": 28
+  },
+  {
+    "country_name": "Canada",
+    "month": "2025-06",
+    "books_sold": 26
+  },
+  {
+    "country_name": "Canada",
+    "month": "2025-07",
+    "books_sold": 22
+  },
+  {
+    "country_name": "Canada",
+    "month": "2025-08",
+    "books_sold": 27
+  },
+  {
+    "country_name": "Canada",
+    "month": "2025-09",
+    "books_sold": 8
+  },
+  {
+    "country_name": "China",
+    "month": "2023-10",
+    "books_sold": 236
+  },
+  {
+    "country_name": "China",
+    "month": "2023-11",
+    "books_sold": 319
+  },
+  {
+    "country_name": "China",
+    "month": "2023-12",
+    "books_sold": 331
+  },
+  {
+    "country_name": "China",
+    "month": "2024-01",
+    "books_sold": 367
+  },
+  {
+    "country_name": "China",
+    "month": "2024-02",
+    "books_sold": 306
+  },
+  {
+    "country_name": "China",
+    "month": "2024-03",
+    "books_sold": 349
+  },
+  {
+    "country_name": "China",
+    "month": "2024-04",
+    "books_sold": 315
+  },
+  {
+    "country_name": "China",
+    "month": "2024-05",
+    "books_sold": 350
+  },
+  {
+    "country_name": "China",
+    "month": "2024-06",
+    "books_sold": 412
+  },
+  {
+    "country_name": "China",
+    "month": "2024-07",
+    "books_sold": 296
+  },
+  {
+    "country_name": "China",
+    "month": "2024-08",
+    "books_sold": 342
+  },
+  {
+    "country_name": "China",
+    "month": "2024-09",
+    "books_sold": 305
+  },
+  {
+    "country_name": "China",
+    "month": "2024-10",
+    "books_sold": 363
+  },
+  {
+    "country_name": "China",
+    "month": "2024-11",
+    "books_sold": 387
+  },
+  {
+    "country_name": "China",
+    "month": "2024-12",
+    "books_sold": 397
+  },
+  {
+    "country_name": "China",
+    "month": "2025-01",
+    "books_sold": 317
+  },
+  {
+    "country_name": "China",
+    "month": "2025-02",
+    "books_sold": 288
+  },
+  {
+    "country_name": "China",
+    "month": "2025-03",
+    "books_sold": 402
+  },
+  {
+    "country_name": "China",
+    "month": "2025-04",
+    "books_sold": 222
+  },
+  {
+    "country_name": "China",
+    "month": "2025-05",
+    "books_sold": 299
+  },
+  {
+    "country_name": "China",
+    "month": "2025-06",
+    "books_sold": 399
+  },
+  {
+    "country_name": "China",
+    "month": "2025-07",
+    "books_sold": 409
+  },
+  {
+    "country_name": "China",
+    "month": "2025-08",
+    "books_sold": 359
+  },
+  {
+    "country_name": "China",
+    "month": "2025-09",
+    "books_sold": 176
+  },
+  {
+    "country_name": "Colombia",
+    "month": "2023-10",
+    "books_sold": 34
+  },
+  {
+    "country_name": "Colombia",
+    "month": "2023-11",
+    "books_sold": 51
+  },
+  {
+    "country_name": "Colombia",
+    "month": "2023-12",
+    "books_sold": 26
+  },
+  {
+    "country_name": "Colombia",
+    "month": "2024-01",
+    "books_sold": 52
+  },
+  {
+    "country_name": "Colombia",
+    "month": "2024-02",
+    "books_sold": 18
+  },
+  {
+    "country_name": "Colombia",
+    "month": "2024-03",
+    "books_sold": 17
+  },
+  {
+    "country_name": "Colombia",
+    "month": "2024-04",
+    "books_sold": 32
+  },
+  {
+    "country_name": "Colombia",
+    "month": "2024-05",
+    "books_sold": 33
+  },
+  {
+    "country_name": "Colombia",
+    "month": "2024-06",
+    "books_sold": 13
+  },
+  {
+    "country_name": "Colombia",
+    "month": "2024-07",
+    "books_sold": 41
+  },
+  {
+    "country_name": "Colombia",
+    "month": "2024-08",
+    "books_sold": 32
+  },
+  {
+    "country_name": "Colombia",
+    "month": "2024-09",
+    "books_sold": 25
+  },
+  {
+    "country_name": "Colombia",
+    "month": "2024-10",
+    "books_sold": 63
+  },
+  {
+    "country_name": "Colombia",
+    "month": "2024-11",
+    "books_sold": 36
+  },
+  {
+    "country_name": "Colombia",
+    "month": "2024-12",
+    "books_sold": 23
+  },
+  {
+    "country_name": "Colombia",
+    "month": "2025-01",
+    "books_sold": 39
+  },
+  {
+    "country_name": "Colombia",
+    "month": "2025-02",
+    "books_sold": 45
+  },
+  {
+    "country_name": "Colombia",
+    "month": "2025-03",
+    "books_sold": 50
+  },
+  {
+    "country_name": "Colombia",
+    "month": "2025-04",
+    "books_sold": 34
+  },
+  {
+    "country_name": "Colombia",
+    "month": "2025-05",
+    "books_sold": 52
+  },
+  {
+    "country_name": "Colombia",
+    "month": "2025-06",
+    "books_sold": 18
+  },
+  {
+    "country_name": "Colombia",
+    "month": "2025-07",
+    "books_sold": 57
+  },
+  {
+    "country_name": "Colombia",
+    "month": "2025-08",
+    "books_sold": 29
+  },
+  {
+    "country_name": "Colombia",
+    "month": "2025-09",
+    "books_sold": 14
+  },
+  {
+    "country_name": "Comoros",
+    "month": "2023-10",
+    "books_sold": 6
+  },
+  {
+    "country_name": "Comoros",
+    "month": "2023-11",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Comoros",
+    "month": "2023-12",
+    "books_sold": 14
+  },
+  {
+    "country_name": "Comoros",
+    "month": "2024-01",
+    "books_sold": 17
+  },
+  {
+    "country_name": "Comoros",
+    "month": "2024-02",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Comoros",
+    "month": "2024-03",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Comoros",
+    "month": "2024-04",
+    "books_sold": 19
+  },
+  {
+    "country_name": "Comoros",
+    "month": "2024-05",
+    "books_sold": 19
+  },
+  {
+    "country_name": "Comoros",
+    "month": "2024-06",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Comoros",
+    "month": "2024-07",
+    "books_sold": 9
+  },
+  {
+    "country_name": "Comoros",
+    "month": "2024-08",
+    "books_sold": 9
+  },
+  {
+    "country_name": "Comoros",
+    "month": "2024-09",
+    "books_sold": 15
+  },
+  {
+    "country_name": "Comoros",
+    "month": "2024-10",
+    "books_sold": 15
+  },
+  {
+    "country_name": "Comoros",
+    "month": "2024-11",
+    "books_sold": 7
+  },
+  {
+    "country_name": "Comoros",
+    "month": "2024-12",
+    "books_sold": 9
+  },
+  {
+    "country_name": "Comoros",
+    "month": "2025-01",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Comoros",
+    "month": "2025-02",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Comoros",
+    "month": "2025-03",
+    "books_sold": 15
+  },
+  {
+    "country_name": "Comoros",
+    "month": "2025-04",
+    "books_sold": 19
+  },
+  {
+    "country_name": "Comoros",
+    "month": "2025-05",
+    "books_sold": 8
+  },
+  {
+    "country_name": "Comoros",
+    "month": "2025-06",
+    "books_sold": 8
+  },
+  {
+    "country_name": "Comoros",
+    "month": "2025-07",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Comoros",
+    "month": "2025-08",
+    "books_sold": 11
+  },
+  {
+    "country_name": "Comoros",
+    "month": "2025-09",
+    "books_sold": 10
+  },
+  {
+    "country_name": "Costa Rica",
+    "month": "2023-10",
+    "books_sold": 10
+  },
+  {
+    "country_name": "Costa Rica",
+    "month": "2023-11",
+    "books_sold": 12
+  },
+  {
+    "country_name": "Costa Rica",
+    "month": "2023-12",
+    "books_sold": 14
+  },
+  {
+    "country_name": "Costa Rica",
+    "month": "2024-01",
+    "books_sold": 10
+  },
+  {
+    "country_name": "Costa Rica",
+    "month": "2024-02",
+    "books_sold": 12
+  },
+  {
+    "country_name": "Costa Rica",
+    "month": "2024-05",
+    "books_sold": 25
+  },
+  {
+    "country_name": "Costa Rica",
+    "month": "2024-06",
+    "books_sold": 9
+  },
+  {
+    "country_name": "Costa Rica",
+    "month": "2024-07",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Costa Rica",
+    "month": "2024-09",
+    "books_sold": 17
+  },
+  {
+    "country_name": "Costa Rica",
+    "month": "2024-10",
+    "books_sold": 25
+  },
+  {
+    "country_name": "Costa Rica",
+    "month": "2024-11",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Costa Rica",
+    "month": "2024-12",
+    "books_sold": 7
+  },
+  {
+    "country_name": "Costa Rica",
+    "month": "2025-01",
+    "books_sold": 14
+  },
+  {
+    "country_name": "Costa Rica",
+    "month": "2025-02",
+    "books_sold": 6
+  },
+  {
+    "country_name": "Costa Rica",
+    "month": "2025-04",
+    "books_sold": 11
+  },
+  {
+    "country_name": "Costa Rica",
+    "month": "2025-05",
+    "books_sold": 9
+  },
+  {
+    "country_name": "Costa Rica",
+    "month": "2025-06",
+    "books_sold": 15
+  },
+  {
+    "country_name": "Costa Rica",
+    "month": "2025-07",
+    "books_sold": 7
+  },
+  {
+    "country_name": "Costa Rica",
+    "month": "2025-08",
+    "books_sold": 6
+  },
+  {
+    "country_name": "Costa Rica",
+    "month": "2025-09",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Croatia",
+    "month": "2023-10",
+    "books_sold": 16
+  },
+  {
+    "country_name": "Croatia",
+    "month": "2023-11",
+    "books_sold": 5
+  },
+  {
+    "country_name": "Croatia",
+    "month": "2023-12",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Croatia",
+    "month": "2024-01",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Croatia",
+    "month": "2024-03",
+    "books_sold": 20
+  },
+  {
+    "country_name": "Croatia",
+    "month": "2024-04",
+    "books_sold": 5
+  },
+  {
+    "country_name": "Croatia",
+    "month": "2024-05",
+    "books_sold": 17
+  },
+  {
+    "country_name": "Croatia",
+    "month": "2024-06",
+    "books_sold": 20
+  },
+  {
+    "country_name": "Croatia",
+    "month": "2024-07",
+    "books_sold": 8
+  },
+  {
+    "country_name": "Croatia",
+    "month": "2024-08",
+    "books_sold": 14
+  },
+  {
+    "country_name": "Croatia",
+    "month": "2024-09",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Croatia",
+    "month": "2024-10",
+    "books_sold": 8
+  },
+  {
+    "country_name": "Croatia",
+    "month": "2024-11",
+    "books_sold": 15
+  },
+  {
+    "country_name": "Croatia",
+    "month": "2024-12",
+    "books_sold": 10
+  },
+  {
+    "country_name": "Croatia",
+    "month": "2025-01",
+    "books_sold": 16
+  },
+  {
+    "country_name": "Croatia",
+    "month": "2025-02",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Croatia",
+    "month": "2025-03",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Croatia",
+    "month": "2025-04",
+    "books_sold": 9
+  },
+  {
+    "country_name": "Croatia",
+    "month": "2025-05",
+    "books_sold": 7
+  },
+  {
+    "country_name": "Croatia",
+    "month": "2025-06",
+    "books_sold": 8
+  },
+  {
+    "country_name": "Croatia",
+    "month": "2025-07",
+    "books_sold": 7
+  },
+  {
+    "country_name": "Croatia",
+    "month": "2025-08",
+    "books_sold": 10
+  },
+  {
+    "country_name": "Cuba",
+    "month": "2023-10",
+    "books_sold": 5
+  },
+  {
+    "country_name": "Cuba",
+    "month": "2023-11",
+    "books_sold": 17
+  },
+  {
+    "country_name": "Cuba",
+    "month": "2023-12",
+    "books_sold": 5
+  },
+  {
+    "country_name": "Cuba",
+    "month": "2024-01",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Cuba",
+    "month": "2024-02",
+    "books_sold": 6
+  },
+  {
+    "country_name": "Cuba",
+    "month": "2024-03",
+    "books_sold": 10
+  },
+  {
+    "country_name": "Cuba",
+    "month": "2024-04",
+    "books_sold": 14
+  },
+  {
+    "country_name": "Cuba",
+    "month": "2024-05",
+    "books_sold": 5
+  },
+  {
+    "country_name": "Cuba",
+    "month": "2024-08",
+    "books_sold": 2
+  },
+  {
+    "country_name": "Cuba",
+    "month": "2024-11",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Cuba",
+    "month": "2025-02",
+    "books_sold": 10
+  },
+  {
+    "country_name": "Cuba",
+    "month": "2025-03",
+    "books_sold": 15
+  },
+  {
+    "country_name": "Cuba",
+    "month": "2025-06",
+    "books_sold": 7
+  },
+  {
+    "country_name": "Cuba",
+    "month": "2025-07",
+    "books_sold": 6
+  },
+  {
+    "country_name": "Cuba",
+    "month": "2025-08",
+    "books_sold": 8
+  },
+  {
+    "country_name": "Cuba",
+    "month": "2025-09",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Cyprus",
+    "month": "2023-10",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Cyprus",
+    "month": "2023-11",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Cyprus",
+    "month": "2023-12",
+    "books_sold": 7
+  },
+  {
+    "country_name": "Cyprus",
+    "month": "2024-01",
+    "books_sold": 11
+  },
+  {
+    "country_name": "Cyprus",
+    "month": "2024-03",
+    "books_sold": 9
+  },
+  {
+    "country_name": "Cyprus",
+    "month": "2024-04",
+    "books_sold": 8
+  },
+  {
+    "country_name": "Cyprus",
+    "month": "2024-05",
+    "books_sold": 7
+  },
+  {
+    "country_name": "Cyprus",
+    "month": "2024-06",
+    "books_sold": 10
+  },
+  {
+    "country_name": "Cyprus",
+    "month": "2024-07",
+    "books_sold": 7
+  },
+  {
+    "country_name": "Cyprus",
+    "month": "2024-08",
+    "books_sold": 6
+  },
+  {
+    "country_name": "Cyprus",
+    "month": "2024-09",
+    "books_sold": 6
+  },
+  {
+    "country_name": "Cyprus",
+    "month": "2024-11",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Cyprus",
+    "month": "2024-12",
+    "books_sold": 10
+  },
+  {
+    "country_name": "Cyprus",
+    "month": "2025-01",
+    "books_sold": 8
+  },
+  {
+    "country_name": "Cyprus",
+    "month": "2025-03",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Cyprus",
+    "month": "2025-04",
+    "books_sold": 14
+  },
+  {
+    "country_name": "Cyprus",
+    "month": "2025-05",
+    "books_sold": 9
+  },
+  {
+    "country_name": "Cyprus",
+    "month": "2025-06",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Cyprus",
+    "month": "2025-07",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Cyprus",
+    "month": "2025-08",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Czech Republic",
+    "month": "2023-10",
+    "books_sold": 28
+  },
+  {
+    "country_name": "Czech Republic",
+    "month": "2023-11",
+    "books_sold": 24
+  },
+  {
+    "country_name": "Czech Republic",
+    "month": "2023-12",
+    "books_sold": 51
+  },
+  {
+    "country_name": "Czech Republic",
+    "month": "2024-01",
+    "books_sold": 21
+  },
+  {
+    "country_name": "Czech Republic",
+    "month": "2024-02",
+    "books_sold": 28
+  },
+  {
+    "country_name": "Czech Republic",
+    "month": "2024-03",
+    "books_sold": 51
+  },
+  {
+    "country_name": "Czech Republic",
+    "month": "2024-04",
+    "books_sold": 18
+  },
+  {
+    "country_name": "Czech Republic",
+    "month": "2024-05",
+    "books_sold": 42
+  },
+  {
+    "country_name": "Czech Republic",
+    "month": "2024-06",
+    "books_sold": 29
+  },
+  {
+    "country_name": "Czech Republic",
+    "month": "2024-07",
+    "books_sold": 37
+  },
+  {
+    "country_name": "Czech Republic",
+    "month": "2024-08",
+    "books_sold": 32
+  },
+  {
+    "country_name": "Czech Republic",
+    "month": "2024-09",
+    "books_sold": 44
+  },
+  {
+    "country_name": "Czech Republic",
+    "month": "2024-10",
+    "books_sold": 30
+  },
+  {
+    "country_name": "Czech Republic",
+    "month": "2024-11",
+    "books_sold": 22
+  },
+  {
+    "country_name": "Czech Republic",
+    "month": "2024-12",
+    "books_sold": 35
+  },
+  {
+    "country_name": "Czech Republic",
+    "month": "2025-01",
+    "books_sold": 37
+  },
+  {
+    "country_name": "Czech Republic",
+    "month": "2025-02",
+    "books_sold": 32
+  },
+  {
+    "country_name": "Czech Republic",
+    "month": "2025-03",
+    "books_sold": 52
+  },
+  {
+    "country_name": "Czech Republic",
+    "month": "2025-04",
+    "books_sold": 18
+  },
+  {
+    "country_name": "Czech Republic",
+    "month": "2025-05",
+    "books_sold": 18
+  },
+  {
+    "country_name": "Czech Republic",
+    "month": "2025-06",
+    "books_sold": 35
+  },
+  {
+    "country_name": "Czech Republic",
+    "month": "2025-07",
+    "books_sold": 23
+  },
+  {
+    "country_name": "Czech Republic",
+    "month": "2025-08",
+    "books_sold": 22
+  },
+  {
+    "country_name": "Czech Republic",
+    "month": "2025-09",
+    "books_sold": 10
+  },
+  {
+    "country_name": "Democratic Republic of the Congo",
+    "month": "2023-10",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Democratic Republic of the Congo",
+    "month": "2023-11",
+    "books_sold": 18
+  },
+  {
+    "country_name": "Democratic Republic of the Congo",
+    "month": "2023-12",
+    "books_sold": 9
+  },
+  {
+    "country_name": "Democratic Republic of the Congo",
+    "month": "2024-01",
+    "books_sold": 2
+  },
+  {
+    "country_name": "Democratic Republic of the Congo",
+    "month": "2024-04",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Democratic Republic of the Congo",
+    "month": "2024-05",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Democratic Republic of the Congo",
+    "month": "2024-07",
+    "books_sold": 13
+  },
+  {
+    "country_name": "Democratic Republic of the Congo",
+    "month": "2024-09",
+    "books_sold": 7
+  },
+  {
+    "country_name": "Democratic Republic of the Congo",
+    "month": "2024-10",
+    "books_sold": 7
+  },
+  {
+    "country_name": "Democratic Republic of the Congo",
+    "month": "2024-12",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Democratic Republic of the Congo",
+    "month": "2025-02",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Democratic Republic of the Congo",
+    "month": "2025-04",
+    "books_sold": 11
+  },
+  {
+    "country_name": "Democratic Republic of the Congo",
+    "month": "2025-05",
+    "books_sold": 14
+  },
+  {
+    "country_name": "Democratic Republic of the Congo",
+    "month": "2025-06",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Democratic Republic of the Congo",
+    "month": "2025-07",
+    "books_sold": 10
+  },
+  {
+    "country_name": "Democratic Republic of the Congo",
+    "month": "2025-08",
+    "books_sold": 10
+  },
+  {
+    "country_name": "Democratic Republic of the Congo",
+    "month": "2025-09",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Denmark",
+    "month": "2024-03",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Denmark",
+    "month": "2024-04",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Denmark",
+    "month": "2024-06",
+    "books_sold": 9
+  },
+  {
+    "country_name": "Denmark",
+    "month": "2024-07",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Denmark",
+    "month": "2025-01",
+    "books_sold": 5
+  },
+  {
+    "country_name": "Denmark",
+    "month": "2025-03",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Denmark",
+    "month": "2025-04",
+    "books_sold": 6
+  },
+  {
+    "country_name": "Dominican Republic",
+    "month": "2023-11",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Dominican Republic",
+    "month": "2023-12",
+    "books_sold": 2
+  },
+  {
+    "country_name": "Dominican Republic",
+    "month": "2024-01",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Dominican Republic",
+    "month": "2024-02",
+    "books_sold": 6
+  },
+  {
+    "country_name": "Dominican Republic",
+    "month": "2024-03",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Dominican Republic",
+    "month": "2024-04",
+    "books_sold": 2
+  },
+  {
+    "country_name": "Dominican Republic",
+    "month": "2024-06",
+    "books_sold": 5
+  },
+  {
+    "country_name": "Dominican Republic",
+    "month": "2024-07",
+    "books_sold": 2
+  },
+  {
+    "country_name": "Dominican Republic",
+    "month": "2024-08",
+    "books_sold": 7
+  },
+  {
+    "country_name": "Dominican Republic",
+    "month": "2024-09",
+    "books_sold": 7
+  },
+  {
+    "country_name": "Dominican Republic",
+    "month": "2024-10",
+    "books_sold": 12
+  },
+  {
+    "country_name": "Dominican Republic",
+    "month": "2024-11",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Dominican Republic",
+    "month": "2025-01",
+    "books_sold": 5
+  },
+  {
+    "country_name": "Dominican Republic",
+    "month": "2025-03",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Dominican Republic",
+    "month": "2025-05",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Dominican Republic",
+    "month": "2025-06",
+    "books_sold": 5
+  },
+  {
+    "country_name": "Dominican Republic",
+    "month": "2025-07",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Ecuador",
+    "month": "2023-10",
+    "books_sold": 5
+  },
+  {
+    "country_name": "Ecuador",
+    "month": "2024-07",
+    "books_sold": 5
+  },
+  {
+    "country_name": "Ecuador",
+    "month": "2025-03",
+    "books_sold": 5
+  },
+  {
+    "country_name": "Ecuador",
+    "month": "2025-06",
+    "books_sold": 6
+  },
+  {
+    "country_name": "Ecuador",
+    "month": "2025-07",
+    "books_sold": 5
+  },
+  {
+    "country_name": "Egypt",
+    "month": "2023-12",
+    "books_sold": 8
+  },
+  {
+    "country_name": "Egypt",
+    "month": "2024-01",
+    "books_sold": 5
+  },
+  {
+    "country_name": "Egypt",
+    "month": "2024-02",
+    "books_sold": 11
+  },
+  {
+    "country_name": "Egypt",
+    "month": "2024-07",
+    "books_sold": 7
+  },
+  {
+    "country_name": "Egypt",
+    "month": "2024-09",
+    "books_sold": 8
+  },
+  {
+    "country_name": "Egypt",
+    "month": "2025-01",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Egypt",
+    "month": "2025-04",
+    "books_sold": 9
+  },
+  {
+    "country_name": "Equatorial Guinea",
+    "month": "2024-01",
+    "books_sold": 5
+  },
+  {
+    "country_name": "Equatorial Guinea",
+    "month": "2024-04",
+    "books_sold": 5
+  },
+  {
+    "country_name": "Equatorial Guinea",
+    "month": "2024-05",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Equatorial Guinea",
+    "month": "2024-08",
+    "books_sold": 7
+  },
+  {
+    "country_name": "Equatorial Guinea",
+    "month": "2024-10",
+    "books_sold": 8
+  },
+  {
+    "country_name": "Equatorial Guinea",
+    "month": "2024-12",
+    "books_sold": 9
+  },
+  {
+    "country_name": "Equatorial Guinea",
+    "month": "2025-03",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Equatorial Guinea",
+    "month": "2025-06",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Estonia",
+    "month": "2023-11",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Estonia",
+    "month": "2023-12",
+    "books_sold": 7
+  },
+  {
+    "country_name": "Estonia",
+    "month": "2024-03",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Estonia",
+    "month": "2024-05",
+    "books_sold": 5
+  },
+  {
+    "country_name": "Estonia",
+    "month": "2024-08",
+    "books_sold": 8
+  },
+  {
+    "country_name": "Estonia",
+    "month": "2024-09",
+    "books_sold": 9
+  },
+  {
+    "country_name": "Estonia",
+    "month": "2024-12",
+    "books_sold": 5
+  },
+  {
+    "country_name": "Estonia",
+    "month": "2025-01",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Ethiopia",
+    "month": "2023-10",
+    "books_sold": 8
+  },
+  {
+    "country_name": "Ethiopia",
+    "month": "2024-03",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Ethiopia",
+    "month": "2024-04",
+    "books_sold": 5
+  },
+  {
+    "country_name": "Ethiopia",
+    "month": "2024-05",
+    "books_sold": 8
+  },
+  {
+    "country_name": "Ethiopia",
+    "month": "2024-06",
+    "books_sold": 13
+  },
+  {
+    "country_name": "Ethiopia",
+    "month": "2024-10",
+    "books_sold": 15
+  },
+  {
+    "country_name": "Ethiopia",
+    "month": "2024-11",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Ethiopia",
+    "month": "2025-01",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Ethiopia",
+    "month": "2025-05",
+    "books_sold": 5
+  },
+  {
+    "country_name": "Ethiopia",
+    "month": "2025-08",
+    "books_sold": 8
+  },
+  {
+    "country_name": "Ethiopia",
+    "month": "2025-09",
+    "books_sold": 5
+  },
+  {
+    "country_name": "Finland",
+    "month": "2023-11",
+    "books_sold": 19
+  },
+  {
+    "country_name": "Finland",
+    "month": "2023-12",
+    "books_sold": 18
+  },
+  {
+    "country_name": "Finland",
+    "month": "2024-01",
+    "books_sold": 11
+  },
+  {
+    "country_name": "Finland",
+    "month": "2024-02",
+    "books_sold": 14
+  },
+  {
+    "country_name": "Finland",
+    "month": "2024-03",
+    "books_sold": 12
+  },
+  {
+    "country_name": "Finland",
+    "month": "2024-04",
+    "books_sold": 12
+  },
+  {
+    "country_name": "Finland",
+    "month": "2024-05",
+    "books_sold": 9
+  },
+  {
+    "country_name": "Finland",
+    "month": "2024-06",
+    "books_sold": 16
+  },
+  {
+    "country_name": "Finland",
+    "month": "2024-07",
+    "books_sold": 12
+  },
+  {
+    "country_name": "Finland",
+    "month": "2024-08",
+    "books_sold": 7
+  },
+  {
+    "country_name": "Finland",
+    "month": "2024-09",
+    "books_sold": 9
+  },
+  {
+    "country_name": "Finland",
+    "month": "2024-10",
+    "books_sold": 26
+  },
+  {
+    "country_name": "Finland",
+    "month": "2024-11",
+    "books_sold": 15
+  },
+  {
+    "country_name": "Finland",
+    "month": "2024-12",
+    "books_sold": 11
+  },
+  {
+    "country_name": "Finland",
+    "month": "2025-01",
+    "books_sold": 9
+  },
+  {
+    "country_name": "Finland",
+    "month": "2025-02",
+    "books_sold": 15
+  },
+  {
+    "country_name": "Finland",
+    "month": "2025-03",
+    "books_sold": 16
+  },
+  {
+    "country_name": "Finland",
+    "month": "2025-04",
+    "books_sold": 11
+  },
+  {
+    "country_name": "Finland",
+    "month": "2025-05",
+    "books_sold": 9
+  },
+  {
+    "country_name": "Finland",
+    "month": "2025-06",
+    "books_sold": 11
+  },
+  {
+    "country_name": "Finland",
+    "month": "2025-07",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Finland",
+    "month": "2025-08",
+    "books_sold": 13
+  },
+  {
+    "country_name": "France",
+    "month": "2023-10",
+    "books_sold": 33
+  },
+  {
+    "country_name": "France",
+    "month": "2023-11",
+    "books_sold": 45
+  },
+  {
+    "country_name": "France",
+    "month": "2023-12",
+    "books_sold": 51
+  },
+  {
+    "country_name": "France",
+    "month": "2024-01",
+    "books_sold": 93
+  },
+  {
+    "country_name": "France",
+    "month": "2024-02",
+    "books_sold": 83
+  },
+  {
+    "country_name": "France",
+    "month": "2024-03",
+    "books_sold": 66
+  },
+  {
+    "country_name": "France",
+    "month": "2024-04",
+    "books_sold": 56
+  },
+  {
+    "country_name": "France",
+    "month": "2024-05",
+    "books_sold": 73
+  },
+  {
+    "country_name": "France",
+    "month": "2024-06",
+    "books_sold": 93
+  },
+  {
+    "country_name": "France",
+    "month": "2024-07",
+    "books_sold": 53
+  },
+  {
+    "country_name": "France",
+    "month": "2024-08",
+    "books_sold": 85
+  },
+  {
+    "country_name": "France",
+    "month": "2024-09",
+    "books_sold": 79
+  },
+  {
+    "country_name": "France",
+    "month": "2024-10",
+    "books_sold": 28
+  },
+  {
+    "country_name": "France",
+    "month": "2024-11",
+    "books_sold": 65
+  },
+  {
+    "country_name": "France",
+    "month": "2024-12",
+    "books_sold": 95
+  },
+  {
+    "country_name": "France",
+    "month": "2025-01",
+    "books_sold": 47
+  },
+  {
+    "country_name": "France",
+    "month": "2025-02",
+    "books_sold": 69
+  },
+  {
+    "country_name": "France",
+    "month": "2025-03",
+    "books_sold": 115
+  },
+  {
+    "country_name": "France",
+    "month": "2025-04",
+    "books_sold": 33
+  },
+  {
+    "country_name": "France",
+    "month": "2025-05",
+    "books_sold": 54
+  },
+  {
+    "country_name": "France",
+    "month": "2025-06",
+    "books_sold": 83
+  },
+  {
+    "country_name": "France",
+    "month": "2025-07",
+    "books_sold": 89
+  },
+  {
+    "country_name": "France",
+    "month": "2025-08",
+    "books_sold": 58
+  },
+  {
+    "country_name": "France",
+    "month": "2025-09",
+    "books_sold": 42
+  },
+  {
+    "country_name": "French Polynesia",
+    "month": "2023-10",
+    "books_sold": 8
+  },
+  {
+    "country_name": "French Polynesia",
+    "month": "2024-06",
+    "books_sold": 4
+  },
+  {
+    "country_name": "French Polynesia",
+    "month": "2024-07",
+    "books_sold": 2
+  },
+  {
+    "country_name": "French Polynesia",
+    "month": "2025-01",
+    "books_sold": 3
+  },
+  {
+    "country_name": "French Polynesia",
+    "month": "2025-03",
+    "books_sold": 5
+  },
+  {
+    "country_name": "French Polynesia",
+    "month": "2025-07",
+    "books_sold": 5
+  },
+  {
+    "country_name": "Georgia",
+    "month": "2024-03",
+    "books_sold": 6
+  },
+  {
+    "country_name": "Georgia",
+    "month": "2024-04",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Georgia",
+    "month": "2024-07",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Georgia",
+    "month": "2024-08",
+    "books_sold": 6
+  },
+  {
+    "country_name": "Georgia",
+    "month": "2025-01",
+    "books_sold": 5
+  },
+  {
+    "country_name": "Georgia",
+    "month": "2025-02",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Georgia",
+    "month": "2025-04",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Georgia",
+    "month": "2025-05",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Georgia",
+    "month": "2025-06",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Georgia",
+    "month": "2025-08",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Germany",
+    "month": "2024-01",
+    "books_sold": 5
+  },
+  {
+    "country_name": "Germany",
+    "month": "2024-04",
+    "books_sold": 5
+  },
+  {
+    "country_name": "Germany",
+    "month": "2024-05",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Germany",
+    "month": "2024-08",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Germany",
+    "month": "2024-09",
+    "books_sold": 7
+  },
+  {
+    "country_name": "Germany",
+    "month": "2024-11",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Germany",
+    "month": "2024-12",
+    "books_sold": 2
+  },
+  {
+    "country_name": "Germany",
+    "month": "2025-04",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Germany",
+    "month": "2025-05",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Germany",
+    "month": "2025-06",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Germany",
+    "month": "2025-07",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Ghana",
+    "month": "2023-11",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Ghana",
+    "month": "2024-03",
+    "books_sold": 5
+  },
+  {
+    "country_name": "Ghana",
+    "month": "2024-04",
+    "books_sold": 7
+  },
+  {
+    "country_name": "Ghana",
+    "month": "2024-07",
+    "books_sold": 5
+  },
+  {
+    "country_name": "Ghana",
+    "month": "2025-01",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Greece",
+    "month": "2023-10",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Greece",
+    "month": "2023-11",
+    "books_sold": 32
+  },
+  {
+    "country_name": "Greece",
+    "month": "2023-12",
+    "books_sold": 35
+  },
+  {
+    "country_name": "Greece",
+    "month": "2024-01",
+    "books_sold": 15
+  },
+  {
+    "country_name": "Greece",
+    "month": "2024-02",
+    "books_sold": 30
+  },
+  {
+    "country_name": "Greece",
+    "month": "2024-03",
+    "books_sold": 20
+  },
+  {
+    "country_name": "Greece",
+    "month": "2024-04",
+    "books_sold": 29
+  },
+  {
+    "country_name": "Greece",
+    "month": "2024-05",
+    "books_sold": 43
+  },
+  {
+    "country_name": "Greece",
+    "month": "2024-06",
+    "books_sold": 22
+  },
+  {
+    "country_name": "Greece",
+    "month": "2024-07",
+    "books_sold": 24
+  },
+  {
+    "country_name": "Greece",
+    "month": "2024-08",
+    "books_sold": 18
+  },
+  {
+    "country_name": "Greece",
+    "month": "2024-09",
+    "books_sold": 68
+  },
+  {
+    "country_name": "Greece",
+    "month": "2024-10",
+    "books_sold": 11
+  },
+  {
+    "country_name": "Greece",
+    "month": "2024-11",
+    "books_sold": 42
+  },
+  {
+    "country_name": "Greece",
+    "month": "2024-12",
+    "books_sold": 25
+  },
+  {
+    "country_name": "Greece",
+    "month": "2025-01",
+    "books_sold": 9
+  },
+  {
+    "country_name": "Greece",
+    "month": "2025-02",
+    "books_sold": 12
+  },
+  {
+    "country_name": "Greece",
+    "month": "2025-03",
+    "books_sold": 56
+  },
+  {
+    "country_name": "Greece",
+    "month": "2025-04",
+    "books_sold": 23
+  },
+  {
+    "country_name": "Greece",
+    "month": "2025-05",
+    "books_sold": 31
+  },
+  {
+    "country_name": "Greece",
+    "month": "2025-06",
+    "books_sold": 20
+  },
+  {
+    "country_name": "Greece",
+    "month": "2025-07",
+    "books_sold": 20
+  },
+  {
+    "country_name": "Greece",
+    "month": "2025-08",
+    "books_sold": 17
+  },
+  {
+    "country_name": "Greece",
+    "month": "2025-09",
+    "books_sold": 11
+  },
+  {
+    "country_name": "Guatemala",
+    "month": "2023-10",
+    "books_sold": 10
+  },
+  {
+    "country_name": "Guatemala",
+    "month": "2023-11",
+    "books_sold": 21
+  },
+  {
+    "country_name": "Guatemala",
+    "month": "2023-12",
+    "books_sold": 10
+  },
+  {
+    "country_name": "Guatemala",
+    "month": "2024-01",
+    "books_sold": 5
+  },
+  {
+    "country_name": "Guatemala",
+    "month": "2024-02",
+    "books_sold": 12
+  },
+  {
+    "country_name": "Guatemala",
+    "month": "2024-03",
+    "books_sold": 6
+  },
+  {
+    "country_name": "Guatemala",
+    "month": "2024-04",
+    "books_sold": 19
+  },
+  {
+    "country_name": "Guatemala",
+    "month": "2024-05",
+    "books_sold": 15
+  },
+  {
+    "country_name": "Guatemala",
+    "month": "2024-06",
+    "books_sold": 16
+  },
+  {
+    "country_name": "Guatemala",
+    "month": "2024-07",
+    "books_sold": 17
+  },
+  {
+    "country_name": "Guatemala",
+    "month": "2024-08",
+    "books_sold": 13
+  },
+  {
+    "country_name": "Guatemala",
+    "month": "2024-09",
+    "books_sold": 12
+  },
+  {
+    "country_name": "Guatemala",
+    "month": "2024-10",
+    "books_sold": 8
+  },
+  {
+    "country_name": "Guatemala",
+    "month": "2024-11",
+    "books_sold": 19
+  },
+  {
+    "country_name": "Guatemala",
+    "month": "2024-12",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Guatemala",
+    "month": "2025-01",
+    "books_sold": 22
+  },
+  {
+    "country_name": "Guatemala",
+    "month": "2025-02",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Guatemala",
+    "month": "2025-03",
+    "books_sold": 15
+  },
+  {
+    "country_name": "Guatemala",
+    "month": "2025-04",
+    "books_sold": 7
+  },
+  {
+    "country_name": "Guatemala",
+    "month": "2025-05",
+    "books_sold": 10
+  },
+  {
+    "country_name": "Guatemala",
+    "month": "2025-06",
+    "books_sold": 12
+  },
+  {
+    "country_name": "Guatemala",
+    "month": "2025-07",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Guatemala",
+    "month": "2025-08",
+    "books_sold": 12
+  },
+  {
+    "country_name": "Guatemala",
+    "month": "2025-09",
+    "books_sold": 11
+  },
+  {
+    "country_name": "Guinea",
+    "month": "2023-10",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Guinea",
+    "month": "2023-11",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Guinea",
+    "month": "2024-01",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Guinea",
+    "month": "2024-04",
+    "books_sold": 5
+  },
+  {
+    "country_name": "Guinea",
+    "month": "2024-05",
+    "books_sold": 6
+  },
+  {
+    "country_name": "Guinea",
+    "month": "2024-08",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Guinea",
+    "month": "2024-10",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Guinea",
+    "month": "2024-11",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Guinea",
+    "month": "2024-12",
+    "books_sold": 5
+  },
+  {
+    "country_name": "Guinea",
+    "month": "2025-01",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Guinea",
+    "month": "2025-02",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Guinea",
+    "month": "2025-03",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Guinea",
+    "month": "2025-04",
+    "books_sold": 12
+  },
+  {
+    "country_name": "Guinea",
+    "month": "2025-07",
+    "books_sold": 15
+  },
+  {
+    "country_name": "Guinea",
+    "month": "2025-09",
+    "books_sold": 6
+  },
+  {
+    "country_name": "Haiti",
+    "month": "2023-10",
+    "books_sold": 5
+  },
+  {
+    "country_name": "Haiti",
+    "month": "2023-11",
+    "books_sold": 7
+  },
+  {
+    "country_name": "Haiti",
+    "month": "2023-12",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Haiti",
+    "month": "2024-02",
+    "books_sold": 19
+  },
+  {
+    "country_name": "Haiti",
+    "month": "2024-03",
+    "books_sold": 5
+  },
+  {
+    "country_name": "Haiti",
+    "month": "2024-04",
+    "books_sold": 18
+  },
+  {
+    "country_name": "Haiti",
+    "month": "2024-05",
+    "books_sold": 8
+  },
+  {
+    "country_name": "Haiti",
+    "month": "2024-06",
+    "books_sold": 10
+  },
+  {
+    "country_name": "Haiti",
+    "month": "2024-07",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Haiti",
+    "month": "2024-08",
+    "books_sold": 5
+  },
+  {
+    "country_name": "Haiti",
+    "month": "2024-11",
+    "books_sold": 6
+  },
+  {
+    "country_name": "Haiti",
+    "month": "2024-12",
+    "books_sold": 7
+  },
+  {
+    "country_name": "Haiti",
+    "month": "2025-01",
+    "books_sold": 11
+  },
+  {
+    "country_name": "Haiti",
+    "month": "2025-02",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Haiti",
+    "month": "2025-07",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Haiti",
+    "month": "2025-08",
+    "books_sold": 6
+  },
+  {
+    "country_name": "Haiti",
+    "month": "2025-09",
+    "books_sold": 9
+  },
+  {
+    "country_name": "Honduras",
+    "month": "2023-11",
+    "books_sold": 9
+  },
+  {
+    "country_name": "Honduras",
+    "month": "2023-12",
+    "books_sold": 7
+  },
+  {
+    "country_name": "Honduras",
+    "month": "2024-02",
+    "books_sold": 15
+  },
+  {
+    "country_name": "Honduras",
+    "month": "2024-03",
+    "books_sold": 8
+  },
+  {
+    "country_name": "Honduras",
+    "month": "2024-04",
+    "books_sold": 11
+  },
+  {
+    "country_name": "Honduras",
+    "month": "2024-05",
+    "books_sold": 6
+  },
+  {
+    "country_name": "Honduras",
+    "month": "2024-06",
+    "books_sold": 12
+  },
+  {
+    "country_name": "Honduras",
+    "month": "2024-07",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Honduras",
+    "month": "2024-09",
+    "books_sold": 8
+  },
+  {
+    "country_name": "Honduras",
+    "month": "2024-10",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Honduras",
+    "month": "2024-11",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Honduras",
+    "month": "2024-12",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Honduras",
+    "month": "2025-01",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Honduras",
+    "month": "2025-04",
+    "books_sold": 10
+  },
+  {
+    "country_name": "Honduras",
+    "month": "2025-05",
+    "books_sold": 8
+  },
+  {
+    "country_name": "Honduras",
+    "month": "2025-06",
+    "books_sold": 6
+  },
+  {
+    "country_name": "Honduras",
+    "month": "2025-08",
+    "books_sold": 5
+  },
+  {
+    "country_name": "Honduras",
+    "month": "2025-09",
+    "books_sold": 10
+  },
+  {
+    "country_name": "Hungary",
+    "month": "2023-11",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Hungary",
+    "month": "2023-12",
+    "books_sold": 5
+  },
+  {
+    "country_name": "Hungary",
+    "month": "2024-01",
+    "books_sold": 13
+  },
+  {
+    "country_name": "Hungary",
+    "month": "2024-05",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Hungary",
+    "month": "2024-06",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Hungary",
+    "month": "2024-07",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Hungary",
+    "month": "2024-10",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Hungary",
+    "month": "2024-12",
+    "books_sold": 8
+  },
+  {
+    "country_name": "Hungary",
+    "month": "2025-02",
+    "books_sold": 5
+  },
+  {
+    "country_name": "Hungary",
+    "month": "2025-03",
+    "books_sold": 9
+  },
+  {
+    "country_name": "Hungary",
+    "month": "2025-04",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Hungary",
+    "month": "2025-08",
+    "books_sold": 10
+  },
+  {
+    "country_name": "Indonesia",
+    "month": "2023-10",
+    "books_sold": 160
+  },
+  {
+    "country_name": "Indonesia",
+    "month": "2023-11",
+    "books_sold": 329
+  },
+  {
+    "country_name": "Indonesia",
+    "month": "2023-12",
+    "books_sold": 269
+  },
+  {
+    "country_name": "Indonesia",
+    "month": "2024-01",
+    "books_sold": 268
+  },
+  {
+    "country_name": "Indonesia",
+    "month": "2024-02",
+    "books_sold": 231
+  },
+  {
+    "country_name": "Indonesia",
+    "month": "2024-03",
+    "books_sold": 272
+  },
+  {
+    "country_name": "Indonesia",
+    "month": "2024-04",
+    "books_sold": 279
+  },
+  {
+    "country_name": "Indonesia",
+    "month": "2024-05",
+    "books_sold": 238
+  },
+  {
+    "country_name": "Indonesia",
+    "month": "2024-06",
+    "books_sold": 277
+  },
+  {
+    "country_name": "Indonesia",
+    "month": "2024-07",
+    "books_sold": 235
+  },
+  {
+    "country_name": "Indonesia",
+    "month": "2024-08",
+    "books_sold": 271
+  },
+  {
+    "country_name": "Indonesia",
+    "month": "2024-09",
+    "books_sold": 224
+  },
+  {
+    "country_name": "Indonesia",
+    "month": "2024-10",
+    "books_sold": 302
+  },
+  {
+    "country_name": "Indonesia",
+    "month": "2024-11",
+    "books_sold": 293
+  },
+  {
+    "country_name": "Indonesia",
+    "month": "2024-12",
+    "books_sold": 257
+  },
+  {
+    "country_name": "Indonesia",
+    "month": "2025-01",
+    "books_sold": 237
+  },
+  {
+    "country_name": "Indonesia",
+    "month": "2025-02",
+    "books_sold": 233
+  },
+  {
+    "country_name": "Indonesia",
+    "month": "2025-03",
+    "books_sold": 270
+  },
+  {
+    "country_name": "Indonesia",
+    "month": "2025-04",
+    "books_sold": 230
+  },
+  {
+    "country_name": "Indonesia",
+    "month": "2025-05",
+    "books_sold": 198
+  },
+  {
+    "country_name": "Indonesia",
+    "month": "2025-06",
+    "books_sold": 242
+  },
+  {
+    "country_name": "Indonesia",
+    "month": "2025-07",
+    "books_sold": 264
+  },
+  {
+    "country_name": "Indonesia",
+    "month": "2025-08",
+    "books_sold": 248
+  },
+  {
+    "country_name": "Indonesia",
+    "month": "2025-09",
+    "books_sold": 101
+  },
+  {
+    "country_name": "Iran",
+    "month": "2023-10",
+    "books_sold": 21
+  },
+  {
+    "country_name": "Iran",
+    "month": "2023-11",
+    "books_sold": 18
+  },
+  {
+    "country_name": "Iran",
+    "month": "2023-12",
+    "books_sold": 12
+  },
+  {
+    "country_name": "Iran",
+    "month": "2024-01",
+    "books_sold": 26
+  },
+  {
+    "country_name": "Iran",
+    "month": "2024-03",
+    "books_sold": 15
+  },
+  {
+    "country_name": "Iran",
+    "month": "2024-04",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Iran",
+    "month": "2024-05",
+    "books_sold": 20
+  },
+  {
+    "country_name": "Iran",
+    "month": "2024-06",
+    "books_sold": 22
+  },
+  {
+    "country_name": "Iran",
+    "month": "2024-07",
+    "books_sold": 27
+  },
+  {
+    "country_name": "Iran",
+    "month": "2024-08",
+    "books_sold": 30
+  },
+  {
+    "country_name": "Iran",
+    "month": "2024-09",
+    "books_sold": 13
+  },
+  {
+    "country_name": "Iran",
+    "month": "2024-10",
+    "books_sold": 14
+  },
+  {
+    "country_name": "Iran",
+    "month": "2024-11",
+    "books_sold": 27
+  },
+  {
+    "country_name": "Iran",
+    "month": "2024-12",
+    "books_sold": 39
+  },
+  {
+    "country_name": "Iran",
+    "month": "2025-01",
+    "books_sold": 26
+  },
+  {
+    "country_name": "Iran",
+    "month": "2025-02",
+    "books_sold": 14
+  },
+  {
+    "country_name": "Iran",
+    "month": "2025-03",
+    "books_sold": 25
+  },
+  {
+    "country_name": "Iran",
+    "month": "2025-04",
+    "books_sold": 12
+  },
+  {
+    "country_name": "Iran",
+    "month": "2025-05",
+    "books_sold": 13
+  },
+  {
+    "country_name": "Iran",
+    "month": "2025-06",
+    "books_sold": 8
+  },
+  {
+    "country_name": "Iran",
+    "month": "2025-07",
+    "books_sold": 24
+  },
+  {
+    "country_name": "Iran",
+    "month": "2025-08",
+    "books_sold": 27
+  },
+  {
+    "country_name": "Iran",
+    "month": "2025-09",
+    "books_sold": 12
+  },
+  {
+    "country_name": "Ireland",
+    "month": "2023-12",
+    "books_sold": 7
+  },
+  {
+    "country_name": "Ireland",
+    "month": "2024-01",
+    "books_sold": 10
+  },
+  {
+    "country_name": "Ireland",
+    "month": "2024-02",
+    "books_sold": 6
+  },
+  {
+    "country_name": "Ireland",
+    "month": "2024-03",
+    "books_sold": 9
+  },
+  {
+    "country_name": "Ireland",
+    "month": "2024-04",
+    "books_sold": 15
+  },
+  {
+    "country_name": "Ireland",
+    "month": "2024-06",
+    "books_sold": 7
+  },
+  {
+    "country_name": "Ireland",
+    "month": "2024-08",
+    "books_sold": 9
+  },
+  {
+    "country_name": "Ireland",
+    "month": "2024-09",
+    "books_sold": 17
+  },
+  {
+    "country_name": "Ireland",
+    "month": "2024-10",
+    "books_sold": 15
+  },
+  {
+    "country_name": "Ireland",
+    "month": "2024-12",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Ireland",
+    "month": "2025-03",
+    "books_sold": 9
+  },
+  {
+    "country_name": "Ireland",
+    "month": "2025-06",
+    "books_sold": 11
+  },
+  {
+    "country_name": "Ireland",
+    "month": "2025-07",
+    "books_sold": 8
+  },
+  {
+    "country_name": "Israel",
+    "month": "2023-10",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Israel",
+    "month": "2023-11",
+    "books_sold": 6
+  },
+  {
+    "country_name": "Israel",
+    "month": "2023-12",
+    "books_sold": 6
+  },
+  {
+    "country_name": "Israel",
+    "month": "2024-03",
+    "books_sold": 6
+  },
+  {
+    "country_name": "Israel",
+    "month": "2024-05",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Israel",
+    "month": "2024-08",
+    "books_sold": 7
+  },
+  {
+    "country_name": "Israel",
+    "month": "2024-09",
+    "books_sold": 13
+  },
+  {
+    "country_name": "Israel",
+    "month": "2025-04",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Israel",
+    "month": "2025-05",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Israel",
+    "month": "2025-06",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Israel",
+    "month": "2025-07",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Ivory Coast",
+    "month": "2024-01",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Ivory Coast",
+    "month": "2024-05",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Ivory Coast",
+    "month": "2025-03",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Ivory Coast",
+    "month": "2025-09",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Japan",
+    "month": "2023-10",
+    "books_sold": 18
+  },
+  {
+    "country_name": "Japan",
+    "month": "2023-11",
+    "books_sold": 53
+  },
+  {
+    "country_name": "Japan",
+    "month": "2023-12",
+    "books_sold": 24
+  },
+  {
+    "country_name": "Japan",
+    "month": "2024-01",
+    "books_sold": 41
+  },
+  {
+    "country_name": "Japan",
+    "month": "2024-02",
+    "books_sold": 26
+  },
+  {
+    "country_name": "Japan",
+    "month": "2024-03",
+    "books_sold": 16
+  },
+  {
+    "country_name": "Japan",
+    "month": "2024-04",
+    "books_sold": 22
+  },
+  {
+    "country_name": "Japan",
+    "month": "2024-05",
+    "books_sold": 25
+  },
+  {
+    "country_name": "Japan",
+    "month": "2024-06",
+    "books_sold": 13
+  },
+  {
+    "country_name": "Japan",
+    "month": "2024-07",
+    "books_sold": 21
+  },
+  {
+    "country_name": "Japan",
+    "month": "2024-08",
+    "books_sold": 17
+  },
+  {
+    "country_name": "Japan",
+    "month": "2024-09",
+    "books_sold": 22
+  },
+  {
+    "country_name": "Japan",
+    "month": "2024-10",
+    "books_sold": 28
+  },
+  {
+    "country_name": "Japan",
+    "month": "2024-11",
+    "books_sold": 23
+  },
+  {
+    "country_name": "Japan",
+    "month": "2024-12",
+    "books_sold": 33
+  },
+  {
+    "country_name": "Japan",
+    "month": "2025-01",
+    "books_sold": 7
+  },
+  {
+    "country_name": "Japan",
+    "month": "2025-02",
+    "books_sold": 26
+  },
+  {
+    "country_name": "Japan",
+    "month": "2025-03",
+    "books_sold": 31
+  },
+  {
+    "country_name": "Japan",
+    "month": "2025-04",
+    "books_sold": 11
+  },
+  {
+    "country_name": "Japan",
+    "month": "2025-05",
+    "books_sold": 30
+  },
+  {
+    "country_name": "Japan",
+    "month": "2025-06",
+    "books_sold": 49
+  },
+  {
+    "country_name": "Japan",
+    "month": "2025-07",
+    "books_sold": 32
+  },
+  {
+    "country_name": "Japan",
+    "month": "2025-08",
+    "books_sold": 16
+  },
+  {
+    "country_name": "Japan",
+    "month": "2025-09",
+    "books_sold": 6
+  },
+  {
+    "country_name": "Kazakhstan",
+    "month": "2023-12",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Kazakhstan",
+    "month": "2024-01",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Kazakhstan",
+    "month": "2024-02",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Kazakhstan",
+    "month": "2024-08",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Kazakhstan",
+    "month": "2024-09",
+    "books_sold": 5
+  },
+  {
+    "country_name": "Kazakhstan",
+    "month": "2024-10",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Kazakhstan",
+    "month": "2025-01",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Kazakhstan",
+    "month": "2025-03",
+    "books_sold": 7
+  },
+  {
+    "country_name": "Kazakhstan",
+    "month": "2025-04",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Kazakhstan",
+    "month": "2025-05",
+    "books_sold": 2
+  },
+  {
+    "country_name": "Kazakhstan",
+    "month": "2025-08",
+    "books_sold": 5
+  },
+  {
+    "country_name": "Kenya",
+    "month": "2023-10",
+    "books_sold": 9
+  },
+  {
+    "country_name": "Kenya",
+    "month": "2023-11",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Kenya",
+    "month": "2023-12",
+    "books_sold": 8
+  },
+  {
+    "country_name": "Kenya",
+    "month": "2024-01",
+    "books_sold": 7
+  },
+  {
+    "country_name": "Kenya",
+    "month": "2024-02",
+    "books_sold": 24
+  },
+  {
+    "country_name": "Kenya",
+    "month": "2024-03",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Kenya",
+    "month": "2024-04",
+    "books_sold": 13
+  },
+  {
+    "country_name": "Kenya",
+    "month": "2024-05",
+    "books_sold": 2
+  },
+  {
+    "country_name": "Kenya",
+    "month": "2024-06",
+    "books_sold": 12
+  },
+  {
+    "country_name": "Kenya",
+    "month": "2024-07",
+    "books_sold": 14
+  },
+  {
+    "country_name": "Kenya",
+    "month": "2024-09",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Kenya",
+    "month": "2024-10",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Kenya",
+    "month": "2024-11",
+    "books_sold": 12
+  },
+  {
+    "country_name": "Kenya",
+    "month": "2024-12",
+    "books_sold": 5
+  },
+  {
+    "country_name": "Kenya",
+    "month": "2025-01",
+    "books_sold": 7
+  },
+  {
+    "country_name": "Kenya",
+    "month": "2025-02",
+    "books_sold": 5
+  },
+  {
+    "country_name": "Kenya",
+    "month": "2025-03",
+    "books_sold": 7
+  },
+  {
+    "country_name": "Kenya",
+    "month": "2025-04",
+    "books_sold": 6
+  },
+  {
+    "country_name": "Kenya",
+    "month": "2025-05",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Kenya",
+    "month": "2025-06",
+    "books_sold": 8
+  },
+  {
+    "country_name": "Kenya",
+    "month": "2025-07",
+    "books_sold": 5
+  },
+  {
+    "country_name": "Kenya",
+    "month": "2025-08",
+    "books_sold": 14
+  },
+  {
+    "country_name": "Kenya",
+    "month": "2025-09",
+    "books_sold": 6
+  },
+  {
+    "country_name": "Kiribati",
+    "month": "2023-10",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Kiribati",
+    "month": "2024-01",
+    "books_sold": 6
+  },
+  {
+    "country_name": "Kiribati",
+    "month": "2024-02",
+    "books_sold": 8
+  },
+  {
+    "country_name": "Kiribati",
+    "month": "2024-04",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Kiribati",
+    "month": "2024-05",
+    "books_sold": 5
+  },
+  {
+    "country_name": "Kiribati",
+    "month": "2024-06",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Kiribati",
+    "month": "2024-07",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Kiribati",
+    "month": "2024-08",
+    "books_sold": 2
+  },
+  {
+    "country_name": "Kiribati",
+    "month": "2024-09",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Kiribati",
+    "month": "2024-10",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Kiribati",
+    "month": "2024-12",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Kiribati",
+    "month": "2025-03",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Kiribati",
+    "month": "2025-04",
+    "books_sold": 13
+  },
+  {
+    "country_name": "Kiribati",
+    "month": "2025-05",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Kiribati",
+    "month": "2025-08",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Kosovo",
+    "month": "2023-12",
+    "books_sold": 7
+  },
+  {
+    "country_name": "Kosovo",
+    "month": "2024-07",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Kosovo",
+    "month": "2024-09",
+    "books_sold": 14
+  },
+  {
+    "country_name": "Kosovo",
+    "month": "2025-02",
+    "books_sold": 10
+  },
+  {
+    "country_name": "Kosovo",
+    "month": "2025-03",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Kosovo",
+    "month": "2025-04",
+    "books_sold": 5
+  },
+  {
+    "country_name": "Kyrgyzstan",
+    "month": "2023-12",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Kyrgyzstan",
+    "month": "2024-02",
+    "books_sold": 8
+  },
+  {
+    "country_name": "Kyrgyzstan",
+    "month": "2024-03",
+    "books_sold": 10
+  },
+  {
+    "country_name": "Kyrgyzstan",
+    "month": "2024-08",
+    "books_sold": 5
+  },
+  {
+    "country_name": "Kyrgyzstan",
+    "month": "2024-12",
+    "books_sold": 2
+  },
+  {
+    "country_name": "Kyrgyzstan",
+    "month": "2025-02",
+    "books_sold": 6
+  },
+  {
+    "country_name": "Kyrgyzstan",
+    "month": "2025-04",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Kyrgyzstan",
+    "month": "2025-05",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Kyrgyzstan",
+    "month": "2025-09",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Latvia",
+    "month": "2023-11",
+    "books_sold": 6
+  },
+  {
+    "country_name": "Latvia",
+    "month": "2023-12",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Latvia",
+    "month": "2024-03",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Latvia",
+    "month": "2024-07",
+    "books_sold": 9
+  },
+  {
+    "country_name": "Latvia",
+    "month": "2025-02",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Latvia",
+    "month": "2025-08",
+    "books_sold": 2
+  },
+  {
+    "country_name": "Lesotho",
+    "month": "2023-12",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Lesotho",
+    "month": "2024-05",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Lesotho",
+    "month": "2024-07",
+    "books_sold": 5
+  },
+  {
+    "country_name": "Lesotho",
+    "month": "2024-08",
+    "books_sold": 12
+  },
+  {
+    "country_name": "Lesotho",
+    "month": "2024-09",
+    "books_sold": 2
+  },
+  {
+    "country_name": "Lesotho",
+    "month": "2024-11",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Lesotho",
+    "month": "2025-01",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Lesotho",
+    "month": "2025-03",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Lesotho",
+    "month": "2025-04",
+    "books_sold": 5
+  },
+  {
+    "country_name": "Lesotho",
+    "month": "2025-05",
+    "books_sold": 8
+  },
+  {
+    "country_name": "Lesotho",
+    "month": "2025-08",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Libya",
+    "month": "2024-02",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Libya",
+    "month": "2024-03",
+    "books_sold": 6
+  },
+  {
+    "country_name": "Libya",
+    "month": "2024-04",
+    "books_sold": 9
+  },
+  {
+    "country_name": "Libya",
+    "month": "2024-09",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Libya",
+    "month": "2024-11",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Libya",
+    "month": "2025-02",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Libya",
+    "month": "2025-06",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Luxembourg",
+    "month": "2024-03",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Luxembourg",
+    "month": "2024-04",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Luxembourg",
+    "month": "2024-06",
+    "books_sold": 9
+  },
+  {
+    "country_name": "Luxembourg",
+    "month": "2024-07",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Luxembourg",
+    "month": "2024-11",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Luxembourg",
+    "month": "2025-03",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Luxembourg",
+    "month": "2025-04",
+    "books_sold": 6
+  },
+  {
+    "country_name": "Luxembourg",
+    "month": "2025-09",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Macedonia",
+    "month": "2023-11",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Macedonia",
+    "month": "2023-12",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Macedonia",
+    "month": "2024-01",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Macedonia",
+    "month": "2024-03",
+    "books_sold": 5
+  },
+  {
+    "country_name": "Macedonia",
+    "month": "2024-04",
+    "books_sold": 6
+  },
+  {
+    "country_name": "Macedonia",
+    "month": "2024-07",
+    "books_sold": 2
+  },
+  {
+    "country_name": "Macedonia",
+    "month": "2024-09",
+    "books_sold": 6
+  },
+  {
+    "country_name": "Macedonia",
+    "month": "2024-10",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Macedonia",
+    "month": "2024-11",
+    "books_sold": 9
+  },
+  {
+    "country_name": "Macedonia",
+    "month": "2024-12",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Macedonia",
+    "month": "2025-02",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Macedonia",
+    "month": "2025-03",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Macedonia",
+    "month": "2025-05",
+    "books_sold": 6
+  },
+  {
+    "country_name": "Macedonia",
+    "month": "2025-07",
+    "books_sold": 6
+  },
+  {
+    "country_name": "Madagascar",
+    "month": "2023-10",
+    "books_sold": 11
+  },
+  {
+    "country_name": "Madagascar",
+    "month": "2023-11",
+    "books_sold": 12
+  },
+  {
+    "country_name": "Madagascar",
+    "month": "2023-12",
+    "books_sold": 11
+  },
+  {
+    "country_name": "Madagascar",
+    "month": "2024-01",
+    "books_sold": 15
+  },
+  {
+    "country_name": "Madagascar",
+    "month": "2024-02",
+    "books_sold": 10
+  },
+  {
+    "country_name": "Madagascar",
+    "month": "2024-03",
+    "books_sold": 8
+  },
+  {
+    "country_name": "Madagascar",
+    "month": "2024-04",
+    "books_sold": 12
+  },
+  {
+    "country_name": "Madagascar",
+    "month": "2024-05",
+    "books_sold": 14
+  },
+  {
+    "country_name": "Madagascar",
+    "month": "2024-06",
+    "books_sold": 22
+  },
+  {
+    "country_name": "Madagascar",
+    "month": "2024-07",
+    "books_sold": 17
+  },
+  {
+    "country_name": "Madagascar",
+    "month": "2024-08",
+    "books_sold": 5
+  },
+  {
+    "country_name": "Madagascar",
+    "month": "2024-09",
+    "books_sold": 12
+  },
+  {
+    "country_name": "Madagascar",
+    "month": "2024-10",
+    "books_sold": 7
+  },
+  {
+    "country_name": "Madagascar",
+    "month": "2024-11",
+    "books_sold": 11
+  },
+  {
+    "country_name": "Madagascar",
+    "month": "2024-12",
+    "books_sold": 12
+  },
+  {
+    "country_name": "Madagascar",
+    "month": "2025-01",
+    "books_sold": 9
+  },
+  {
+    "country_name": "Madagascar",
+    "month": "2025-02",
+    "books_sold": 15
+  },
+  {
+    "country_name": "Madagascar",
+    "month": "2025-03",
+    "books_sold": 6
+  },
+  {
+    "country_name": "Madagascar",
+    "month": "2025-04",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Madagascar",
+    "month": "2025-05",
+    "books_sold": 8
+  },
+  {
+    "country_name": "Madagascar",
+    "month": "2025-06",
+    "books_sold": 11
+  },
+  {
+    "country_name": "Madagascar",
+    "month": "2025-07",
+    "books_sold": 20
+  },
+  {
+    "country_name": "Madagascar",
+    "month": "2025-08",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Madagascar",
+    "month": "2025-09",
+    "books_sold": 6
+  },
+  {
+    "country_name": "Malaysia",
+    "month": "2023-10",
+    "books_sold": 10
+  },
+  {
+    "country_name": "Malaysia",
+    "month": "2023-11",
+    "books_sold": 24
+  },
+  {
+    "country_name": "Malaysia",
+    "month": "2023-12",
+    "books_sold": 19
+  },
+  {
+    "country_name": "Malaysia",
+    "month": "2024-02",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Malaysia",
+    "month": "2024-03",
+    "books_sold": 19
+  },
+  {
+    "country_name": "Malaysia",
+    "month": "2024-04",
+    "books_sold": 12
+  },
+  {
+    "country_name": "Malaysia",
+    "month": "2024-05",
+    "books_sold": 12
+  },
+  {
+    "country_name": "Malaysia",
+    "month": "2024-06",
+    "books_sold": 22
+  },
+  {
+    "country_name": "Malaysia",
+    "month": "2024-07",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Malaysia",
+    "month": "2024-08",
+    "books_sold": 9
+  },
+  {
+    "country_name": "Malaysia",
+    "month": "2024-09",
+    "books_sold": 16
+  },
+  {
+    "country_name": "Malaysia",
+    "month": "2024-11",
+    "books_sold": 16
+  },
+  {
+    "country_name": "Malaysia",
+    "month": "2024-12",
+    "books_sold": 15
+  },
+  {
+    "country_name": "Malaysia",
+    "month": "2025-02",
+    "books_sold": 13
+  },
+  {
+    "country_name": "Malaysia",
+    "month": "2025-03",
+    "books_sold": 8
+  },
+  {
+    "country_name": "Malaysia",
+    "month": "2025-04",
+    "books_sold": 6
+  },
+  {
+    "country_name": "Malaysia",
+    "month": "2025-05",
+    "books_sold": 15
+  },
+  {
+    "country_name": "Malaysia",
+    "month": "2025-06",
+    "books_sold": 5
+  },
+  {
+    "country_name": "Malaysia",
+    "month": "2025-07",
+    "books_sold": 6
+  },
+  {
+    "country_name": "Malaysia",
+    "month": "2025-08",
+    "books_sold": 8
+  },
+  {
+    "country_name": "Mali",
+    "month": "2023-10",
+    "books_sold": 13
+  },
+  {
+    "country_name": "Mali",
+    "month": "2023-12",
+    "books_sold": 6
+  },
+  {
+    "country_name": "Mali",
+    "month": "2024-01",
+    "books_sold": 9
+  },
+  {
+    "country_name": "Mali",
+    "month": "2024-04",
+    "books_sold": 6
+  },
+  {
+    "country_name": "Mali",
+    "month": "2024-05",
+    "books_sold": 7
+  },
+  {
+    "country_name": "Mali",
+    "month": "2024-06",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Mali",
+    "month": "2024-07",
+    "books_sold": 6
+  },
+  {
+    "country_name": "Mali",
+    "month": "2024-09",
+    "books_sold": 15
+  },
+  {
+    "country_name": "Mali",
+    "month": "2024-10",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Mali",
+    "month": "2025-01",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Mali",
+    "month": "2025-02",
+    "books_sold": 12
+  },
+  {
+    "country_name": "Mali",
+    "month": "2025-03",
+    "books_sold": 9
+  },
+  {
+    "country_name": "Mali",
+    "month": "2025-08",
+    "books_sold": 8
+  },
+  {
+    "country_name": "Mali",
+    "month": "2025-09",
+    "books_sold": 2
+  },
+  {
+    "country_name": "Malta",
+    "month": "2023-12",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Malta",
+    "month": "2024-02",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Malta",
+    "month": "2024-04",
+    "books_sold": 6
+  },
+  {
+    "country_name": "Malta",
+    "month": "2024-05",
+    "books_sold": 5
+  },
+  {
+    "country_name": "Malta",
+    "month": "2024-06",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Malta",
+    "month": "2024-08",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Malta",
+    "month": "2024-10",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Malta",
+    "month": "2024-11",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Malta",
+    "month": "2025-01",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Malta",
+    "month": "2025-05",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Malta",
+    "month": "2025-07",
+    "books_sold": 8
+  },
+  {
+    "country_name": "Malta",
+    "month": "2025-09",
+    "books_sold": 5
+  },
+  {
+    "country_name": "Mexico",
+    "month": "2023-10",
+    "books_sold": 5
+  },
+  {
+    "country_name": "Mexico",
+    "month": "2023-11",
+    "books_sold": 49
+  },
+  {
+    "country_name": "Mexico",
+    "month": "2023-12",
+    "books_sold": 25
+  },
+  {
+    "country_name": "Mexico",
+    "month": "2024-01",
+    "books_sold": 11
+  },
+  {
+    "country_name": "Mexico",
+    "month": "2024-02",
+    "books_sold": 11
+  },
+  {
+    "country_name": "Mexico",
+    "month": "2024-03",
+    "books_sold": 18
+  },
+  {
+    "country_name": "Mexico",
+    "month": "2024-04",
+    "books_sold": 22
+  },
+  {
+    "country_name": "Mexico",
+    "month": "2024-05",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Mexico",
+    "month": "2024-06",
+    "books_sold": 45
+  },
+  {
+    "country_name": "Mexico",
+    "month": "2024-07",
+    "books_sold": 46
+  },
+  {
+    "country_name": "Mexico",
+    "month": "2024-08",
+    "books_sold": 15
+  },
+  {
+    "country_name": "Mexico",
+    "month": "2024-09",
+    "books_sold": 7
+  },
+  {
+    "country_name": "Mexico",
+    "month": "2024-10",
+    "books_sold": 33
+  },
+  {
+    "country_name": "Mexico",
+    "month": "2024-11",
+    "books_sold": 28
+  },
+  {
+    "country_name": "Mexico",
+    "month": "2024-12",
+    "books_sold": 8
+  },
+  {
+    "country_name": "Mexico",
+    "month": "2025-01",
+    "books_sold": 20
+  },
+  {
+    "country_name": "Mexico",
+    "month": "2025-02",
+    "books_sold": 27
+  },
+  {
+    "country_name": "Mexico",
+    "month": "2025-03",
+    "books_sold": 23
+  },
+  {
+    "country_name": "Mexico",
+    "month": "2025-04",
+    "books_sold": 10
+  },
+  {
+    "country_name": "Mexico",
+    "month": "2025-05",
+    "books_sold": 23
+  },
+  {
+    "country_name": "Mexico",
+    "month": "2025-06",
+    "books_sold": 25
+  },
+  {
+    "country_name": "Mexico",
+    "month": "2025-07",
+    "books_sold": 22
+  },
+  {
+    "country_name": "Mexico",
+    "month": "2025-08",
+    "books_sold": 28
+  },
+  {
+    "country_name": "Mexico",
+    "month": "2025-09",
+    "books_sold": 10
+  },
+  {
+    "country_name": "Micronesia",
+    "month": "2023-10",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Micronesia",
+    "month": "2023-12",
+    "books_sold": 12
+  },
+  {
+    "country_name": "Micronesia",
+    "month": "2024-02",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Micronesia",
+    "month": "2024-03",
+    "books_sold": 11
+  },
+  {
+    "country_name": "Micronesia",
+    "month": "2024-08",
+    "books_sold": 5
+  },
+  {
+    "country_name": "Micronesia",
+    "month": "2024-10",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Micronesia",
+    "month": "2024-11",
+    "books_sold": 6
+  },
+  {
+    "country_name": "Micronesia",
+    "month": "2024-12",
+    "books_sold": 11
+  },
+  {
+    "country_name": "Micronesia",
+    "month": "2025-01",
+    "books_sold": 8
+  },
+  {
+    "country_name": "Micronesia",
+    "month": "2025-02",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Micronesia",
+    "month": "2025-05",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Micronesia",
+    "month": "2025-07",
+    "books_sold": 5
+  },
+  {
+    "country_name": "Moldova",
+    "month": "2023-10",
+    "books_sold": 2
+  },
+  {
+    "country_name": "Moldova",
+    "month": "2023-11",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Moldova",
+    "month": "2023-12",
+    "books_sold": 7
+  },
+  {
+    "country_name": "Moldova",
+    "month": "2024-01",
+    "books_sold": 6
+  },
+  {
+    "country_name": "Moldova",
+    "month": "2024-03",
+    "books_sold": 9
+  },
+  {
+    "country_name": "Moldova",
+    "month": "2024-04",
+    "books_sold": 5
+  },
+  {
+    "country_name": "Moldova",
+    "month": "2024-06",
+    "books_sold": 6
+  },
+  {
+    "country_name": "Moldova",
+    "month": "2024-08",
+    "books_sold": 5
+  },
+  {
+    "country_name": "Moldova",
+    "month": "2024-10",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Moldova",
+    "month": "2024-12",
+    "books_sold": 13
+  },
+  {
+    "country_name": "Moldova",
+    "month": "2025-01",
+    "books_sold": 5
+  },
+  {
+    "country_name": "Moldova",
+    "month": "2025-06",
+    "books_sold": 7
+  },
+  {
+    "country_name": "Moldova",
+    "month": "2025-07",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Moldova",
+    "month": "2025-08",
+    "books_sold": 8
+  },
+  {
+    "country_name": "Mongolia",
+    "month": "2023-10",
+    "books_sold": 5
+  },
+  {
+    "country_name": "Mongolia",
+    "month": "2023-11",
+    "books_sold": 18
+  },
+  {
+    "country_name": "Mongolia",
+    "month": "2023-12",
+    "books_sold": 14
+  },
+  {
+    "country_name": "Mongolia",
+    "month": "2024-01",
+    "books_sold": 17
+  },
+  {
+    "country_name": "Mongolia",
+    "month": "2024-03",
+    "books_sold": 10
+  },
+  {
+    "country_name": "Mongolia",
+    "month": "2024-04",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Mongolia",
+    "month": "2024-05",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Mongolia",
+    "month": "2024-06",
+    "books_sold": 11
+  },
+  {
+    "country_name": "Mongolia",
+    "month": "2024-07",
+    "books_sold": 11
+  },
+  {
+    "country_name": "Mongolia",
+    "month": "2024-08",
+    "books_sold": 8
+  },
+  {
+    "country_name": "Mongolia",
+    "month": "2024-09",
+    "books_sold": 10
+  },
+  {
+    "country_name": "Mongolia",
+    "month": "2024-11",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Mongolia",
+    "month": "2024-12",
+    "books_sold": 15
+  },
+  {
+    "country_name": "Mongolia",
+    "month": "2025-01",
+    "books_sold": 9
+  },
+  {
+    "country_name": "Mongolia",
+    "month": "2025-02",
+    "books_sold": 15
+  },
+  {
+    "country_name": "Mongolia",
+    "month": "2025-03",
+    "books_sold": 12
+  },
+  {
+    "country_name": "Mongolia",
+    "month": "2025-05",
+    "books_sold": 7
+  },
+  {
+    "country_name": "Mongolia",
+    "month": "2025-06",
+    "books_sold": 14
+  },
+  {
+    "country_name": "Mongolia",
+    "month": "2025-07",
+    "books_sold": 27
+  },
+  {
+    "country_name": "Montenegro",
+    "month": "2023-12",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Montenegro",
+    "month": "2024-01",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Montenegro",
+    "month": "2024-02",
+    "books_sold": 2
+  },
+  {
+    "country_name": "Montenegro",
+    "month": "2024-03",
+    "books_sold": 5
+  },
+  {
+    "country_name": "Montenegro",
+    "month": "2024-04",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Montenegro",
+    "month": "2024-08",
+    "books_sold": 8
+  },
+  {
+    "country_name": "Montenegro",
+    "month": "2024-09",
+    "books_sold": 8
+  },
+  {
+    "country_name": "Montenegro",
+    "month": "2024-10",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Montenegro",
+    "month": "2025-02",
+    "books_sold": 5
+  },
+  {
+    "country_name": "Montenegro",
+    "month": "2025-05",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Morocco",
+    "month": "2023-10",
+    "books_sold": 13
+  },
+  {
+    "country_name": "Morocco",
+    "month": "2023-11",
+    "books_sold": 8
+  },
+  {
+    "country_name": "Morocco",
+    "month": "2024-04",
+    "books_sold": 9
+  },
+  {
+    "country_name": "Morocco",
+    "month": "2024-09",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Morocco",
+    "month": "2024-10",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Morocco",
+    "month": "2024-12",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Morocco",
+    "month": "2025-02",
+    "books_sold": 7
+  },
+  {
+    "country_name": "Morocco",
+    "month": "2025-04",
+    "books_sold": 5
+  },
+  {
+    "country_name": "Morocco",
+    "month": "2025-07",
+    "books_sold": 9
+  },
+  {
+    "country_name": "Morocco",
+    "month": "2025-08",
+    "books_sold": 8
+  },
+  {
+    "country_name": "Morocco",
+    "month": "2025-09",
+    "books_sold": 11
+  },
+  {
+    "country_name": "Myanmar",
+    "month": "2023-10",
+    "books_sold": 5
+  },
+  {
+    "country_name": "Myanmar",
+    "month": "2023-12",
+    "books_sold": 5
+  },
+  {
+    "country_name": "Myanmar",
+    "month": "2024-01",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Myanmar",
+    "month": "2024-03",
+    "books_sold": 7
+  },
+  {
+    "country_name": "Myanmar",
+    "month": "2024-07",
+    "books_sold": 10
+  },
+  {
+    "country_name": "Myanmar",
+    "month": "2024-10",
+    "books_sold": 5
+  },
+  {
+    "country_name": "Myanmar",
+    "month": "2024-11",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Myanmar",
+    "month": "2024-12",
+    "books_sold": 2
+  },
+  {
+    "country_name": "Myanmar",
+    "month": "2025-02",
+    "books_sold": 5
+  },
+  {
+    "country_name": "Myanmar",
+    "month": "2025-03",
+    "books_sold": 5
+  },
+  {
+    "country_name": "Myanmar",
+    "month": "2025-05",
+    "books_sold": 6
+  },
+  {
+    "country_name": "Myanmar",
+    "month": "2025-07",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Myanmar",
+    "month": "2025-08",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Myanmar",
+    "month": "2025-09",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Namibia",
+    "month": "2023-11",
+    "books_sold": 2
+  },
+  {
+    "country_name": "Namibia",
+    "month": "2024-01",
+    "books_sold": 7
+  },
+  {
+    "country_name": "Namibia",
+    "month": "2024-03",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Namibia",
+    "month": "2024-08",
+    "books_sold": 15
+  },
+  {
+    "country_name": "Namibia",
+    "month": "2024-09",
+    "books_sold": 6
+  },
+  {
+    "country_name": "Namibia",
+    "month": "2024-11",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Namibia",
+    "month": "2024-12",
+    "books_sold": 5
+  },
+  {
+    "country_name": "Namibia",
+    "month": "2025-01",
+    "books_sold": 2
+  },
+  {
+    "country_name": "Namibia",
+    "month": "2025-02",
+    "books_sold": 8
+  },
+  {
+    "country_name": "Namibia",
+    "month": "2025-03",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Namibia",
+    "month": "2025-04",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Namibia",
+    "month": "2025-05",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Namibia",
+    "month": "2025-06",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Namibia",
+    "month": "2025-07",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Namibia",
+    "month": "2025-08",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Nepal",
+    "month": "2023-10",
+    "books_sold": 5
+  },
+  {
+    "country_name": "Nepal",
+    "month": "2023-11",
+    "books_sold": 2
+  },
+  {
+    "country_name": "Nepal",
+    "month": "2023-12",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Nepal",
+    "month": "2024-01",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Nepal",
+    "month": "2024-05",
+    "books_sold": 5
+  },
+  {
+    "country_name": "Nepal",
+    "month": "2024-08",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Nepal",
+    "month": "2024-11",
+    "books_sold": 8
+  },
+  {
+    "country_name": "Nepal",
+    "month": "2025-02",
+    "books_sold": 5
+  },
+  {
+    "country_name": "Nepal",
+    "month": "2025-07",
+    "books_sold": 2
+  },
+  {
+    "country_name": "Nepal",
+    "month": "2025-08",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Netherlands",
+    "month": "2023-10",
+    "books_sold": 5
+  },
+  {
+    "country_name": "Netherlands",
+    "month": "2023-11",
+    "books_sold": 6
+  },
+  {
+    "country_name": "Netherlands",
+    "month": "2023-12",
+    "books_sold": 15
+  },
+  {
+    "country_name": "Netherlands",
+    "month": "2024-01",
+    "books_sold": 6
+  },
+  {
+    "country_name": "Netherlands",
+    "month": "2024-02",
+    "books_sold": 5
+  },
+  {
+    "country_name": "Netherlands",
+    "month": "2024-03",
+    "books_sold": 5
+  },
+  {
+    "country_name": "Netherlands",
+    "month": "2024-05",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Netherlands",
+    "month": "2024-06",
+    "books_sold": 8
+  },
+  {
+    "country_name": "Netherlands",
+    "month": "2024-07",
+    "books_sold": 6
+  },
+  {
+    "country_name": "Netherlands",
+    "month": "2024-08",
+    "books_sold": 7
+  },
+  {
+    "country_name": "Netherlands",
+    "month": "2024-09",
+    "books_sold": 18
+  },
+  {
+    "country_name": "Netherlands",
+    "month": "2024-10",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Netherlands",
+    "month": "2024-11",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Netherlands",
+    "month": "2024-12",
+    "books_sold": 5
+  },
+  {
+    "country_name": "Netherlands",
+    "month": "2025-01",
+    "books_sold": 15
+  },
+  {
+    "country_name": "Netherlands",
+    "month": "2025-02",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Netherlands",
+    "month": "2025-03",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Netherlands",
+    "month": "2025-05",
+    "books_sold": 5
+  },
+  {
+    "country_name": "Netherlands",
+    "month": "2025-06",
+    "books_sold": 16
+  },
+  {
+    "country_name": "Netherlands",
+    "month": "2025-07",
+    "books_sold": 13
+  },
+  {
+    "country_name": "New Zealand",
+    "month": "2023-10",
+    "books_sold": 4
+  },
+  {
+    "country_name": "New Zealand",
+    "month": "2024-01",
+    "books_sold": 7
+  },
+  {
+    "country_name": "New Zealand",
+    "month": "2024-02",
+    "books_sold": 16
+  },
+  {
+    "country_name": "New Zealand",
+    "month": "2024-03",
+    "books_sold": 4
+  },
+  {
+    "country_name": "New Zealand",
+    "month": "2024-04",
+    "books_sold": 4
+  },
+  {
+    "country_name": "New Zealand",
+    "month": "2024-05",
+    "books_sold": 10
+  },
+  {
+    "country_name": "New Zealand",
+    "month": "2024-06",
+    "books_sold": 10
+  },
+  {
+    "country_name": "New Zealand",
+    "month": "2024-07",
+    "books_sold": 7
+  },
+  {
+    "country_name": "New Zealand",
+    "month": "2024-08",
+    "books_sold": 3
+  },
+  {
+    "country_name": "New Zealand",
+    "month": "2024-09",
+    "books_sold": 9
+  },
+  {
+    "country_name": "New Zealand",
+    "month": "2024-10",
+    "books_sold": 11
+  },
+  {
+    "country_name": "New Zealand",
+    "month": "2024-11",
+    "books_sold": 10
+  },
+  {
+    "country_name": "New Zealand",
+    "month": "2024-12",
+    "books_sold": 14
+  },
+  {
+    "country_name": "New Zealand",
+    "month": "2025-01",
+    "books_sold": 3
+  },
+  {
+    "country_name": "New Zealand",
+    "month": "2025-02",
+    "books_sold": 9
+  },
+  {
+    "country_name": "New Zealand",
+    "month": "2025-04",
+    "books_sold": 9
+  },
+  {
+    "country_name": "New Zealand",
+    "month": "2025-05",
+    "books_sold": 4
+  },
+  {
+    "country_name": "New Zealand",
+    "month": "2025-06",
+    "books_sold": 8
+  },
+  {
+    "country_name": "New Zealand",
+    "month": "2025-07",
+    "books_sold": 11
+  },
+  {
+    "country_name": "New Zealand",
+    "month": "2025-08",
+    "books_sold": 11
+  },
+  {
+    "country_name": "New Zealand",
+    "month": "2025-09",
+    "books_sold": 13
+  },
+  {
+    "country_name": "Nigeria",
+    "month": "2023-10",
+    "books_sold": 9
+  },
+  {
+    "country_name": "Nigeria",
+    "month": "2023-11",
+    "books_sold": 34
+  },
+  {
+    "country_name": "Nigeria",
+    "month": "2023-12",
+    "books_sold": 37
+  },
+  {
+    "country_name": "Nigeria",
+    "month": "2024-01",
+    "books_sold": 13
+  },
+  {
+    "country_name": "Nigeria",
+    "month": "2024-02",
+    "books_sold": 22
+  },
+  {
+    "country_name": "Nigeria",
+    "month": "2024-03",
+    "books_sold": 19
+  },
+  {
+    "country_name": "Nigeria",
+    "month": "2024-04",
+    "books_sold": 19
+  },
+  {
+    "country_name": "Nigeria",
+    "month": "2024-05",
+    "books_sold": 29
+  },
+  {
+    "country_name": "Nigeria",
+    "month": "2024-06",
+    "books_sold": 45
+  },
+  {
+    "country_name": "Nigeria",
+    "month": "2024-07",
+    "books_sold": 24
+  },
+  {
+    "country_name": "Nigeria",
+    "month": "2024-08",
+    "books_sold": 19
+  },
+  {
+    "country_name": "Nigeria",
+    "month": "2024-09",
+    "books_sold": 35
+  },
+  {
+    "country_name": "Nigeria",
+    "month": "2024-10",
+    "books_sold": 28
+  },
+  {
+    "country_name": "Nigeria",
+    "month": "2024-11",
+    "books_sold": 37
+  },
+  {
+    "country_name": "Nigeria",
+    "month": "2024-12",
+    "books_sold": 27
+  },
+  {
+    "country_name": "Nigeria",
+    "month": "2025-01",
+    "books_sold": 33
+  },
+  {
+    "country_name": "Nigeria",
+    "month": "2025-02",
+    "books_sold": 33
+  },
+  {
+    "country_name": "Nigeria",
+    "month": "2025-03",
+    "books_sold": 30
+  },
+  {
+    "country_name": "Nigeria",
+    "month": "2025-04",
+    "books_sold": 24
+  },
+  {
+    "country_name": "Nigeria",
+    "month": "2025-05",
+    "books_sold": 16
+  },
+  {
+    "country_name": "Nigeria",
+    "month": "2025-06",
+    "books_sold": 23
+  },
+  {
+    "country_name": "Nigeria",
+    "month": "2025-07",
+    "books_sold": 26
+  },
+  {
+    "country_name": "Nigeria",
+    "month": "2025-08",
+    "books_sold": 44
+  },
+  {
+    "country_name": "Nigeria",
+    "month": "2025-09",
+    "books_sold": 11
+  },
+  {
+    "country_name": "North Korea",
+    "month": "2024-05",
+    "books_sold": 8
+  },
+  {
+    "country_name": "North Korea",
+    "month": "2024-07",
+    "books_sold": 6
+  },
+  {
+    "country_name": "North Korea",
+    "month": "2024-11",
+    "books_sold": 7
+  },
+  {
+    "country_name": "North Korea",
+    "month": "2025-02",
+    "books_sold": 6
+  },
+  {
+    "country_name": "North Korea",
+    "month": "2025-04",
+    "books_sold": 3
+  },
+  {
+    "country_name": "North Korea",
+    "month": "2025-05",
+    "books_sold": 7
+  },
+  {
+    "country_name": "North Korea",
+    "month": "2025-07",
+    "books_sold": 3
+  },
+  {
+    "country_name": "North Korea",
+    "month": "2025-08",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Norway",
+    "month": "2023-10",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Norway",
+    "month": "2023-11",
+    "books_sold": 13
+  },
+  {
+    "country_name": "Norway",
+    "month": "2023-12",
+    "books_sold": 10
+  },
+  {
+    "country_name": "Norway",
+    "month": "2024-01",
+    "books_sold": 14
+  },
+  {
+    "country_name": "Norway",
+    "month": "2024-03",
+    "books_sold": 7
+  },
+  {
+    "country_name": "Norway",
+    "month": "2024-04",
+    "books_sold": 14
+  },
+  {
+    "country_name": "Norway",
+    "month": "2024-05",
+    "books_sold": 16
+  },
+  {
+    "country_name": "Norway",
+    "month": "2024-07",
+    "books_sold": 8
+  },
+  {
+    "country_name": "Norway",
+    "month": "2024-08",
+    "books_sold": 21
+  },
+  {
+    "country_name": "Norway",
+    "month": "2024-09",
+    "books_sold": 14
+  },
+  {
+    "country_name": "Norway",
+    "month": "2024-10",
+    "books_sold": 20
+  },
+  {
+    "country_name": "Norway",
+    "month": "2024-11",
+    "books_sold": 16
+  },
+  {
+    "country_name": "Norway",
+    "month": "2024-12",
+    "books_sold": 8
+  },
+  {
+    "country_name": "Norway",
+    "month": "2025-01",
+    "books_sold": 12
+  },
+  {
+    "country_name": "Norway",
+    "month": "2025-02",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Norway",
+    "month": "2025-03",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Norway",
+    "month": "2025-04",
+    "books_sold": 21
+  },
+  {
+    "country_name": "Norway",
+    "month": "2025-05",
+    "books_sold": 11
+  },
+  {
+    "country_name": "Norway",
+    "month": "2025-06",
+    "books_sold": 14
+  },
+  {
+    "country_name": "Norway",
+    "month": "2025-07",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Norway",
+    "month": "2025-08",
+    "books_sold": 20
+  },
+  {
+    "country_name": "Pakistan",
+    "month": "2023-10",
+    "books_sold": 5
+  },
+  {
+    "country_name": "Pakistan",
+    "month": "2023-11",
+    "books_sold": 5
+  },
+  {
+    "country_name": "Pakistan",
+    "month": "2023-12",
+    "books_sold": 16
+  },
+  {
+    "country_name": "Pakistan",
+    "month": "2024-01",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Pakistan",
+    "month": "2024-03",
+    "books_sold": 6
+  },
+  {
+    "country_name": "Pakistan",
+    "month": "2024-04",
+    "books_sold": 8
+  },
+  {
+    "country_name": "Pakistan",
+    "month": "2024-05",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Pakistan",
+    "month": "2024-06",
+    "books_sold": 9
+  },
+  {
+    "country_name": "Pakistan",
+    "month": "2024-07",
+    "books_sold": 7
+  },
+  {
+    "country_name": "Pakistan",
+    "month": "2024-08",
+    "books_sold": 11
+  },
+  {
+    "country_name": "Pakistan",
+    "month": "2024-09",
+    "books_sold": 8
+  },
+  {
+    "country_name": "Pakistan",
+    "month": "2024-10",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Pakistan",
+    "month": "2024-12",
+    "books_sold": 9
+  },
+  {
+    "country_name": "Pakistan",
+    "month": "2025-01",
+    "books_sold": 13
+  },
+  {
+    "country_name": "Pakistan",
+    "month": "2025-02",
+    "books_sold": 14
+  },
+  {
+    "country_name": "Pakistan",
+    "month": "2025-03",
+    "books_sold": 21
+  },
+  {
+    "country_name": "Pakistan",
+    "month": "2025-04",
+    "books_sold": 15
+  },
+  {
+    "country_name": "Pakistan",
+    "month": "2025-05",
+    "books_sold": 8
+  },
+  {
+    "country_name": "Pakistan",
+    "month": "2025-06",
+    "books_sold": 5
+  },
+  {
+    "country_name": "Pakistan",
+    "month": "2025-07",
+    "books_sold": 19
+  },
+  {
+    "country_name": "Pakistan",
+    "month": "2025-08",
+    "books_sold": 12
+  },
+  {
+    "country_name": "Pakistan",
+    "month": "2025-09",
+    "books_sold": 5
+  },
+  {
+    "country_name": "Palestine",
+    "month": "2023-10",
+    "books_sold": 5
+  },
+  {
+    "country_name": "Palestine",
+    "month": "2023-11",
+    "books_sold": 11
+  },
+  {
+    "country_name": "Palestine",
+    "month": "2023-12",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Palestine",
+    "month": "2024-01",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Palestine",
+    "month": "2024-05",
+    "books_sold": 5
+  },
+  {
+    "country_name": "Palestine",
+    "month": "2024-06",
+    "books_sold": 5
+  },
+  {
+    "country_name": "Palestine",
+    "month": "2024-07",
+    "books_sold": 5
+  },
+  {
+    "country_name": "Palestine",
+    "month": "2024-08",
+    "books_sold": 7
+  },
+  {
+    "country_name": "Palestine",
+    "month": "2024-11",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Palestine",
+    "month": "2024-12",
+    "books_sold": 6
+  },
+  {
+    "country_name": "Palestine",
+    "month": "2025-02",
+    "books_sold": 13
+  },
+  {
+    "country_name": "Palestine",
+    "month": "2025-05",
+    "books_sold": 7
+  },
+  {
+    "country_name": "Palestine",
+    "month": "2025-06",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Palestine",
+    "month": "2025-07",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Panama",
+    "month": "2023-11",
+    "books_sold": 5
+  },
+  {
+    "country_name": "Panama",
+    "month": "2023-12",
+    "books_sold": 8
+  },
+  {
+    "country_name": "Panama",
+    "month": "2024-01",
+    "books_sold": 11
+  },
+  {
+    "country_name": "Panama",
+    "month": "2024-02",
+    "books_sold": 14
+  },
+  {
+    "country_name": "Panama",
+    "month": "2024-03",
+    "books_sold": 10
+  },
+  {
+    "country_name": "Panama",
+    "month": "2024-05",
+    "books_sold": 6
+  },
+  {
+    "country_name": "Panama",
+    "month": "2024-06",
+    "books_sold": 10
+  },
+  {
+    "country_name": "Panama",
+    "month": "2024-07",
+    "books_sold": 26
+  },
+  {
+    "country_name": "Panama",
+    "month": "2024-08",
+    "books_sold": 14
+  },
+  {
+    "country_name": "Panama",
+    "month": "2024-09",
+    "books_sold": 15
+  },
+  {
+    "country_name": "Panama",
+    "month": "2024-10",
+    "books_sold": 13
+  },
+  {
+    "country_name": "Panama",
+    "month": "2024-11",
+    "books_sold": 6
+  },
+  {
+    "country_name": "Panama",
+    "month": "2025-03",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Panama",
+    "month": "2025-04",
+    "books_sold": 16
+  },
+  {
+    "country_name": "Panama",
+    "month": "2025-05",
+    "books_sold": 5
+  },
+  {
+    "country_name": "Panama",
+    "month": "2025-06",
+    "books_sold": 10
+  },
+  {
+    "country_name": "Panama",
+    "month": "2025-07",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Panama",
+    "month": "2025-08",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Paraguay",
+    "month": "2023-11",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Paraguay",
+    "month": "2023-12",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Paraguay",
+    "month": "2024-07",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Paraguay",
+    "month": "2024-10",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Paraguay",
+    "month": "2024-12",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Paraguay",
+    "month": "2025-01",
+    "books_sold": 2
+  },
+  {
+    "country_name": "Paraguay",
+    "month": "2025-04",
+    "books_sold": 2
+  },
+  {
+    "country_name": "Paraguay",
+    "month": "2025-07",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Paraguay",
+    "month": "2025-08",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Peru",
+    "month": "2023-10",
+    "books_sold": 32
+  },
+  {
+    "country_name": "Peru",
+    "month": "2023-11",
+    "books_sold": 35
+  },
+  {
+    "country_name": "Peru",
+    "month": "2023-12",
+    "books_sold": 52
+  },
+  {
+    "country_name": "Peru",
+    "month": "2024-01",
+    "books_sold": 39
+  },
+  {
+    "country_name": "Peru",
+    "month": "2024-02",
+    "books_sold": 42
+  },
+  {
+    "country_name": "Peru",
+    "month": "2024-03",
+    "books_sold": 79
+  },
+  {
+    "country_name": "Peru",
+    "month": "2024-04",
+    "books_sold": 23
+  },
+  {
+    "country_name": "Peru",
+    "month": "2024-05",
+    "books_sold": 53
+  },
+  {
+    "country_name": "Peru",
+    "month": "2024-06",
+    "books_sold": 41
+  },
+  {
+    "country_name": "Peru",
+    "month": "2024-07",
+    "books_sold": 48
+  },
+  {
+    "country_name": "Peru",
+    "month": "2024-08",
+    "books_sold": 80
+  },
+  {
+    "country_name": "Peru",
+    "month": "2024-09",
+    "books_sold": 59
+  },
+  {
+    "country_name": "Peru",
+    "month": "2024-10",
+    "books_sold": 58
+  },
+  {
+    "country_name": "Peru",
+    "month": "2024-11",
+    "books_sold": 56
+  },
+  {
+    "country_name": "Peru",
+    "month": "2024-12",
+    "books_sold": 63
+  },
+  {
+    "country_name": "Peru",
+    "month": "2025-01",
+    "books_sold": 56
+  },
+  {
+    "country_name": "Peru",
+    "month": "2025-02",
+    "books_sold": 38
+  },
+  {
+    "country_name": "Peru",
+    "month": "2025-03",
+    "books_sold": 50
+  },
+  {
+    "country_name": "Peru",
+    "month": "2025-04",
+    "books_sold": 33
+  },
+  {
+    "country_name": "Peru",
+    "month": "2025-05",
+    "books_sold": 54
+  },
+  {
+    "country_name": "Peru",
+    "month": "2025-06",
+    "books_sold": 43
+  },
+  {
+    "country_name": "Peru",
+    "month": "2025-07",
+    "books_sold": 36
+  },
+  {
+    "country_name": "Peru",
+    "month": "2025-08",
+    "books_sold": 33
+  },
+  {
+    "country_name": "Peru",
+    "month": "2025-09",
+    "books_sold": 26
+  },
+  {
+    "country_name": "Philippines",
+    "month": "2023-10",
+    "books_sold": 67
+  },
+  {
+    "country_name": "Philippines",
+    "month": "2023-11",
+    "books_sold": 108
+  },
+  {
+    "country_name": "Philippines",
+    "month": "2023-12",
+    "books_sold": 78
+  },
+  {
+    "country_name": "Philippines",
+    "month": "2024-01",
+    "books_sold": 65
+  },
+  {
+    "country_name": "Philippines",
+    "month": "2024-02",
+    "books_sold": 55
+  },
+  {
+    "country_name": "Philippines",
+    "month": "2024-03",
+    "books_sold": 111
+  },
+  {
+    "country_name": "Philippines",
+    "month": "2024-04",
+    "books_sold": 99
+  },
+  {
+    "country_name": "Philippines",
+    "month": "2024-05",
+    "books_sold": 60
+  },
+  {
+    "country_name": "Philippines",
+    "month": "2024-06",
+    "books_sold": 89
+  },
+  {
+    "country_name": "Philippines",
+    "month": "2024-07",
+    "books_sold": 115
+  },
+  {
+    "country_name": "Philippines",
+    "month": "2024-08",
+    "books_sold": 65
+  },
+  {
+    "country_name": "Philippines",
+    "month": "2024-09",
+    "books_sold": 84
+  },
+  {
+    "country_name": "Philippines",
+    "month": "2024-10",
+    "books_sold": 114
+  },
+  {
+    "country_name": "Philippines",
+    "month": "2024-11",
+    "books_sold": 95
+  },
+  {
+    "country_name": "Philippines",
+    "month": "2024-12",
+    "books_sold": 92
+  },
+  {
+    "country_name": "Philippines",
+    "month": "2025-01",
+    "books_sold": 72
+  },
+  {
+    "country_name": "Philippines",
+    "month": "2025-02",
+    "books_sold": 77
+  },
+  {
+    "country_name": "Philippines",
+    "month": "2025-03",
+    "books_sold": 120
+  },
+  {
+    "country_name": "Philippines",
+    "month": "2025-04",
+    "books_sold": 91
+  },
+  {
+    "country_name": "Philippines",
+    "month": "2025-05",
+    "books_sold": 58
+  },
+  {
+    "country_name": "Philippines",
+    "month": "2025-06",
+    "books_sold": 48
+  },
+  {
+    "country_name": "Philippines",
+    "month": "2025-07",
+    "books_sold": 87
+  },
+  {
+    "country_name": "Philippines",
+    "month": "2025-08",
+    "books_sold": 120
+  },
+  {
+    "country_name": "Philippines",
+    "month": "2025-09",
+    "books_sold": 44
+  },
+  {
+    "country_name": "Poland",
+    "month": "2023-10",
+    "books_sold": 38
+  },
+  {
+    "country_name": "Poland",
+    "month": "2023-11",
+    "books_sold": 70
+  },
+  {
+    "country_name": "Poland",
+    "month": "2023-12",
+    "books_sold": 71
+  },
+  {
+    "country_name": "Poland",
+    "month": "2024-01",
+    "books_sold": 79
+  },
+  {
+    "country_name": "Poland",
+    "month": "2024-02",
+    "books_sold": 50
+  },
+  {
+    "country_name": "Poland",
+    "month": "2024-03",
+    "books_sold": 142
+  },
+  {
+    "country_name": "Poland",
+    "month": "2024-04",
+    "books_sold": 86
+  },
+  {
+    "country_name": "Poland",
+    "month": "2024-05",
+    "books_sold": 87
+  },
+  {
+    "country_name": "Poland",
+    "month": "2024-06",
+    "books_sold": 60
+  },
+  {
+    "country_name": "Poland",
+    "month": "2024-07",
+    "books_sold": 70
+  },
+  {
+    "country_name": "Poland",
+    "month": "2024-08",
+    "books_sold": 88
+  },
+  {
+    "country_name": "Poland",
+    "month": "2024-09",
+    "books_sold": 77
+  },
+  {
+    "country_name": "Poland",
+    "month": "2024-10",
+    "books_sold": 79
+  },
+  {
+    "country_name": "Poland",
+    "month": "2024-11",
+    "books_sold": 89
+  },
+  {
+    "country_name": "Poland",
+    "month": "2024-12",
+    "books_sold": 111
+  },
+  {
+    "country_name": "Poland",
+    "month": "2025-01",
+    "books_sold": 83
+  },
+  {
+    "country_name": "Poland",
+    "month": "2025-02",
+    "books_sold": 45
+  },
+  {
+    "country_name": "Poland",
+    "month": "2025-03",
+    "books_sold": 107
+  },
+  {
+    "country_name": "Poland",
+    "month": "2025-04",
+    "books_sold": 70
+  },
+  {
+    "country_name": "Poland",
+    "month": "2025-05",
+    "books_sold": 50
+  },
+  {
+    "country_name": "Poland",
+    "month": "2025-06",
+    "books_sold": 135
+  },
+  {
+    "country_name": "Poland",
+    "month": "2025-07",
+    "books_sold": 90
+  },
+  {
+    "country_name": "Poland",
+    "month": "2025-08",
+    "books_sold": 76
+  },
+  {
+    "country_name": "Poland",
+    "month": "2025-09",
+    "books_sold": 19
+  },
+  {
+    "country_name": "Portugal",
+    "month": "2023-10",
+    "books_sold": 44
+  },
+  {
+    "country_name": "Portugal",
+    "month": "2023-11",
+    "books_sold": 99
+  },
+  {
+    "country_name": "Portugal",
+    "month": "2023-12",
+    "books_sold": 75
+  },
+  {
+    "country_name": "Portugal",
+    "month": "2024-01",
+    "books_sold": 57
+  },
+  {
+    "country_name": "Portugal",
+    "month": "2024-02",
+    "books_sold": 61
+  },
+  {
+    "country_name": "Portugal",
+    "month": "2024-03",
+    "books_sold": 50
+  },
+  {
+    "country_name": "Portugal",
+    "month": "2024-04",
+    "books_sold": 64
+  },
+  {
+    "country_name": "Portugal",
+    "month": "2024-05",
+    "books_sold": 78
+  },
+  {
+    "country_name": "Portugal",
+    "month": "2024-06",
+    "books_sold": 69
+  },
+  {
+    "country_name": "Portugal",
+    "month": "2024-07",
+    "books_sold": 80
+  },
+  {
+    "country_name": "Portugal",
+    "month": "2024-08",
+    "books_sold": 67
+  },
+  {
+    "country_name": "Portugal",
+    "month": "2024-09",
+    "books_sold": 79
+  },
+  {
+    "country_name": "Portugal",
+    "month": "2024-10",
+    "books_sold": 101
+  },
+  {
+    "country_name": "Portugal",
+    "month": "2024-11",
+    "books_sold": 104
+  },
+  {
+    "country_name": "Portugal",
+    "month": "2024-12",
+    "books_sold": 63
+  },
+  {
+    "country_name": "Portugal",
+    "month": "2025-01",
+    "books_sold": 80
+  },
+  {
+    "country_name": "Portugal",
+    "month": "2025-02",
+    "books_sold": 49
+  },
+  {
+    "country_name": "Portugal",
+    "month": "2025-03",
+    "books_sold": 94
+  },
+  {
+    "country_name": "Portugal",
+    "month": "2025-04",
+    "books_sold": 74
+  },
+  {
+    "country_name": "Portugal",
+    "month": "2025-05",
+    "books_sold": 36
+  },
+  {
+    "country_name": "Portugal",
+    "month": "2025-06",
+    "books_sold": 61
+  },
+  {
+    "country_name": "Portugal",
+    "month": "2025-07",
+    "books_sold": 70
+  },
+  {
+    "country_name": "Portugal",
+    "month": "2025-08",
+    "books_sold": 82
+  },
+  {
+    "country_name": "Portugal",
+    "month": "2025-09",
+    "books_sold": 28
+  },
+  {
+    "country_name": "Russia",
+    "month": "2023-10",
+    "books_sold": 94
+  },
+  {
+    "country_name": "Russia",
+    "month": "2023-11",
+    "books_sold": 116
+  },
+  {
+    "country_name": "Russia",
+    "month": "2023-12",
+    "books_sold": 110
+  },
+  {
+    "country_name": "Russia",
+    "month": "2024-01",
+    "books_sold": 115
+  },
+  {
+    "country_name": "Russia",
+    "month": "2024-02",
+    "books_sold": 127
+  },
+  {
+    "country_name": "Russia",
+    "month": "2024-03",
+    "books_sold": 120
+  },
+  {
+    "country_name": "Russia",
+    "month": "2024-04",
+    "books_sold": 116
+  },
+  {
+    "country_name": "Russia",
+    "month": "2024-05",
+    "books_sold": 119
+  },
+  {
+    "country_name": "Russia",
+    "month": "2024-06",
+    "books_sold": 117
+  },
+  {
+    "country_name": "Russia",
+    "month": "2024-07",
+    "books_sold": 156
+  },
+  {
+    "country_name": "Russia",
+    "month": "2024-08",
+    "books_sold": 101
+  },
+  {
+    "country_name": "Russia",
+    "month": "2024-09",
+    "books_sold": 145
+  },
+  {
+    "country_name": "Russia",
+    "month": "2024-10",
+    "books_sold": 139
+  },
+  {
+    "country_name": "Russia",
+    "month": "2024-11",
+    "books_sold": 82
+  },
+  {
+    "country_name": "Russia",
+    "month": "2024-12",
+    "books_sold": 123
+  },
+  {
+    "country_name": "Russia",
+    "month": "2025-01",
+    "books_sold": 138
+  },
+  {
+    "country_name": "Russia",
+    "month": "2025-02",
+    "books_sold": 105
+  },
+  {
+    "country_name": "Russia",
+    "month": "2025-03",
+    "books_sold": 147
+  },
+  {
+    "country_name": "Russia",
+    "month": "2025-04",
+    "books_sold": 102
+  },
+  {
+    "country_name": "Russia",
+    "month": "2025-05",
+    "books_sold": 98
+  },
+  {
+    "country_name": "Russia",
+    "month": "2025-06",
+    "books_sold": 122
+  },
+  {
+    "country_name": "Russia",
+    "month": "2025-07",
+    "books_sold": 147
+  },
+  {
+    "country_name": "Russia",
+    "month": "2025-08",
+    "books_sold": 116
+  },
+  {
+    "country_name": "Russia",
+    "month": "2025-09",
+    "books_sold": 52
+  },
+  {
+    "country_name": "Rwanda",
+    "month": "2023-10",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Rwanda",
+    "month": "2023-11",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Rwanda",
+    "month": "2023-12",
+    "books_sold": 14
+  },
+  {
+    "country_name": "Rwanda",
+    "month": "2024-03",
+    "books_sold": 5
+  },
+  {
+    "country_name": "Rwanda",
+    "month": "2024-05",
+    "books_sold": 9
+  },
+  {
+    "country_name": "Rwanda",
+    "month": "2024-10",
+    "books_sold": 5
+  },
+  {
+    "country_name": "Rwanda",
+    "month": "2025-02",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Rwanda",
+    "month": "2025-06",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Rwanda",
+    "month": "2025-07",
+    "books_sold": 5
+  },
+  {
+    "country_name": "Rwanda",
+    "month": "2025-08",
+    "books_sold": 7
+  },
+  {
+    "country_name": "Samoa",
+    "month": "2024-01",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Samoa",
+    "month": "2024-02",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Samoa",
+    "month": "2024-04",
+    "books_sold": 7
+  },
+  {
+    "country_name": "Samoa",
+    "month": "2024-07",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Samoa",
+    "month": "2024-09",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Samoa",
+    "month": "2024-10",
+    "books_sold": 5
+  },
+  {
+    "country_name": "Samoa",
+    "month": "2024-11",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Samoa",
+    "month": "2025-03",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Samoa",
+    "month": "2025-05",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Samoa",
+    "month": "2025-08",
+    "books_sold": 8
+  },
+  {
+    "country_name": "Serbia",
+    "month": "2023-10",
+    "books_sold": 9
+  },
+  {
+    "country_name": "Serbia",
+    "month": "2023-11",
+    "books_sold": 8
+  },
+  {
+    "country_name": "Serbia",
+    "month": "2023-12",
+    "books_sold": 9
+  },
+  {
+    "country_name": "Serbia",
+    "month": "2024-01",
+    "books_sold": 29
+  },
+  {
+    "country_name": "Serbia",
+    "month": "2024-02",
+    "books_sold": 11
+  },
+  {
+    "country_name": "Serbia",
+    "month": "2024-04",
+    "books_sold": 27
+  },
+  {
+    "country_name": "Serbia",
+    "month": "2024-05",
+    "books_sold": 31
+  },
+  {
+    "country_name": "Serbia",
+    "month": "2024-06",
+    "books_sold": 13
+  },
+  {
+    "country_name": "Serbia",
+    "month": "2024-07",
+    "books_sold": 34
+  },
+  {
+    "country_name": "Serbia",
+    "month": "2024-08",
+    "books_sold": 10
+  },
+  {
+    "country_name": "Serbia",
+    "month": "2024-09",
+    "books_sold": 20
+  },
+  {
+    "country_name": "Serbia",
+    "month": "2024-10",
+    "books_sold": 28
+  },
+  {
+    "country_name": "Serbia",
+    "month": "2024-11",
+    "books_sold": 25
+  },
+  {
+    "country_name": "Serbia",
+    "month": "2024-12",
+    "books_sold": 45
+  },
+  {
+    "country_name": "Serbia",
+    "month": "2025-01",
+    "books_sold": 16
+  },
+  {
+    "country_name": "Serbia",
+    "month": "2025-02",
+    "books_sold": 17
+  },
+  {
+    "country_name": "Serbia",
+    "month": "2025-03",
+    "books_sold": 14
+  },
+  {
+    "country_name": "Serbia",
+    "month": "2025-04",
+    "books_sold": 20
+  },
+  {
+    "country_name": "Serbia",
+    "month": "2025-05",
+    "books_sold": 11
+  },
+  {
+    "country_name": "Serbia",
+    "month": "2025-06",
+    "books_sold": 15
+  },
+  {
+    "country_name": "Serbia",
+    "month": "2025-07",
+    "books_sold": 16
+  },
+  {
+    "country_name": "Serbia",
+    "month": "2025-08",
+    "books_sold": 12
+  },
+  {
+    "country_name": "Serbia",
+    "month": "2025-09",
+    "books_sold": 5
+  },
+  {
+    "country_name": "Sierra Leone",
+    "month": "2023-11",
+    "books_sold": 10
+  },
+  {
+    "country_name": "Sierra Leone",
+    "month": "2023-12",
+    "books_sold": 17
+  },
+  {
+    "country_name": "Sierra Leone",
+    "month": "2024-02",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Sierra Leone",
+    "month": "2024-03",
+    "books_sold": 5
+  },
+  {
+    "country_name": "Sierra Leone",
+    "month": "2024-05",
+    "books_sold": 8
+  },
+  {
+    "country_name": "Sierra Leone",
+    "month": "2024-06",
+    "books_sold": 6
+  },
+  {
+    "country_name": "Sierra Leone",
+    "month": "2024-10",
+    "books_sold": 5
+  },
+  {
+    "country_name": "Sierra Leone",
+    "month": "2024-11",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Sierra Leone",
+    "month": "2024-12",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Sierra Leone",
+    "month": "2025-01",
+    "books_sold": 10
+  },
+  {
+    "country_name": "Sierra Leone",
+    "month": "2025-02",
+    "books_sold": 16
+  },
+  {
+    "country_name": "Sierra Leone",
+    "month": "2025-05",
+    "books_sold": 7
+  },
+  {
+    "country_name": "Sierra Leone",
+    "month": "2025-07",
+    "books_sold": 5
+  },
+  {
+    "country_name": "Sierra Leone",
+    "month": "2025-09",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Slovakia",
+    "month": "2024-03",
+    "books_sold": 2
+  },
+  {
+    "country_name": "Slovakia",
+    "month": "2025-04",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Slovenia",
+    "month": "2023-10",
+    "books_sold": 11
+  },
+  {
+    "country_name": "Slovenia",
+    "month": "2023-11",
+    "books_sold": 8
+  },
+  {
+    "country_name": "Slovenia",
+    "month": "2023-12",
+    "books_sold": 7
+  },
+  {
+    "country_name": "Slovenia",
+    "month": "2024-01",
+    "books_sold": 20
+  },
+  {
+    "country_name": "Slovenia",
+    "month": "2024-02",
+    "books_sold": 5
+  },
+  {
+    "country_name": "Slovenia",
+    "month": "2024-03",
+    "books_sold": 11
+  },
+  {
+    "country_name": "Slovenia",
+    "month": "2024-04",
+    "books_sold": 8
+  },
+  {
+    "country_name": "Slovenia",
+    "month": "2024-05",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Slovenia",
+    "month": "2024-06",
+    "books_sold": 15
+  },
+  {
+    "country_name": "Slovenia",
+    "month": "2024-07",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Slovenia",
+    "month": "2024-08",
+    "books_sold": 8
+  },
+  {
+    "country_name": "Slovenia",
+    "month": "2024-09",
+    "books_sold": 7
+  },
+  {
+    "country_name": "Slovenia",
+    "month": "2024-10",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Slovenia",
+    "month": "2024-11",
+    "books_sold": 19
+  },
+  {
+    "country_name": "Slovenia",
+    "month": "2024-12",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Slovenia",
+    "month": "2025-01",
+    "books_sold": 12
+  },
+  {
+    "country_name": "Slovenia",
+    "month": "2025-02",
+    "books_sold": 9
+  },
+  {
+    "country_name": "Slovenia",
+    "month": "2025-03",
+    "books_sold": 11
+  },
+  {
+    "country_name": "Slovenia",
+    "month": "2025-04",
+    "books_sold": 5
+  },
+  {
+    "country_name": "Slovenia",
+    "month": "2025-05",
+    "books_sold": 5
+  },
+  {
+    "country_name": "Slovenia",
+    "month": "2025-06",
+    "books_sold": 6
+  },
+  {
+    "country_name": "Slovenia",
+    "month": "2025-07",
+    "books_sold": 8
+  },
+  {
+    "country_name": "Slovenia",
+    "month": "2025-08",
+    "books_sold": 7
+  },
+  {
+    "country_name": "South Africa",
+    "month": "2023-10",
+    "books_sold": 7
+  },
+  {
+    "country_name": "South Africa",
+    "month": "2023-11",
+    "books_sold": 4
+  },
+  {
+    "country_name": "South Africa",
+    "month": "2023-12",
+    "books_sold": 12
+  },
+  {
+    "country_name": "South Africa",
+    "month": "2024-01",
+    "books_sold": 16
+  },
+  {
+    "country_name": "South Africa",
+    "month": "2024-02",
+    "books_sold": 13
+  },
+  {
+    "country_name": "South Africa",
+    "month": "2024-03",
+    "books_sold": 4
+  },
+  {
+    "country_name": "South Africa",
+    "month": "2024-04",
+    "books_sold": 10
+  },
+  {
+    "country_name": "South Africa",
+    "month": "2024-05",
+    "books_sold": 3
+  },
+  {
+    "country_name": "South Africa",
+    "month": "2024-06",
+    "books_sold": 24
+  },
+  {
+    "country_name": "South Africa",
+    "month": "2024-07",
+    "books_sold": 4
+  },
+  {
+    "country_name": "South Africa",
+    "month": "2024-08",
+    "books_sold": 5
+  },
+  {
+    "country_name": "South Africa",
+    "month": "2024-09",
+    "books_sold": 5
+  },
+  {
+    "country_name": "South Africa",
+    "month": "2024-10",
+    "books_sold": 8
+  },
+  {
+    "country_name": "South Africa",
+    "month": "2024-11",
+    "books_sold": 9
+  },
+  {
+    "country_name": "South Africa",
+    "month": "2024-12",
+    "books_sold": 15
+  },
+  {
+    "country_name": "South Africa",
+    "month": "2025-02",
+    "books_sold": 8
+  },
+  {
+    "country_name": "South Africa",
+    "month": "2025-03",
+    "books_sold": 8
+  },
+  {
+    "country_name": "South Africa",
+    "month": "2025-04",
+    "books_sold": 12
+  },
+  {
+    "country_name": "South Africa",
+    "month": "2025-05",
+    "books_sold": 12
+  },
+  {
+    "country_name": "South Africa",
+    "month": "2025-06",
+    "books_sold": 4
+  },
+  {
+    "country_name": "South Africa",
+    "month": "2025-07",
+    "books_sold": 15
+  },
+  {
+    "country_name": "South Africa",
+    "month": "2025-08",
+    "books_sold": 9
+  },
+  {
+    "country_name": "South Korea",
+    "month": "2023-12",
+    "books_sold": 3
+  },
+  {
+    "country_name": "South Korea",
+    "month": "2024-01",
+    "books_sold": 3
+  },
+  {
+    "country_name": "South Korea",
+    "month": "2024-03",
+    "books_sold": 3
+  },
+  {
+    "country_name": "South Korea",
+    "month": "2024-05",
+    "books_sold": 6
+  },
+  {
+    "country_name": "South Korea",
+    "month": "2024-10",
+    "books_sold": 4
+  },
+  {
+    "country_name": "South Korea",
+    "month": "2024-12",
+    "books_sold": 5
+  },
+  {
+    "country_name": "South Korea",
+    "month": "2025-01",
+    "books_sold": 4
+  },
+  {
+    "country_name": "South Korea",
+    "month": "2025-02",
+    "books_sold": 8
+  },
+  {
+    "country_name": "South Korea",
+    "month": "2025-03",
+    "books_sold": 13
+  },
+  {
+    "country_name": "South Korea",
+    "month": "2025-04",
+    "books_sold": 8
+  },
+  {
+    "country_name": "South Korea",
+    "month": "2025-06",
+    "books_sold": 4
+  },
+  {
+    "country_name": "South Korea",
+    "month": "2025-07",
+    "books_sold": 9
+  },
+  {
+    "country_name": "South Korea",
+    "month": "2025-09",
+    "books_sold": 7
+  },
+  {
+    "country_name": "Spain",
+    "month": "2023-11",
+    "books_sold": 7
+  },
+  {
+    "country_name": "Spain",
+    "month": "2024-05",
+    "books_sold": 16
+  },
+  {
+    "country_name": "Spain",
+    "month": "2024-08",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Spain",
+    "month": "2024-09",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Spain",
+    "month": "2025-02",
+    "books_sold": 5
+  },
+  {
+    "country_name": "Spain",
+    "month": "2025-03",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Spain",
+    "month": "2025-04",
+    "books_sold": 9
+  },
+  {
+    "country_name": "Spain",
+    "month": "2025-07",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Spain",
+    "month": "2025-08",
+    "books_sold": 9
+  },
+  {
+    "country_name": "Sweden",
+    "month": "2023-10",
+    "books_sold": 44
+  },
+  {
+    "country_name": "Sweden",
+    "month": "2023-11",
+    "books_sold": 45
+  },
+  {
+    "country_name": "Sweden",
+    "month": "2023-12",
+    "books_sold": 52
+  },
+  {
+    "country_name": "Sweden",
+    "month": "2024-01",
+    "books_sold": 61
+  },
+  {
+    "country_name": "Sweden",
+    "month": "2024-02",
+    "books_sold": 46
+  },
+  {
+    "country_name": "Sweden",
+    "month": "2024-03",
+    "books_sold": 58
+  },
+  {
+    "country_name": "Sweden",
+    "month": "2024-04",
+    "books_sold": 50
+  },
+  {
+    "country_name": "Sweden",
+    "month": "2024-05",
+    "books_sold": 34
+  },
+  {
+    "country_name": "Sweden",
+    "month": "2024-06",
+    "books_sold": 49
+  },
+  {
+    "country_name": "Sweden",
+    "month": "2024-07",
+    "books_sold": 40
+  },
+  {
+    "country_name": "Sweden",
+    "month": "2024-08",
+    "books_sold": 62
+  },
+  {
+    "country_name": "Sweden",
+    "month": "2024-09",
+    "books_sold": 30
+  },
+  {
+    "country_name": "Sweden",
+    "month": "2024-10",
+    "books_sold": 57
+  },
+  {
+    "country_name": "Sweden",
+    "month": "2024-11",
+    "books_sold": 53
+  },
+  {
+    "country_name": "Sweden",
+    "month": "2024-12",
+    "books_sold": 52
+  },
+  {
+    "country_name": "Sweden",
+    "month": "2025-01",
+    "books_sold": 54
+  },
+  {
+    "country_name": "Sweden",
+    "month": "2025-02",
+    "books_sold": 88
+  },
+  {
+    "country_name": "Sweden",
+    "month": "2025-03",
+    "books_sold": 94
+  },
+  {
+    "country_name": "Sweden",
+    "month": "2025-04",
+    "books_sold": 38
+  },
+  {
+    "country_name": "Sweden",
+    "month": "2025-05",
+    "books_sold": 37
+  },
+  {
+    "country_name": "Sweden",
+    "month": "2025-06",
+    "books_sold": 68
+  },
+  {
+    "country_name": "Sweden",
+    "month": "2025-07",
+    "books_sold": 36
+  },
+  {
+    "country_name": "Sweden",
+    "month": "2025-08",
+    "books_sold": 69
+  },
+  {
+    "country_name": "Sweden",
+    "month": "2025-09",
+    "books_sold": 37
+  },
+  {
+    "country_name": "Syria",
+    "month": "2023-11",
+    "books_sold": 11
+  },
+  {
+    "country_name": "Syria",
+    "month": "2023-12",
+    "books_sold": 8
+  },
+  {
+    "country_name": "Syria",
+    "month": "2024-01",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Syria",
+    "month": "2024-02",
+    "books_sold": 10
+  },
+  {
+    "country_name": "Syria",
+    "month": "2024-03",
+    "books_sold": 11
+  },
+  {
+    "country_name": "Syria",
+    "month": "2024-05",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Syria",
+    "month": "2024-06",
+    "books_sold": 17
+  },
+  {
+    "country_name": "Syria",
+    "month": "2024-07",
+    "books_sold": 15
+  },
+  {
+    "country_name": "Syria",
+    "month": "2024-08",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Syria",
+    "month": "2024-09",
+    "books_sold": 15
+  },
+  {
+    "country_name": "Syria",
+    "month": "2024-10",
+    "books_sold": 26
+  },
+  {
+    "country_name": "Syria",
+    "month": "2024-12",
+    "books_sold": 24
+  },
+  {
+    "country_name": "Syria",
+    "month": "2025-01",
+    "books_sold": 7
+  },
+  {
+    "country_name": "Syria",
+    "month": "2025-03",
+    "books_sold": 12
+  },
+  {
+    "country_name": "Syria",
+    "month": "2025-04",
+    "books_sold": 14
+  },
+  {
+    "country_name": "Syria",
+    "month": "2025-05",
+    "books_sold": 8
+  },
+  {
+    "country_name": "Syria",
+    "month": "2025-07",
+    "books_sold": 5
+  },
+  {
+    "country_name": "Syria",
+    "month": "2025-08",
+    "books_sold": 14
+  },
+  {
+    "country_name": "Syria",
+    "month": "2025-09",
+    "books_sold": 6
+  },
+  {
+    "country_name": "Taiwan",
+    "month": "2023-11",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Taiwan",
+    "month": "2024-02",
+    "books_sold": 6
+  },
+  {
+    "country_name": "Taiwan",
+    "month": "2024-03",
+    "books_sold": 9
+  },
+  {
+    "country_name": "Taiwan",
+    "month": "2024-10",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Taiwan",
+    "month": "2024-12",
+    "books_sold": 5
+  },
+  {
+    "country_name": "Taiwan",
+    "month": "2025-01",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Taiwan",
+    "month": "2025-02",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Taiwan",
+    "month": "2025-03",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Taiwan",
+    "month": "2025-04",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Taiwan",
+    "month": "2025-06",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Tajikistan",
+    "month": "2023-10",
+    "books_sold": 11
+  },
+  {
+    "country_name": "Tajikistan",
+    "month": "2023-11",
+    "books_sold": 14
+  },
+  {
+    "country_name": "Tajikistan",
+    "month": "2023-12",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Tajikistan",
+    "month": "2024-01",
+    "books_sold": 5
+  },
+  {
+    "country_name": "Tajikistan",
+    "month": "2024-02",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Tajikistan",
+    "month": "2024-03",
+    "books_sold": 11
+  },
+  {
+    "country_name": "Tajikistan",
+    "month": "2024-05",
+    "books_sold": 9
+  },
+  {
+    "country_name": "Tajikistan",
+    "month": "2024-06",
+    "books_sold": 8
+  },
+  {
+    "country_name": "Tajikistan",
+    "month": "2024-08",
+    "books_sold": 5
+  },
+  {
+    "country_name": "Tajikistan",
+    "month": "2024-09",
+    "books_sold": 14
+  },
+  {
+    "country_name": "Tajikistan",
+    "month": "2024-10",
+    "books_sold": 9
+  },
+  {
+    "country_name": "Tajikistan",
+    "month": "2024-11",
+    "books_sold": 9
+  },
+  {
+    "country_name": "Tajikistan",
+    "month": "2025-01",
+    "books_sold": 6
+  },
+  {
+    "country_name": "Tajikistan",
+    "month": "2025-03",
+    "books_sold": 5
+  },
+  {
+    "country_name": "Tajikistan",
+    "month": "2025-04",
+    "books_sold": 8
+  },
+  {
+    "country_name": "Tajikistan",
+    "month": "2025-05",
+    "books_sold": 12
+  },
+  {
+    "country_name": "Tajikistan",
+    "month": "2025-07",
+    "books_sold": 6
+  },
+  {
+    "country_name": "Tajikistan",
+    "month": "2025-09",
+    "books_sold": 5
+  },
+  {
+    "country_name": "Tanzania",
+    "month": "2023-11",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Tanzania",
+    "month": "2023-12",
+    "books_sold": 13
+  },
+  {
+    "country_name": "Tanzania",
+    "month": "2024-01",
+    "books_sold": 7
+  },
+  {
+    "country_name": "Tanzania",
+    "month": "2024-02",
+    "books_sold": 8
+  },
+  {
+    "country_name": "Tanzania",
+    "month": "2024-05",
+    "books_sold": 2
+  },
+  {
+    "country_name": "Tanzania",
+    "month": "2024-06",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Tanzania",
+    "month": "2024-07",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Tanzania",
+    "month": "2024-09",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Tanzania",
+    "month": "2024-10",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Tanzania",
+    "month": "2024-11",
+    "books_sold": 16
+  },
+  {
+    "country_name": "Tanzania",
+    "month": "2024-12",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Tanzania",
+    "month": "2025-03",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Tanzania",
+    "month": "2025-05",
+    "books_sold": 12
+  },
+  {
+    "country_name": "Tanzania",
+    "month": "2025-07",
+    "books_sold": 11
+  },
+  {
+    "country_name": "Tanzania",
+    "month": "2025-09",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Thailand",
+    "month": "2023-10",
+    "books_sold": 6
+  },
+  {
+    "country_name": "Thailand",
+    "month": "2023-11",
+    "books_sold": 21
+  },
+  {
+    "country_name": "Thailand",
+    "month": "2023-12",
+    "books_sold": 14
+  },
+  {
+    "country_name": "Thailand",
+    "month": "2024-01",
+    "books_sold": 31
+  },
+  {
+    "country_name": "Thailand",
+    "month": "2024-02",
+    "books_sold": 20
+  },
+  {
+    "country_name": "Thailand",
+    "month": "2024-03",
+    "books_sold": 15
+  },
+  {
+    "country_name": "Thailand",
+    "month": "2024-04",
+    "books_sold": 15
+  },
+  {
+    "country_name": "Thailand",
+    "month": "2024-05",
+    "books_sold": 7
+  },
+  {
+    "country_name": "Thailand",
+    "month": "2024-06",
+    "books_sold": 37
+  },
+  {
+    "country_name": "Thailand",
+    "month": "2024-07",
+    "books_sold": 27
+  },
+  {
+    "country_name": "Thailand",
+    "month": "2024-08",
+    "books_sold": 24
+  },
+  {
+    "country_name": "Thailand",
+    "month": "2024-09",
+    "books_sold": 18
+  },
+  {
+    "country_name": "Thailand",
+    "month": "2024-10",
+    "books_sold": 20
+  },
+  {
+    "country_name": "Thailand",
+    "month": "2024-11",
+    "books_sold": 19
+  },
+  {
+    "country_name": "Thailand",
+    "month": "2024-12",
+    "books_sold": 20
+  },
+  {
+    "country_name": "Thailand",
+    "month": "2025-01",
+    "books_sold": 31
+  },
+  {
+    "country_name": "Thailand",
+    "month": "2025-02",
+    "books_sold": 29
+  },
+  {
+    "country_name": "Thailand",
+    "month": "2025-03",
+    "books_sold": 25
+  },
+  {
+    "country_name": "Thailand",
+    "month": "2025-04",
+    "books_sold": 18
+  },
+  {
+    "country_name": "Thailand",
+    "month": "2025-05",
+    "books_sold": 12
+  },
+  {
+    "country_name": "Thailand",
+    "month": "2025-06",
+    "books_sold": 17
+  },
+  {
+    "country_name": "Thailand",
+    "month": "2025-07",
+    "books_sold": 20
+  },
+  {
+    "country_name": "Thailand",
+    "month": "2025-08",
+    "books_sold": 15
+  },
+  {
+    "country_name": "Thailand",
+    "month": "2025-09",
+    "books_sold": 9
+  },
+  {
+    "country_name": "Tunisia",
+    "month": "2023-11",
+    "books_sold": 7
+  },
+  {
+    "country_name": "Tunisia",
+    "month": "2023-12",
+    "books_sold": 12
+  },
+  {
+    "country_name": "Tunisia",
+    "month": "2024-01",
+    "books_sold": 8
+  },
+  {
+    "country_name": "Tunisia",
+    "month": "2024-02",
+    "books_sold": 19
+  },
+  {
+    "country_name": "Tunisia",
+    "month": "2024-03",
+    "books_sold": 17
+  },
+  {
+    "country_name": "Tunisia",
+    "month": "2024-04",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Tunisia",
+    "month": "2024-05",
+    "books_sold": 7
+  },
+  {
+    "country_name": "Tunisia",
+    "month": "2024-06",
+    "books_sold": 14
+  },
+  {
+    "country_name": "Tunisia",
+    "month": "2024-07",
+    "books_sold": 9
+  },
+  {
+    "country_name": "Tunisia",
+    "month": "2024-08",
+    "books_sold": 23
+  },
+  {
+    "country_name": "Tunisia",
+    "month": "2024-09",
+    "books_sold": 21
+  },
+  {
+    "country_name": "Tunisia",
+    "month": "2024-11",
+    "books_sold": 21
+  },
+  {
+    "country_name": "Tunisia",
+    "month": "2024-12",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Tunisia",
+    "month": "2025-01",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Tunisia",
+    "month": "2025-02",
+    "books_sold": 8
+  },
+  {
+    "country_name": "Tunisia",
+    "month": "2025-03",
+    "books_sold": 12
+  },
+  {
+    "country_name": "Tunisia",
+    "month": "2025-04",
+    "books_sold": 16
+  },
+  {
+    "country_name": "Tunisia",
+    "month": "2025-05",
+    "books_sold": 14
+  },
+  {
+    "country_name": "Tunisia",
+    "month": "2025-06",
+    "books_sold": 18
+  },
+  {
+    "country_name": "Tunisia",
+    "month": "2025-07",
+    "books_sold": 18
+  },
+  {
+    "country_name": "Tunisia",
+    "month": "2025-08",
+    "books_sold": 8
+  },
+  {
+    "country_name": "Tunisia",
+    "month": "2025-09",
+    "books_sold": 9
+  },
+  {
+    "country_name": "Uganda",
+    "month": "2023-12",
+    "books_sold": 7
+  },
+  {
+    "country_name": "Uganda",
+    "month": "2024-10",
+    "books_sold": 2
+  },
+  {
+    "country_name": "Uganda",
+    "month": "2024-12",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Uganda",
+    "month": "2025-01",
+    "books_sold": 5
+  },
+  {
+    "country_name": "Ukraine",
+    "month": "2023-10",
+    "books_sold": 11
+  },
+  {
+    "country_name": "Ukraine",
+    "month": "2023-11",
+    "books_sold": 37
+  },
+  {
+    "country_name": "Ukraine",
+    "month": "2023-12",
+    "books_sold": 53
+  },
+  {
+    "country_name": "Ukraine",
+    "month": "2024-01",
+    "books_sold": 15
+  },
+  {
+    "country_name": "Ukraine",
+    "month": "2024-02",
+    "books_sold": 12
+  },
+  {
+    "country_name": "Ukraine",
+    "month": "2024-03",
+    "books_sold": 25
+  },
+  {
+    "country_name": "Ukraine",
+    "month": "2024-04",
+    "books_sold": 34
+  },
+  {
+    "country_name": "Ukraine",
+    "month": "2024-05",
+    "books_sold": 33
+  },
+  {
+    "country_name": "Ukraine",
+    "month": "2024-06",
+    "books_sold": 33
+  },
+  {
+    "country_name": "Ukraine",
+    "month": "2024-07",
+    "books_sold": 30
+  },
+  {
+    "country_name": "Ukraine",
+    "month": "2024-08",
+    "books_sold": 38
+  },
+  {
+    "country_name": "Ukraine",
+    "month": "2024-09",
+    "books_sold": 27
+  },
+  {
+    "country_name": "Ukraine",
+    "month": "2024-10",
+    "books_sold": 33
+  },
+  {
+    "country_name": "Ukraine",
+    "month": "2024-11",
+    "books_sold": 18
+  },
+  {
+    "country_name": "Ukraine",
+    "month": "2024-12",
+    "books_sold": 37
+  },
+  {
+    "country_name": "Ukraine",
+    "month": "2025-01",
+    "books_sold": 53
+  },
+  {
+    "country_name": "Ukraine",
+    "month": "2025-02",
+    "books_sold": 43
+  },
+  {
+    "country_name": "Ukraine",
+    "month": "2025-03",
+    "books_sold": 37
+  },
+  {
+    "country_name": "Ukraine",
+    "month": "2025-04",
+    "books_sold": 8
+  },
+  {
+    "country_name": "Ukraine",
+    "month": "2025-05",
+    "books_sold": 49
+  },
+  {
+    "country_name": "Ukraine",
+    "month": "2025-06",
+    "books_sold": 25
+  },
+  {
+    "country_name": "Ukraine",
+    "month": "2025-07",
+    "books_sold": 17
+  },
+  {
+    "country_name": "Ukraine",
+    "month": "2025-08",
+    "books_sold": 37
+  },
+  {
+    "country_name": "Ukraine",
+    "month": "2025-09",
+    "books_sold": 17
+  },
+  {
+    "country_name": "United Kingdom",
+    "month": "2023-10",
+    "books_sold": 2
+  },
+  {
+    "country_name": "United Kingdom",
+    "month": "2023-11",
+    "books_sold": 8
+  },
+  {
+    "country_name": "United Kingdom",
+    "month": "2024-02",
+    "books_sold": 25
+  },
+  {
+    "country_name": "United Kingdom",
+    "month": "2024-03",
+    "books_sold": 4
+  },
+  {
+    "country_name": "United Kingdom",
+    "month": "2024-07",
+    "books_sold": 3
+  },
+  {
+    "country_name": "United Kingdom",
+    "month": "2024-10",
+    "books_sold": 3
+  },
+  {
+    "country_name": "United Kingdom",
+    "month": "2024-12",
+    "books_sold": 4
+  },
+  {
+    "country_name": "United Kingdom",
+    "month": "2025-01",
+    "books_sold": 4
+  },
+  {
+    "country_name": "United Kingdom",
+    "month": "2025-03",
+    "books_sold": 13
+  },
+  {
+    "country_name": "United Kingdom",
+    "month": "2025-04",
+    "books_sold": 5
+  },
+  {
+    "country_name": "United Kingdom",
+    "month": "2025-06",
+    "books_sold": 8
+  },
+  {
+    "country_name": "United Kingdom",
+    "month": "2025-07",
+    "books_sold": 8
+  },
+  {
+    "country_name": "United Kingdom",
+    "month": "2025-08",
+    "books_sold": 4
+  },
+  {
+    "country_name": "United Kingdom",
+    "month": "2025-09",
+    "books_sold": 4
+  },
+  {
+    "country_name": "United States of America",
+    "month": "2023-10",
+    "books_sold": 72
+  },
+  {
+    "country_name": "United States of America",
+    "month": "2023-11",
+    "books_sold": 98
+  },
+  {
+    "country_name": "United States of America",
+    "month": "2023-12",
+    "books_sold": 57
+  },
+  {
+    "country_name": "United States of America",
+    "month": "2024-01",
+    "books_sold": 62
+  },
+  {
+    "country_name": "United States of America",
+    "month": "2024-02",
+    "books_sold": 56
+  },
+  {
+    "country_name": "United States of America",
+    "month": "2024-03",
+    "books_sold": 83
+  },
+  {
+    "country_name": "United States of America",
+    "month": "2024-04",
+    "books_sold": 96
+  },
+  {
+    "country_name": "United States of America",
+    "month": "2024-05",
+    "books_sold": 56
+  },
+  {
+    "country_name": "United States of America",
+    "month": "2024-06",
+    "books_sold": 80
+  },
+  {
+    "country_name": "United States of America",
+    "month": "2024-07",
+    "books_sold": 31
+  },
+  {
+    "country_name": "United States of America",
+    "month": "2024-08",
+    "books_sold": 88
+  },
+  {
+    "country_name": "United States of America",
+    "month": "2024-09",
+    "books_sold": 75
+  },
+  {
+    "country_name": "United States of America",
+    "month": "2024-10",
+    "books_sold": 97
+  },
+  {
+    "country_name": "United States of America",
+    "month": "2024-11",
+    "books_sold": 55
+  },
+  {
+    "country_name": "United States of America",
+    "month": "2024-12",
+    "books_sold": 77
+  },
+  {
+    "country_name": "United States of America",
+    "month": "2025-01",
+    "books_sold": 86
+  },
+  {
+    "country_name": "United States of America",
+    "month": "2025-02",
+    "books_sold": 86
+  },
+  {
+    "country_name": "United States of America",
+    "month": "2025-03",
+    "books_sold": 92
+  },
+  {
+    "country_name": "United States of America",
+    "month": "2025-04",
+    "books_sold": 63
+  },
+  {
+    "country_name": "United States of America",
+    "month": "2025-05",
+    "books_sold": 44
+  },
+  {
+    "country_name": "United States of America",
+    "month": "2025-06",
+    "books_sold": 36
+  },
+  {
+    "country_name": "United States of America",
+    "month": "2025-07",
+    "books_sold": 92
+  },
+  {
+    "country_name": "United States of America",
+    "month": "2025-08",
+    "books_sold": 40
+  },
+  {
+    "country_name": "United States of America",
+    "month": "2025-09",
+    "books_sold": 29
+  },
+  {
+    "country_name": "Uzbekistan",
+    "month": "2023-11",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Uzbekistan",
+    "month": "2023-12",
+    "books_sold": 9
+  },
+  {
+    "country_name": "Uzbekistan",
+    "month": "2024-03",
+    "books_sold": 6
+  },
+  {
+    "country_name": "Uzbekistan",
+    "month": "2024-04",
+    "books_sold": 5
+  },
+  {
+    "country_name": "Uzbekistan",
+    "month": "2024-06",
+    "books_sold": 7
+  },
+  {
+    "country_name": "Uzbekistan",
+    "month": "2024-08",
+    "books_sold": 5
+  },
+  {
+    "country_name": "Uzbekistan",
+    "month": "2024-10",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Uzbekistan",
+    "month": "2024-11",
+    "books_sold": 22
+  },
+  {
+    "country_name": "Uzbekistan",
+    "month": "2024-12",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Uzbekistan",
+    "month": "2025-01",
+    "books_sold": 5
+  },
+  {
+    "country_name": "Uzbekistan",
+    "month": "2025-02",
+    "books_sold": 9
+  },
+  {
+    "country_name": "Uzbekistan",
+    "month": "2025-03",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Uzbekistan",
+    "month": "2025-04",
+    "books_sold": 5
+  },
+  {
+    "country_name": "Uzbekistan",
+    "month": "2025-06",
+    "books_sold": 10
+  },
+  {
+    "country_name": "Uzbekistan",
+    "month": "2025-08",
+    "books_sold": 16
+  },
+  {
+    "country_name": "Venezuela",
+    "month": "2023-10",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Venezuela",
+    "month": "2024-04",
+    "books_sold": 6
+  },
+  {
+    "country_name": "Venezuela",
+    "month": "2024-05",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Venezuela",
+    "month": "2024-06",
+    "books_sold": 5
+  },
+  {
+    "country_name": "Venezuela",
+    "month": "2024-07",
+    "books_sold": 8
+  },
+  {
+    "country_name": "Venezuela",
+    "month": "2024-08",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Venezuela",
+    "month": "2024-09",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Venezuela",
+    "month": "2024-11",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Venezuela",
+    "month": "2024-12",
+    "books_sold": 6
+  },
+  {
+    "country_name": "Venezuela",
+    "month": "2025-01",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Venezuela",
+    "month": "2025-02",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Venezuela",
+    "month": "2025-04",
+    "books_sold": 6
+  },
+  {
+    "country_name": "Venezuela",
+    "month": "2025-05",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Venezuela",
+    "month": "2025-08",
+    "books_sold": 2
+  },
+  {
+    "country_name": "Venezuela",
+    "month": "2025-09",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Vietnam",
+    "month": "2023-10",
+    "books_sold": 21
+  },
+  {
+    "country_name": "Vietnam",
+    "month": "2023-11",
+    "books_sold": 22
+  },
+  {
+    "country_name": "Vietnam",
+    "month": "2023-12",
+    "books_sold": 12
+  },
+  {
+    "country_name": "Vietnam",
+    "month": "2024-01",
+    "books_sold": 18
+  },
+  {
+    "country_name": "Vietnam",
+    "month": "2024-02",
+    "books_sold": 35
+  },
+  {
+    "country_name": "Vietnam",
+    "month": "2024-03",
+    "books_sold": 19
+  },
+  {
+    "country_name": "Vietnam",
+    "month": "2024-04",
+    "books_sold": 39
+  },
+  {
+    "country_name": "Vietnam",
+    "month": "2024-05",
+    "books_sold": 7
+  },
+  {
+    "country_name": "Vietnam",
+    "month": "2024-06",
+    "books_sold": 23
+  },
+  {
+    "country_name": "Vietnam",
+    "month": "2024-07",
+    "books_sold": 23
+  },
+  {
+    "country_name": "Vietnam",
+    "month": "2024-08",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Vietnam",
+    "month": "2024-09",
+    "books_sold": 8
+  },
+  {
+    "country_name": "Vietnam",
+    "month": "2024-10",
+    "books_sold": 28
+  },
+  {
+    "country_name": "Vietnam",
+    "month": "2024-11",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Vietnam",
+    "month": "2024-12",
+    "books_sold": 42
+  },
+  {
+    "country_name": "Vietnam",
+    "month": "2025-01",
+    "books_sold": 20
+  },
+  {
+    "country_name": "Vietnam",
+    "month": "2025-02",
+    "books_sold": 17
+  },
+  {
+    "country_name": "Vietnam",
+    "month": "2025-03",
+    "books_sold": 25
+  },
+  {
+    "country_name": "Vietnam",
+    "month": "2025-04",
+    "books_sold": 24
+  },
+  {
+    "country_name": "Vietnam",
+    "month": "2025-05",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Vietnam",
+    "month": "2025-06",
+    "books_sold": 37
+  },
+  {
+    "country_name": "Vietnam",
+    "month": "2025-07",
+    "books_sold": 7
+  },
+  {
+    "country_name": "Vietnam",
+    "month": "2025-08",
+    "books_sold": 29
+  },
+  {
+    "country_name": "Vietnam",
+    "month": "2025-09",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Yemen",
+    "month": "2023-10",
+    "books_sold": 11
+  },
+  {
+    "country_name": "Yemen",
+    "month": "2023-11",
+    "books_sold": 6
+  },
+  {
+    "country_name": "Yemen",
+    "month": "2023-12",
+    "books_sold": 14
+  },
+  {
+    "country_name": "Yemen",
+    "month": "2024-02",
+    "books_sold": 5
+  },
+  {
+    "country_name": "Yemen",
+    "month": "2024-03",
+    "books_sold": 10
+  },
+  {
+    "country_name": "Yemen",
+    "month": "2024-04",
+    "books_sold": 10
+  },
+  {
+    "country_name": "Yemen",
+    "month": "2024-05",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Yemen",
+    "month": "2024-06",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Yemen",
+    "month": "2024-07",
+    "books_sold": 4
+  },
+  {
+    "country_name": "Yemen",
+    "month": "2024-08",
+    "books_sold": 10
+  },
+  {
+    "country_name": "Yemen",
+    "month": "2024-10",
+    "books_sold": 8
+  },
+  {
+    "country_name": "Yemen",
+    "month": "2024-11",
+    "books_sold": 6
+  },
+  {
+    "country_name": "Yemen",
+    "month": "2025-02",
+    "books_sold": 10
+  },
+  {
+    "country_name": "Yemen",
+    "month": "2025-03",
+    "books_sold": 5
+  },
+  {
+    "country_name": "Yemen",
+    "month": "2025-04",
+    "books_sold": 9
+  },
+  {
+    "country_name": "Yemen",
+    "month": "2025-05",
+    "books_sold": 8
+  },
+  {
+    "country_name": "Yemen",
+    "month": "2025-06",
+    "books_sold": 3
+  },
+  {
+    "country_name": "Yemen",
+    "month": "2025-09",
+    "books_sold": 10
+  }
+]

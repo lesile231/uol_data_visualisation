@@ -1,0 +1,11 @@
+publisher_name	num_books	total_books_sold	avg_books_sold_per_title
+Penguin Book Limited	1	6	6
+Usborne Books	1	5	5
+Cold Spring Press	1	4	4
+Ediciones Glenat Espana	1	4	4
+Editorial Diana	1	4	4
+Hachette Audio	1	4	4
+Knopf Doubleday Publishing Group	1	4	4
+Live Oak Media	1	4	4
+Readers Digest.	1	4	4
+Vintage Books a division of Random House	1	4	4

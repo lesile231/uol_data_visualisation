@@ -1,0 +1,6540 @@
+[
+  {
+    "country_name": "Afghanistan",
+    "language_code": "eng",
+    "num_books": 339,
+    "total_books_sold": 343,
+    "avg_books_sold_per_title": 1.0117994100295
+  },
+  {
+    "country_name": "Afghanistan",
+    "language_code": "en-US",
+    "num_books": 34,
+    "total_books_sold": 34,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Afghanistan",
+    "language_code": "spa",
+    "num_books": 12,
+    "total_books_sold": 12,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Afghanistan",
+    "language_code": "fre",
+    "num_books": 9,
+    "total_books_sold": 10,
+    "avg_books_sold_per_title": 1.11111111111111
+  },
+  {
+    "country_name": "Afghanistan",
+    "language_code": "en-GB",
+    "num_books": 7,
+    "total_books_sold": 7,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Afghanistan",
+    "language_code": "ger",
+    "num_books": 3,
+    "total_books_sold": 3,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Afghanistan",
+    "language_code": "grc",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Afghanistan",
+    "language_code": "mul",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Albania",
+    "language_code": "eng",
+    "num_books": 121,
+    "total_books_sold": 122,
+    "avg_books_sold_per_title": 1.00826446280992
+  },
+  {
+    "country_name": "Albania",
+    "language_code": "en-US",
+    "num_books": 21,
+    "total_books_sold": 21,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Albania",
+    "language_code": "fre",
+    "num_books": 5,
+    "total_books_sold": 5,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Albania",
+    "language_code": "ger",
+    "num_books": 3,
+    "total_books_sold": 3,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Albania",
+    "language_code": "spa",
+    "num_books": 3,
+    "total_books_sold": 3,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Albania",
+    "language_code": "en-GB",
+    "num_books": 3,
+    "total_books_sold": 3,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Albania",
+    "language_code": "jpn",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Argentina",
+    "language_code": "eng",
+    "num_books": 365,
+    "total_books_sold": 372,
+    "avg_books_sold_per_title": 1.01917808219178
+  },
+  {
+    "country_name": "Argentina",
+    "language_code": "en-US",
+    "num_books": 58,
+    "total_books_sold": 59,
+    "avg_books_sold_per_title": 1.01724137931034
+  },
+  {
+    "country_name": "Argentina",
+    "language_code": "spa",
+    "num_books": 10,
+    "total_books_sold": 10,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Argentina",
+    "language_code": "fre",
+    "num_books": 8,
+    "total_books_sold": 8,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Argentina",
+    "language_code": "ger",
+    "num_books": 6,
+    "total_books_sold": 6,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Argentina",
+    "language_code": "en-GB",
+    "num_books": 4,
+    "total_books_sold": 4,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Argentina",
+    "language_code": "en-CA",
+    "num_books": 2,
+    "total_books_sold": 2,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Argentina",
+    "language_code": "ita",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Argentina",
+    "language_code": "jpn",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Argentina",
+    "language_code": "swe",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Armenia",
+    "language_code": "eng",
+    "num_books": 656,
+    "total_books_sold": 673,
+    "avg_books_sold_per_title": 1.02591463414634
+  },
+  {
+    "country_name": "Armenia",
+    "language_code": "en-US",
+    "num_books": 91,
+    "total_books_sold": 93,
+    "avg_books_sold_per_title": 1.02197802197802
+  },
+  {
+    "country_name": "Armenia",
+    "language_code": "en-GB",
+    "num_books": 16,
+    "total_books_sold": 16,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Armenia",
+    "language_code": "fre",
+    "num_books": 10,
+    "total_books_sold": 10,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Armenia",
+    "language_code": "ger",
+    "num_books": 10,
+    "total_books_sold": 10,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Armenia",
+    "language_code": "spa",
+    "num_books": 8,
+    "total_books_sold": 8,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Armenia",
+    "language_code": "jpn",
+    "num_books": 4,
+    "total_books_sold": 4,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Armenia",
+    "language_code": "mul",
+    "num_books": 2,
+    "total_books_sold": 2,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Armenia",
+    "language_code": "por",
+    "num_books": 2,
+    "total_books_sold": 2,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Armenia",
+    "language_code": "grc",
+    "num_books": 2,
+    "total_books_sold": 2,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Armenia",
+    "language_code": "zho",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Armenia",
+    "language_code": "ara",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Australia",
+    "language_code": "eng",
+    "num_books": 92,
+    "total_books_sold": 93,
+    "avg_books_sold_per_title": 1.01086956521739
+  },
+  {
+    "country_name": "Australia",
+    "language_code": "en-US",
+    "num_books": 15,
+    "total_books_sold": 15,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Australia",
+    "language_code": "en-GB",
+    "num_books": 3,
+    "total_books_sold": 3,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Australia",
+    "language_code": "fre",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Australia",
+    "language_code": "ger",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Australia",
+    "language_code": "jpn",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Australia",
+    "language_code": "lat",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Australia",
+    "language_code": "mul",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Australia",
+    "language_code": "spa",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Azerbaijan",
+    "language_code": "eng",
+    "num_books": 305,
+    "total_books_sold": 310,
+    "avg_books_sold_per_title": 1.01639344262295
+  },
+  {
+    "country_name": "Azerbaijan",
+    "language_code": "en-US",
+    "num_books": 42,
+    "total_books_sold": 42,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Azerbaijan",
+    "language_code": "en-GB",
+    "num_books": 8,
+    "total_books_sold": 8,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Azerbaijan",
+    "language_code": "spa",
+    "num_books": 6,
+    "total_books_sold": 6,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Azerbaijan",
+    "language_code": "jpn",
+    "num_books": 3,
+    "total_books_sold": 3,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Azerbaijan",
+    "language_code": "fre",
+    "num_books": 2,
+    "total_books_sold": 2,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Azerbaijan",
+    "language_code": "ger",
+    "num_books": 2,
+    "total_books_sold": 2,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Azerbaijan",
+    "language_code": "zho",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Azerbaijan",
+    "language_code": "por",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Bangladesh",
+    "language_code": "eng",
+    "num_books": 135,
+    "total_books_sold": 136,
+    "avg_books_sold_per_title": 1.00740740740741
+  },
+  {
+    "country_name": "Bangladesh",
+    "language_code": "en-US",
+    "num_books": 22,
+    "total_books_sold": 22,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Bangladesh",
+    "language_code": "spa",
+    "num_books": 6,
+    "total_books_sold": 6,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Bangladesh",
+    "language_code": "fre",
+    "num_books": 3,
+    "total_books_sold": 3,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Bangladesh",
+    "language_code": "en-GB",
+    "num_books": 2,
+    "total_books_sold": 2,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Bangladesh",
+    "language_code": "jpn",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Bangladesh",
+    "language_code": "nl",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Bangladesh",
+    "language_code": "zho",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Belarus",
+    "language_code": "eng",
+    "num_books": 280,
+    "total_books_sold": 283,
+    "avg_books_sold_per_title": 1.01071428571429
+  },
+  {
+    "country_name": "Belarus",
+    "language_code": "en-US",
+    "num_books": 65,
+    "total_books_sold": 65,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Belarus",
+    "language_code": "en-GB",
+    "num_books": 9,
+    "total_books_sold": 9,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Belarus",
+    "language_code": "spa",
+    "num_books": 6,
+    "total_books_sold": 6,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Belarus",
+    "language_code": "fre",
+    "num_books": 4,
+    "total_books_sold": 4,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Belarus",
+    "language_code": "ger",
+    "num_books": 4,
+    "total_books_sold": 4,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Belarus",
+    "language_code": "ita",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Belarus",
+    "language_code": "lat",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Belarus",
+    "language_code": "mul",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Bhutan",
+    "language_code": "eng",
+    "num_books": 138,
+    "total_books_sold": 139,
+    "avg_books_sold_per_title": 1.00724637681159
+  },
+  {
+    "country_name": "Bhutan",
+    "language_code": "en-US",
+    "num_books": 24,
+    "total_books_sold": 24,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Bhutan",
+    "language_code": "fre",
+    "num_books": 3,
+    "total_books_sold": 4,
+    "avg_books_sold_per_title": 1.33333333333333
+  },
+  {
+    "country_name": "Bhutan",
+    "language_code": "spa",
+    "num_books": 4,
+    "total_books_sold": 4,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Bhutan",
+    "language_code": "jpn",
+    "num_books": 2,
+    "total_books_sold": 2,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Bhutan",
+    "language_code": "en-GB",
+    "num_books": 2,
+    "total_books_sold": 2,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Bhutan",
+    "language_code": "por",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Bhutan",
+    "language_code": "ita",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Brazil",
+    "language_code": "eng",
+    "num_books": 2041,
+    "total_books_sold": 2279,
+    "avg_books_sold_per_title": 1.11660950514454
+  },
+  {
+    "country_name": "Brazil",
+    "language_code": "en-US",
+    "num_books": 324,
+    "total_books_sold": 364,
+    "avg_books_sold_per_title": 1.12345679012346
+  },
+  {
+    "country_name": "Brazil",
+    "language_code": "en-GB",
+    "num_books": 54,
+    "total_books_sold": 66,
+    "avg_books_sold_per_title": 1.22222222222222
+  },
+  {
+    "country_name": "Brazil",
+    "language_code": "spa",
+    "num_books": 56,
+    "total_books_sold": 66,
+    "avg_books_sold_per_title": 1.17857142857143
+  },
+  {
+    "country_name": "Brazil",
+    "language_code": "fre",
+    "num_books": 32,
+    "total_books_sold": 36,
+    "avg_books_sold_per_title": 1.125
+  },
+  {
+    "country_name": "Brazil",
+    "language_code": "ger",
+    "num_books": 20,
+    "total_books_sold": 27,
+    "avg_books_sold_per_title": 1.35
+  },
+  {
+    "country_name": "Brazil",
+    "language_code": "jpn",
+    "num_books": 7,
+    "total_books_sold": 9,
+    "avg_books_sold_per_title": 1.28571428571429
+  },
+  {
+    "country_name": "Brazil",
+    "language_code": "en-CA",
+    "num_books": 2,
+    "total_books_sold": 4,
+    "avg_books_sold_per_title": 2
+  },
+  {
+    "country_name": "Brazil",
+    "language_code": "grc",
+    "num_books": 3,
+    "total_books_sold": 3,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Brazil",
+    "language_code": "ita",
+    "num_books": 3,
+    "total_books_sold": 3,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Brazil",
+    "language_code": "por",
+    "num_books": 3,
+    "total_books_sold": 3,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Brazil",
+    "language_code": "wel",
+    "num_books": 1,
+    "total_books_sold": 2,
+    "avg_books_sold_per_title": 2
+  },
+  {
+    "country_name": "Brazil",
+    "language_code": "zho",
+    "num_books": 2,
+    "total_books_sold": 2,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Brazil",
+    "language_code": "mul",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Brazil",
+    "language_code": "glg",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Bulgaria",
+    "language_code": "eng",
+    "num_books": 174,
+    "total_books_sold": 174,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Bulgaria",
+    "language_code": "en-US",
+    "num_books": 27,
+    "total_books_sold": 27,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Bulgaria",
+    "language_code": "spa",
+    "num_books": 6,
+    "total_books_sold": 6,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Bulgaria",
+    "language_code": "jpn",
+    "num_books": 3,
+    "total_books_sold": 3,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Bulgaria",
+    "language_code": "ger",
+    "num_books": 2,
+    "total_books_sold": 2,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Bulgaria",
+    "language_code": "en-GB",
+    "num_books": 2,
+    "total_books_sold": 2,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Bulgaria",
+    "language_code": "fre",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Bulgaria",
+    "language_code": "en-CA",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Burkina Faso",
+    "language_code": "eng",
+    "num_books": 64,
+    "total_books_sold": 64,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Burkina Faso",
+    "language_code": "en-US",
+    "num_books": 6,
+    "total_books_sold": 6,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Burkina Faso",
+    "language_code": "en-GB",
+    "num_books": 3,
+    "total_books_sold": 3,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Burkina Faso",
+    "language_code": "jpn",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Burkina Faso",
+    "language_code": "spa",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Cameroon",
+    "language_code": "eng",
+    "num_books": 331,
+    "total_books_sold": 357,
+    "avg_books_sold_per_title": 1.0785498489426
+  },
+  {
+    "country_name": "Cameroon",
+    "language_code": "en-US",
+    "num_books": 59,
+    "total_books_sold": 66,
+    "avg_books_sold_per_title": 1.11864406779661
+  },
+  {
+    "country_name": "Cameroon",
+    "language_code": "spa",
+    "num_books": 13,
+    "total_books_sold": 14,
+    "avg_books_sold_per_title": 1.07692307692308
+  },
+  {
+    "country_name": "Cameroon",
+    "language_code": "en-GB",
+    "num_books": 9,
+    "total_books_sold": 9,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Cameroon",
+    "language_code": "ger",
+    "num_books": 4,
+    "total_books_sold": 4,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Cameroon",
+    "language_code": "fre",
+    "num_books": 2,
+    "total_books_sold": 2,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Cameroon",
+    "language_code": "ita",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Cameroon",
+    "language_code": "jpn",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Cameroon",
+    "language_code": "zho",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Canada",
+    "language_code": "eng",
+    "num_books": 805,
+    "total_books_sold": 888,
+    "avg_books_sold_per_title": 1.10310559006211
+  },
+  {
+    "country_name": "Canada",
+    "language_code": "en-US",
+    "num_books": 119,
+    "total_books_sold": 132,
+    "avg_books_sold_per_title": 1.10924369747899
+  },
+  {
+    "country_name": "Canada",
+    "language_code": "en-GB",
+    "num_books": 22,
+    "total_books_sold": 24,
+    "avg_books_sold_per_title": 1.09090909090909
+  },
+  {
+    "country_name": "Canada",
+    "language_code": "fre",
+    "num_books": 12,
+    "total_books_sold": 14,
+    "avg_books_sold_per_title": 1.16666666666667
+  },
+  {
+    "country_name": "Canada",
+    "language_code": "spa",
+    "num_books": 13,
+    "total_books_sold": 14,
+    "avg_books_sold_per_title": 1.07692307692308
+  },
+  {
+    "country_name": "Canada",
+    "language_code": "ger",
+    "num_books": 10,
+    "total_books_sold": 10,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Canada",
+    "language_code": "mul",
+    "num_books": 3,
+    "total_books_sold": 5,
+    "avg_books_sold_per_title": 1.66666666666667
+  },
+  {
+    "country_name": "Canada",
+    "language_code": "jpn",
+    "num_books": 3,
+    "total_books_sold": 3,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Canada",
+    "language_code": "srp",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Canada",
+    "language_code": "ita",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Canada",
+    "language_code": "en-CA",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "China",
+    "language_code": "eng",
+    "num_books": 5680,
+    "total_books_sold": 9620,
+    "avg_books_sold_per_title": 1.69366197183099
+  },
+  {
+    "country_name": "China",
+    "language_code": "en-US",
+    "num_books": 937,
+    "total_books_sold": 1592,
+    "avg_books_sold_per_title": 1.69903948772679
+  },
+  {
+    "country_name": "China",
+    "language_code": "en-GB",
+    "num_books": 143,
+    "total_books_sold": 243,
+    "avg_books_sold_per_title": 1.6993006993007
+  },
+  {
+    "country_name": "China",
+    "language_code": "spa",
+    "num_books": 136,
+    "total_books_sold": 238,
+    "avg_books_sold_per_title": 1.75
+  },
+  {
+    "country_name": "China",
+    "language_code": "fre",
+    "num_books": 84,
+    "total_books_sold": 144,
+    "avg_books_sold_per_title": 1.71428571428571
+  },
+  {
+    "country_name": "China",
+    "language_code": "ger",
+    "num_books": 67,
+    "total_books_sold": 121,
+    "avg_books_sold_per_title": 1.80597014925373
+  },
+  {
+    "country_name": "China",
+    "language_code": "jpn",
+    "num_books": 29,
+    "total_books_sold": 38,
+    "avg_books_sold_per_title": 1.31034482758621
+  },
+  {
+    "country_name": "China",
+    "language_code": "zho",
+    "num_books": 8,
+    "total_books_sold": 20,
+    "avg_books_sold_per_title": 2.5
+  },
+  {
+    "country_name": "China",
+    "language_code": "mul",
+    "num_books": 12,
+    "total_books_sold": 19,
+    "avg_books_sold_per_title": 1.58333333333333
+  },
+  {
+    "country_name": "China",
+    "language_code": "grc",
+    "num_books": 6,
+    "total_books_sold": 11,
+    "avg_books_sold_per_title": 1.83333333333333
+  },
+  {
+    "country_name": "China",
+    "language_code": "por",
+    "num_books": 6,
+    "total_books_sold": 10,
+    "avg_books_sold_per_title": 1.66666666666667
+  },
+  {
+    "country_name": "China",
+    "language_code": "en-CA",
+    "num_books": 5,
+    "total_books_sold": 7,
+    "avg_books_sold_per_title": 1.4
+  },
+  {
+    "country_name": "China",
+    "language_code": "ita",
+    "num_books": 4,
+    "total_books_sold": 5,
+    "avg_books_sold_per_title": 1.25
+  },
+  {
+    "country_name": "China",
+    "language_code": "lat",
+    "num_books": 1,
+    "total_books_sold": 2,
+    "avg_books_sold_per_title": 2
+  },
+  {
+    "country_name": "China",
+    "language_code": "enm",
+    "num_books": 2,
+    "total_books_sold": 2,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "China",
+    "language_code": "ara",
+    "num_books": 1,
+    "total_books_sold": 2,
+    "avg_books_sold_per_title": 2
+  },
+  {
+    "country_name": "China",
+    "language_code": "srp",
+    "num_books": 1,
+    "total_books_sold": 2,
+    "avg_books_sold_per_title": 2
+  },
+  {
+    "country_name": "China",
+    "language_code": "glg",
+    "num_books": 1,
+    "total_books_sold": 2,
+    "avg_books_sold_per_title": 2
+  },
+  {
+    "country_name": "China",
+    "language_code": "swe",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "China",
+    "language_code": "tur",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "China",
+    "language_code": "wel",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "China",
+    "language_code": "gla",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "China",
+    "language_code": "rus",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "China",
+    "language_code": "nl",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "China",
+    "language_code": "nor",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Colombia",
+    "language_code": "eng",
+    "num_books": 962,
+    "total_books_sold": 1021,
+    "avg_books_sold_per_title": 1.06133056133056
+  },
+  {
+    "country_name": "Colombia",
+    "language_code": "en-US",
+    "num_books": 130,
+    "total_books_sold": 133,
+    "avg_books_sold_per_title": 1.02307692307692
+  },
+  {
+    "country_name": "Colombia",
+    "language_code": "en-GB",
+    "num_books": 24,
+    "total_books_sold": 25,
+    "avg_books_sold_per_title": 1.04166666666667
+  },
+  {
+    "country_name": "Colombia",
+    "language_code": "spa",
+    "num_books": 23,
+    "total_books_sold": 23,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Colombia",
+    "language_code": "fre",
+    "num_books": 16,
+    "total_books_sold": 16,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Colombia",
+    "language_code": "ger",
+    "num_books": 14,
+    "total_books_sold": 14,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Colombia",
+    "language_code": "jpn",
+    "num_books": 10,
+    "total_books_sold": 10,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Colombia",
+    "language_code": "grc",
+    "num_books": 5,
+    "total_books_sold": 5,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Colombia",
+    "language_code": "mul",
+    "num_books": 3,
+    "total_books_sold": 3,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Colombia",
+    "language_code": "zho",
+    "num_books": 2,
+    "total_books_sold": 2,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Colombia",
+    "language_code": "ita",
+    "num_books": 1,
+    "total_books_sold": 2,
+    "avg_books_sold_per_title": 2
+  },
+  {
+    "country_name": "Colombia",
+    "language_code": "por",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Comoros",
+    "language_code": "eng",
+    "num_books": 275,
+    "total_books_sold": 281,
+    "avg_books_sold_per_title": 1.02181818181818
+  },
+  {
+    "country_name": "Comoros",
+    "language_code": "en-US",
+    "num_books": 42,
+    "total_books_sold": 42,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Comoros",
+    "language_code": "spa",
+    "num_books": 8,
+    "total_books_sold": 8,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Comoros",
+    "language_code": "en-GB",
+    "num_books": 6,
+    "total_books_sold": 6,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Comoros",
+    "language_code": "ger",
+    "num_books": 4,
+    "total_books_sold": 4,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Comoros",
+    "language_code": "fre",
+    "num_books": 3,
+    "total_books_sold": 3,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Comoros",
+    "language_code": "ita",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Comoros",
+    "language_code": "jpn",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Costa Rica",
+    "language_code": "eng",
+    "num_books": 248,
+    "total_books_sold": 252,
+    "avg_books_sold_per_title": 1.01612903225806
+  },
+  {
+    "country_name": "Costa Rica",
+    "language_code": "en-US",
+    "num_books": 43,
+    "total_books_sold": 43,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Costa Rica",
+    "language_code": "spa",
+    "num_books": 9,
+    "total_books_sold": 9,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Costa Rica",
+    "language_code": "en-GB",
+    "num_books": 4,
+    "total_books_sold": 5,
+    "avg_books_sold_per_title": 1.25
+  },
+  {
+    "country_name": "Costa Rica",
+    "language_code": "fre",
+    "num_books": 4,
+    "total_books_sold": 4,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Costa Rica",
+    "language_code": "ger",
+    "num_books": 2,
+    "total_books_sold": 2,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Costa Rica",
+    "language_code": "grc",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Costa Rica",
+    "language_code": "jpn",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Costa Rica",
+    "language_code": "mul",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Costa Rica",
+    "language_code": "en-CA",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Croatia",
+    "language_code": "eng",
+    "num_books": 227,
+    "total_books_sold": 230,
+    "avg_books_sold_per_title": 1.01321585903084
+  },
+  {
+    "country_name": "Croatia",
+    "language_code": "en-US",
+    "num_books": 31,
+    "total_books_sold": 32,
+    "avg_books_sold_per_title": 1.03225806451613
+  },
+  {
+    "country_name": "Croatia",
+    "language_code": "spa",
+    "num_books": 5,
+    "total_books_sold": 5,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Croatia",
+    "language_code": "en-GB",
+    "num_books": 4,
+    "total_books_sold": 4,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Croatia",
+    "language_code": "ger",
+    "num_books": 3,
+    "total_books_sold": 3,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Croatia",
+    "language_code": "mul",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Croatia",
+    "language_code": "fre",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Cuba",
+    "language_code": "eng",
+    "num_books": 130,
+    "total_books_sold": 130,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Cuba",
+    "language_code": "en-US",
+    "num_books": 16,
+    "total_books_sold": 16,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Cuba",
+    "language_code": "fre",
+    "num_books": 3,
+    "total_books_sold": 3,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Cuba",
+    "language_code": "ger",
+    "num_books": 3,
+    "total_books_sold": 3,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Cuba",
+    "language_code": "jpn",
+    "num_books": 3,
+    "total_books_sold": 3,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Cuba",
+    "language_code": "en-GB",
+    "num_books": 3,
+    "total_books_sold": 3,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Cuba",
+    "language_code": "spa",
+    "num_books": 2,
+    "total_books_sold": 2,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Cyprus",
+    "language_code": "eng",
+    "num_books": 197,
+    "total_books_sold": 198,
+    "avg_books_sold_per_title": 1.00507614213198
+  },
+  {
+    "country_name": "Cyprus",
+    "language_code": "en-US",
+    "num_books": 15,
+    "total_books_sold": 15,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Cyprus",
+    "language_code": "en-GB",
+    "num_books": 7,
+    "total_books_sold": 7,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Cyprus",
+    "language_code": "spa",
+    "num_books": 4,
+    "total_books_sold": 4,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Cyprus",
+    "language_code": "fre",
+    "num_books": 2,
+    "total_books_sold": 2,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Cyprus",
+    "language_code": "ger",
+    "num_books": 2,
+    "total_books_sold": 2,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Cyprus",
+    "language_code": "jpn",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Cyprus",
+    "language_code": "srp",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Czech Republic",
+    "language_code": "eng",
+    "num_books": 888,
+    "total_books_sold": 919,
+    "avg_books_sold_per_title": 1.03490990990991
+  },
+  {
+    "country_name": "Czech Republic",
+    "language_code": "en-US",
+    "num_books": 127,
+    "total_books_sold": 133,
+    "avg_books_sold_per_title": 1.04724409448819
+  },
+  {
+    "country_name": "Czech Republic",
+    "language_code": "spa",
+    "num_books": 23,
+    "total_books_sold": 23,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Czech Republic",
+    "language_code": "en-GB",
+    "num_books": 17,
+    "total_books_sold": 18,
+    "avg_books_sold_per_title": 1.05882352941176
+  },
+  {
+    "country_name": "Czech Republic",
+    "language_code": "fre",
+    "num_books": 13,
+    "total_books_sold": 13,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Czech Republic",
+    "language_code": "ger",
+    "num_books": 11,
+    "total_books_sold": 11,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Czech Republic",
+    "language_code": "jpn",
+    "num_books": 5,
+    "total_books_sold": 5,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Czech Republic",
+    "language_code": "mul",
+    "num_books": 3,
+    "total_books_sold": 3,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Czech Republic",
+    "language_code": "zho",
+    "num_books": 2,
+    "total_books_sold": 2,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Czech Republic",
+    "language_code": "grc",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Czech Republic",
+    "language_code": "en-CA",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Democratic Republic of the Congo",
+    "language_code": "eng",
+    "num_books": 157,
+    "total_books_sold": 159,
+    "avg_books_sold_per_title": 1.01273885350318
+  },
+  {
+    "country_name": "Democratic Republic of the Congo",
+    "language_code": "en-US",
+    "num_books": 26,
+    "total_books_sold": 27,
+    "avg_books_sold_per_title": 1.03846153846154
+  },
+  {
+    "country_name": "Democratic Republic of the Congo",
+    "language_code": "en-GB",
+    "num_books": 10,
+    "total_books_sold": 10,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Democratic Republic of the Congo",
+    "language_code": "fre",
+    "num_books": 3,
+    "total_books_sold": 3,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Democratic Republic of the Congo",
+    "language_code": "spa",
+    "num_books": 3,
+    "total_books_sold": 3,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Democratic Republic of the Congo",
+    "language_code": "ger",
+    "num_books": 2,
+    "total_books_sold": 2,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Democratic Republic of the Congo",
+    "language_code": "jpn",
+    "num_books": 1,
+    "total_books_sold": 2,
+    "avg_books_sold_per_title": 2
+  },
+  {
+    "country_name": "Denmark",
+    "language_code": "eng",
+    "num_books": 49,
+    "total_books_sold": 50,
+    "avg_books_sold_per_title": 1.02040816326531
+  },
+  {
+    "country_name": "Denmark",
+    "language_code": "en-US",
+    "num_books": 10,
+    "total_books_sold": 10,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Denmark",
+    "language_code": "spa",
+    "num_books": 3,
+    "total_books_sold": 3,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Denmark",
+    "language_code": "en-GB",
+    "num_books": 2,
+    "total_books_sold": 2,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Dominican Republic",
+    "language_code": "eng",
+    "num_books": 89,
+    "total_books_sold": 89,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Dominican Republic",
+    "language_code": "en-US",
+    "num_books": 9,
+    "total_books_sold": 9,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Dominican Republic",
+    "language_code": "en-GB",
+    "num_books": 4,
+    "total_books_sold": 4,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Dominican Republic",
+    "language_code": "spa",
+    "num_books": 2,
+    "total_books_sold": 2,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Dominican Republic",
+    "language_code": "fre",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Dominican Republic",
+    "language_code": "jpn",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Dominican Republic",
+    "language_code": "por",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Ecuador",
+    "language_code": "eng",
+    "num_books": 33,
+    "total_books_sold": 33,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Ecuador",
+    "language_code": "en-US",
+    "num_books": 4,
+    "total_books_sold": 4,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Ecuador",
+    "language_code": "jpn",
+    "num_books": 2,
+    "total_books_sold": 2,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Ecuador",
+    "language_code": "mul",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Ecuador",
+    "language_code": "ger",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Egypt",
+    "language_code": "eng",
+    "num_books": 67,
+    "total_books_sold": 67,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Egypt",
+    "language_code": "en-US",
+    "num_books": 9,
+    "total_books_sold": 9,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Egypt",
+    "language_code": "fre",
+    "num_books": 2,
+    "total_books_sold": 2,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Egypt",
+    "language_code": "ger",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Egypt",
+    "language_code": "spa",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Egypt",
+    "language_code": "en-GB",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Equatorial Guinea",
+    "language_code": "eng",
+    "num_books": 61,
+    "total_books_sold": 61,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Equatorial Guinea",
+    "language_code": "en-US",
+    "num_books": 5,
+    "total_books_sold": 5,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Equatorial Guinea",
+    "language_code": "en-GB",
+    "num_books": 3,
+    "total_books_sold": 3,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Equatorial Guinea",
+    "language_code": "fre",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Equatorial Guinea",
+    "language_code": "spa",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Estonia",
+    "language_code": "eng",
+    "num_books": 42,
+    "total_books_sold": 42,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Estonia",
+    "language_code": "en-US",
+    "num_books": 7,
+    "total_books_sold": 7,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Estonia",
+    "language_code": "jpn",
+    "num_books": 2,
+    "total_books_sold": 2,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Estonia",
+    "language_code": "en-GB",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Estonia",
+    "language_code": "en-CA",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Ethiopia",
+    "language_code": "eng",
+    "num_books": 69,
+    "total_books_sold": 69,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Ethiopia",
+    "language_code": "en-US",
+    "num_books": 16,
+    "total_books_sold": 16,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Ethiopia",
+    "language_code": "en-GB",
+    "num_books": 3,
+    "total_books_sold": 3,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Ethiopia",
+    "language_code": "spa",
+    "num_books": 3,
+    "total_books_sold": 3,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Ethiopia",
+    "language_code": "fre",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Ethiopia",
+    "language_code": "jpn",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Finland",
+    "language_code": "eng",
+    "num_books": 322,
+    "total_books_sold": 325,
+    "avg_books_sold_per_title": 1.00931677018634
+  },
+  {
+    "country_name": "Finland",
+    "language_code": "en-US",
+    "num_books": 44,
+    "total_books_sold": 44,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Finland",
+    "language_code": "spa",
+    "num_books": 10,
+    "total_books_sold": 10,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Finland",
+    "language_code": "fre",
+    "num_books": 5,
+    "total_books_sold": 5,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Finland",
+    "language_code": "en-GB",
+    "num_books": 5,
+    "total_books_sold": 5,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Finland",
+    "language_code": "jpn",
+    "num_books": 3,
+    "total_books_sold": 4,
+    "avg_books_sold_per_title": 1.33333333333333
+  },
+  {
+    "country_name": "Finland",
+    "language_code": "ger",
+    "num_books": 2,
+    "total_books_sold": 2,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Finland",
+    "language_code": "grc",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Finland",
+    "language_code": "mul",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Finland",
+    "language_code": "zho",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "France",
+    "language_code": "eng",
+    "num_books": 1765,
+    "total_books_sold": 1981,
+    "avg_books_sold_per_title": 1.12237960339943
+  },
+  {
+    "country_name": "France",
+    "language_code": "en-US",
+    "num_books": 298,
+    "total_books_sold": 335,
+    "avg_books_sold_per_title": 1.1241610738255
+  },
+  {
+    "country_name": "France",
+    "language_code": "en-GB",
+    "num_books": 37,
+    "total_books_sold": 42,
+    "avg_books_sold_per_title": 1.13513513513514
+  },
+  {
+    "country_name": "France",
+    "language_code": "spa",
+    "num_books": 36,
+    "total_books_sold": 39,
+    "avg_books_sold_per_title": 1.08333333333333
+  },
+  {
+    "country_name": "France",
+    "language_code": "fre",
+    "num_books": 30,
+    "total_books_sold": 35,
+    "avg_books_sold_per_title": 1.16666666666667
+  },
+  {
+    "country_name": "France",
+    "language_code": "ger",
+    "num_books": 21,
+    "total_books_sold": 22,
+    "avg_books_sold_per_title": 1.04761904761905
+  },
+  {
+    "country_name": "France",
+    "language_code": "jpn",
+    "num_books": 9,
+    "total_books_sold": 9,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "France",
+    "language_code": "mul",
+    "num_books": 4,
+    "total_books_sold": 4,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "France",
+    "language_code": "grc",
+    "num_books": 3,
+    "total_books_sold": 4,
+    "avg_books_sold_per_title": 1.33333333333333
+  },
+  {
+    "country_name": "France",
+    "language_code": "zho",
+    "num_books": 4,
+    "total_books_sold": 4,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "France",
+    "language_code": "por",
+    "num_books": 2,
+    "total_books_sold": 3,
+    "avg_books_sold_per_title": 1.5
+  },
+  {
+    "country_name": "France",
+    "language_code": "ita",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "France",
+    "language_code": "gla",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "France",
+    "language_code": "en-CA",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "France",
+    "language_code": "wel",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "French Polynesia",
+    "language_code": "eng",
+    "num_books": 37,
+    "total_books_sold": 37,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "French Polynesia",
+    "language_code": "en-US",
+    "num_books": 5,
+    "total_books_sold": 5,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Georgia",
+    "language_code": "eng",
+    "num_books": 60,
+    "total_books_sold": 60,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Georgia",
+    "language_code": "en-US",
+    "num_books": 5,
+    "total_books_sold": 5,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Georgia",
+    "language_code": "ger",
+    "num_books": 2,
+    "total_books_sold": 2,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Georgia",
+    "language_code": "spa",
+    "num_books": 2,
+    "total_books_sold": 2,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Georgia",
+    "language_code": "srp",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Georgia",
+    "language_code": "jpn",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Germany",
+    "language_code": "eng",
+    "num_books": 42,
+    "total_books_sold": 42,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Germany",
+    "language_code": "en-US",
+    "num_books": 6,
+    "total_books_sold": 6,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Germany",
+    "language_code": "fre",
+    "num_books": 2,
+    "total_books_sold": 2,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Germany",
+    "language_code": "jpn",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Ghana",
+    "language_code": "eng",
+    "num_books": 40,
+    "total_books_sold": 40,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Ghana",
+    "language_code": "en-US",
+    "num_books": 3,
+    "total_books_sold": 3,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Ghana",
+    "language_code": "msa",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Ghana",
+    "language_code": "spa",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Greece",
+    "language_code": "eng",
+    "num_books": 736,
+    "total_books_sold": 781,
+    "avg_books_sold_per_title": 1.06114130434783
+  },
+  {
+    "country_name": "Greece",
+    "language_code": "en-US",
+    "num_books": 110,
+    "total_books_sold": 118,
+    "avg_books_sold_per_title": 1.07272727272727
+  },
+  {
+    "country_name": "Greece",
+    "language_code": "spa",
+    "num_books": 20,
+    "total_books_sold": 21,
+    "avg_books_sold_per_title": 1.05
+  },
+  {
+    "country_name": "Greece",
+    "language_code": "en-GB",
+    "num_books": 18,
+    "total_books_sold": 19,
+    "avg_books_sold_per_title": 1.05555555555556
+  },
+  {
+    "country_name": "Greece",
+    "language_code": "fre",
+    "num_books": 10,
+    "total_books_sold": 12,
+    "avg_books_sold_per_title": 1.2
+  },
+  {
+    "country_name": "Greece",
+    "language_code": "ger",
+    "num_books": 5,
+    "total_books_sold": 5,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Greece",
+    "language_code": "ita",
+    "num_books": 2,
+    "total_books_sold": 3,
+    "avg_books_sold_per_title": 1.5
+  },
+  {
+    "country_name": "Greece",
+    "language_code": "jpn",
+    "num_books": 3,
+    "total_books_sold": 3,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Greece",
+    "language_code": "grc",
+    "num_books": 2,
+    "total_books_sold": 2,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Greece",
+    "language_code": "lat",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Greece",
+    "language_code": "mul",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Greece",
+    "language_code": "swe",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Guatemala",
+    "language_code": "eng",
+    "num_books": 334,
+    "total_books_sold": 342,
+    "avg_books_sold_per_title": 1.02395209580838
+  },
+  {
+    "country_name": "Guatemala",
+    "language_code": "en-US",
+    "num_books": 45,
+    "total_books_sold": 48,
+    "avg_books_sold_per_title": 1.06666666666667
+  },
+  {
+    "country_name": "Guatemala",
+    "language_code": "spa",
+    "num_books": 10,
+    "total_books_sold": 11,
+    "avg_books_sold_per_title": 1.1
+  },
+  {
+    "country_name": "Guatemala",
+    "language_code": "ger",
+    "num_books": 6,
+    "total_books_sold": 6,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Guatemala",
+    "language_code": "en-GB",
+    "num_books": 5,
+    "total_books_sold": 5,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Guatemala",
+    "language_code": "fre",
+    "num_books": 3,
+    "total_books_sold": 3,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Guatemala",
+    "language_code": "enm",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Guatemala",
+    "language_code": "en-CA",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Guatemala",
+    "language_code": "gla",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Guatemala",
+    "language_code": "jpn",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Guatemala",
+    "language_code": "srp",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Guatemala",
+    "language_code": "zho",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Guinea",
+    "language_code": "eng",
+    "num_books": 96,
+    "total_books_sold": 98,
+    "avg_books_sold_per_title": 1.02083333333333
+  },
+  {
+    "country_name": "Guinea",
+    "language_code": "en-US",
+    "num_books": 13,
+    "total_books_sold": 13,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Guinea",
+    "language_code": "spa",
+    "num_books": 3,
+    "total_books_sold": 3,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Guinea",
+    "language_code": "fre",
+    "num_books": 2,
+    "total_books_sold": 2,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Guinea",
+    "language_code": "ger",
+    "num_books": 2,
+    "total_books_sold": 2,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Guinea",
+    "language_code": "en-GB",
+    "num_books": 2,
+    "total_books_sold": 2,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Guinea",
+    "language_code": "mul",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Haiti",
+    "language_code": "eng",
+    "num_books": 126,
+    "total_books_sold": 128,
+    "avg_books_sold_per_title": 1.01587301587302
+  },
+  {
+    "country_name": "Haiti",
+    "language_code": "en-US",
+    "num_books": 36,
+    "total_books_sold": 36,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Haiti",
+    "language_code": "spa",
+    "num_books": 5,
+    "total_books_sold": 5,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Haiti",
+    "language_code": "en-GB",
+    "num_books": 4,
+    "total_books_sold": 4,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Haiti",
+    "language_code": "mul",
+    "num_books": 2,
+    "total_books_sold": 2,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Haiti",
+    "language_code": "fre",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Haiti",
+    "language_code": "jpn",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Honduras",
+    "language_code": "eng",
+    "num_books": 178,
+    "total_books_sold": 178,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Honduras",
+    "language_code": "en-US",
+    "num_books": 31,
+    "total_books_sold": 31,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Honduras",
+    "language_code": "spa",
+    "num_books": 7,
+    "total_books_sold": 7,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Honduras",
+    "language_code": "en-GB",
+    "num_books": 4,
+    "total_books_sold": 4,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Honduras",
+    "language_code": "ger",
+    "num_books": 2,
+    "total_books_sold": 2,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Honduras",
+    "language_code": "fre",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Hungary",
+    "language_code": "eng",
+    "num_books": 82,
+    "total_books_sold": 82,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Hungary",
+    "language_code": "en-US",
+    "num_books": 12,
+    "total_books_sold": 12,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Hungary",
+    "language_code": "spa",
+    "num_books": 3,
+    "total_books_sold": 3,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Hungary",
+    "language_code": "en-GB",
+    "num_books": 2,
+    "total_books_sold": 2,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Hungary",
+    "language_code": "jpn",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Indonesia",
+    "language_code": "eng",
+    "num_books": 4882,
+    "total_books_sold": 7286,
+    "avg_books_sold_per_title": 1.49242113887751
+  },
+  {
+    "country_name": "Indonesia",
+    "language_code": "en-US",
+    "num_books": 772,
+    "total_books_sold": 1161,
+    "avg_books_sold_per_title": 1.50388601036269
+  },
+  {
+    "country_name": "Indonesia",
+    "language_code": "spa",
+    "num_books": 114,
+    "total_books_sold": 170,
+    "avg_books_sold_per_title": 1.49122807017544
+  },
+  {
+    "country_name": "Indonesia",
+    "language_code": "en-GB",
+    "num_books": 110,
+    "total_books_sold": 160,
+    "avg_books_sold_per_title": 1.45454545454545
+  },
+  {
+    "country_name": "Indonesia",
+    "language_code": "fre",
+    "num_books": 90,
+    "total_books_sold": 145,
+    "avg_books_sold_per_title": 1.61111111111111
+  },
+  {
+    "country_name": "Indonesia",
+    "language_code": "ger",
+    "num_books": 61,
+    "total_books_sold": 101,
+    "avg_books_sold_per_title": 1.65573770491803
+  },
+  {
+    "country_name": "Indonesia",
+    "language_code": "jpn",
+    "num_books": 29,
+    "total_books_sold": 41,
+    "avg_books_sold_per_title": 1.41379310344828
+  },
+  {
+    "country_name": "Indonesia",
+    "language_code": "zho",
+    "num_books": 9,
+    "total_books_sold": 14,
+    "avg_books_sold_per_title": 1.55555555555556
+  },
+  {
+    "country_name": "Indonesia",
+    "language_code": "por",
+    "num_books": 7,
+    "total_books_sold": 12,
+    "avg_books_sold_per_title": 1.71428571428571
+  },
+  {
+    "country_name": "Indonesia",
+    "language_code": "mul",
+    "num_books": 6,
+    "total_books_sold": 6,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Indonesia",
+    "language_code": "grc",
+    "num_books": 4,
+    "total_books_sold": 4,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Indonesia",
+    "language_code": "en-CA",
+    "num_books": 4,
+    "total_books_sold": 4,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Indonesia",
+    "language_code": "ita",
+    "num_books": 3,
+    "total_books_sold": 3,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Indonesia",
+    "language_code": "ara",
+    "num_books": 1,
+    "total_books_sold": 3,
+    "avg_books_sold_per_title": 3
+  },
+  {
+    "country_name": "Indonesia",
+    "language_code": "enm",
+    "num_books": 2,
+    "total_books_sold": 2,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Indonesia",
+    "language_code": "wel",
+    "num_books": 1,
+    "total_books_sold": 2,
+    "avg_books_sold_per_title": 2
+  },
+  {
+    "country_name": "Indonesia",
+    "language_code": "rus",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Indonesia",
+    "language_code": "tur",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Indonesia",
+    "language_code": "nl",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Indonesia",
+    "language_code": "lat",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Indonesia",
+    "language_code": "ale",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Indonesia",
+    "language_code": "gla",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Iran",
+    "language_code": "eng",
+    "num_books": 530,
+    "total_books_sold": 542,
+    "avg_books_sold_per_title": 1.02264150943396
+  },
+  {
+    "country_name": "Iran",
+    "language_code": "en-US",
+    "num_books": 76,
+    "total_books_sold": 77,
+    "avg_books_sold_per_title": 1.01315789473684
+  },
+  {
+    "country_name": "Iran",
+    "language_code": "spa",
+    "num_books": 19,
+    "total_books_sold": 19,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Iran",
+    "language_code": "en-GB",
+    "num_books": 15,
+    "total_books_sold": 15,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Iran",
+    "language_code": "fre",
+    "num_books": 11,
+    "total_books_sold": 11,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Iran",
+    "language_code": "ger",
+    "num_books": 8,
+    "total_books_sold": 8,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Iran",
+    "language_code": "jpn",
+    "num_books": 5,
+    "total_books_sold": 5,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Iran",
+    "language_code": "zho",
+    "num_books": 3,
+    "total_books_sold": 3,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Iran",
+    "language_code": "grc",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Iran",
+    "language_code": "ita",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Iran",
+    "language_code": "mul",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Iran",
+    "language_code": "rus",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Ireland",
+    "language_code": "eng",
+    "num_books": 164,
+    "total_books_sold": 165,
+    "avg_books_sold_per_title": 1.00609756097561
+  },
+  {
+    "country_name": "Ireland",
+    "language_code": "en-US",
+    "num_books": 26,
+    "total_books_sold": 26,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Ireland",
+    "language_code": "fre",
+    "num_books": 4,
+    "total_books_sold": 4,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Ireland",
+    "language_code": "en-GB",
+    "num_books": 3,
+    "total_books_sold": 3,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Ireland",
+    "language_code": "ger",
+    "num_books": 2,
+    "total_books_sold": 2,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Ireland",
+    "language_code": "ita",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Ireland",
+    "language_code": "por",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Ireland",
+    "language_code": "spa",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Israel",
+    "language_code": "eng",
+    "num_books": 65,
+    "total_books_sold": 65,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Israel",
+    "language_code": "en-US",
+    "num_books": 9,
+    "total_books_sold": 9,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Israel",
+    "language_code": "ger",
+    "num_books": 2,
+    "total_books_sold": 2,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Israel",
+    "language_code": "spa",
+    "num_books": 2,
+    "total_books_sold": 2,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Israel",
+    "language_code": "zho",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Ivory Coast",
+    "language_code": "eng",
+    "num_books": 31,
+    "total_books_sold": 31,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Ivory Coast",
+    "language_code": "en-US",
+    "num_books": 5,
+    "total_books_sold": 5,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Ivory Coast",
+    "language_code": "en-GB",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Japan",
+    "language_code": "eng",
+    "num_books": 716,
+    "total_books_sold": 738,
+    "avg_books_sold_per_title": 1.03072625698324
+  },
+  {
+    "country_name": "Japan",
+    "language_code": "en-US",
+    "num_books": 118,
+    "total_books_sold": 122,
+    "avg_books_sold_per_title": 1.03389830508475
+  },
+  {
+    "country_name": "Japan",
+    "language_code": "en-GB",
+    "num_books": 15,
+    "total_books_sold": 17,
+    "avg_books_sold_per_title": 1.13333333333333
+  },
+  {
+    "country_name": "Japan",
+    "language_code": "spa",
+    "num_books": 12,
+    "total_books_sold": 13,
+    "avg_books_sold_per_title": 1.08333333333333
+  },
+  {
+    "country_name": "Japan",
+    "language_code": "fre",
+    "num_books": 10,
+    "total_books_sold": 10,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Japan",
+    "language_code": "ger",
+    "num_books": 4,
+    "total_books_sold": 4,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Japan",
+    "language_code": "jpn",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Japan",
+    "language_code": "lat",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Japan",
+    "language_code": "mul",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Japan",
+    "language_code": "por",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Japan",
+    "language_code": "enm",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Kazakhstan",
+    "language_code": "eng",
+    "num_books": 43,
+    "total_books_sold": 43,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Kazakhstan",
+    "language_code": "en-US",
+    "num_books": 10,
+    "total_books_sold": 10,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Kazakhstan",
+    "language_code": "en-GB",
+    "num_books": 3,
+    "total_books_sold": 3,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Kazakhstan",
+    "language_code": "ger",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Kazakhstan",
+    "language_code": "spa",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Kenya",
+    "language_code": "eng",
+    "num_books": 227,
+    "total_books_sold": 227,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Kenya",
+    "language_code": "en-US",
+    "num_books": 45,
+    "total_books_sold": 45,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Kenya",
+    "language_code": "spa",
+    "num_books": 7,
+    "total_books_sold": 7,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Kenya",
+    "language_code": "fre",
+    "num_books": 5,
+    "total_books_sold": 5,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Kenya",
+    "language_code": "ger",
+    "num_books": 3,
+    "total_books_sold": 4,
+    "avg_books_sold_per_title": 1.33333333333333
+  },
+  {
+    "country_name": "Kenya",
+    "language_code": "en-GB",
+    "num_books": 3,
+    "total_books_sold": 3,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Kenya",
+    "language_code": "enm",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Kenya",
+    "language_code": "jpn",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Kenya",
+    "language_code": "por",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Kiribati",
+    "language_code": "eng",
+    "num_books": 78,
+    "total_books_sold": 78,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Kiribati",
+    "language_code": "en-US",
+    "num_books": 10,
+    "total_books_sold": 10,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Kiribati",
+    "language_code": "en-GB",
+    "num_books": 4,
+    "total_books_sold": 4,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Kiribati",
+    "language_code": "jpn",
+    "num_books": 2,
+    "total_books_sold": 2,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Kiribati",
+    "language_code": "spa",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Kiribati",
+    "language_code": "zho",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Kiribati",
+    "language_code": "ger",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Kiribati",
+    "language_code": "ita",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Kosovo",
+    "language_code": "eng",
+    "num_books": 50,
+    "total_books_sold": 50,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Kosovo",
+    "language_code": "en-US",
+    "num_books": 10,
+    "total_books_sold": 10,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Kosovo",
+    "language_code": "en-GB",
+    "num_books": 2,
+    "total_books_sold": 2,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Kosovo",
+    "language_code": "mul",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Kyrgyzstan",
+    "language_code": "eng",
+    "num_books": 56,
+    "total_books_sold": 56,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Kyrgyzstan",
+    "language_code": "en-US",
+    "num_books": 9,
+    "total_books_sold": 9,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Kyrgyzstan",
+    "language_code": "spa",
+    "num_books": 2,
+    "total_books_sold": 2,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Kyrgyzstan",
+    "language_code": "fre",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Kyrgyzstan",
+    "language_code": "jpn",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Kyrgyzstan",
+    "language_code": "en-GB",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Latvia",
+    "language_code": "eng",
+    "num_books": 54,
+    "total_books_sold": 54,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Latvia",
+    "language_code": "en-US",
+    "num_books": 3,
+    "total_books_sold": 3,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Latvia",
+    "language_code": "fre",
+    "num_books": 2,
+    "total_books_sold": 2,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Latvia",
+    "language_code": "spa",
+    "num_books": 2,
+    "total_books_sold": 2,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Latvia",
+    "language_code": "en-GB",
+    "num_books": 2,
+    "total_books_sold": 2,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Latvia",
+    "language_code": "gla",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Lesotho",
+    "language_code": "eng",
+    "num_books": 63,
+    "total_books_sold": 63,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Lesotho",
+    "language_code": "en-US",
+    "num_books": 9,
+    "total_books_sold": 9,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Lesotho",
+    "language_code": "fre",
+    "num_books": 2,
+    "total_books_sold": 2,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Lesotho",
+    "language_code": "en-GB",
+    "num_books": 2,
+    "total_books_sold": 2,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Lesotho",
+    "language_code": "ger",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Lesotho",
+    "language_code": "grc",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Lesotho",
+    "language_code": "spa",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Libya",
+    "language_code": "eng",
+    "num_books": 38,
+    "total_books_sold": 38,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Libya",
+    "language_code": "en-US",
+    "num_books": 9,
+    "total_books_sold": 9,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Libya",
+    "language_code": "spa",
+    "num_books": 2,
+    "total_books_sold": 2,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Libya",
+    "language_code": "fre",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Libya",
+    "language_code": "ger",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Luxembourg",
+    "language_code": "eng",
+    "num_books": 47,
+    "total_books_sold": 48,
+    "avg_books_sold_per_title": 1.02127659574468
+  },
+  {
+    "country_name": "Luxembourg",
+    "language_code": "en-US",
+    "num_books": 8,
+    "total_books_sold": 8,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Luxembourg",
+    "language_code": "spa",
+    "num_books": 3,
+    "total_books_sold": 3,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Luxembourg",
+    "language_code": "en-GB",
+    "num_books": 2,
+    "total_books_sold": 2,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Macedonia",
+    "language_code": "eng",
+    "num_books": 75,
+    "total_books_sold": 75,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Macedonia",
+    "language_code": "en-US",
+    "num_books": 14,
+    "total_books_sold": 14,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Macedonia",
+    "language_code": "fre",
+    "num_books": 3,
+    "total_books_sold": 3,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Macedonia",
+    "language_code": "ger",
+    "num_books": 3,
+    "total_books_sold": 3,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Macedonia",
+    "language_code": "en-GB",
+    "num_books": 2,
+    "total_books_sold": 2,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Macedonia",
+    "language_code": "jpn",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Macedonia",
+    "language_code": "por",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Madagascar",
+    "language_code": "eng",
+    "num_books": 307,
+    "total_books_sold": 313,
+    "avg_books_sold_per_title": 1.01954397394137
+  },
+  {
+    "country_name": "Madagascar",
+    "language_code": "en-US",
+    "num_books": 44,
+    "total_books_sold": 45,
+    "avg_books_sold_per_title": 1.02272727272727
+  },
+  {
+    "country_name": "Madagascar",
+    "language_code": "spa",
+    "num_books": 8,
+    "total_books_sold": 8,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Madagascar",
+    "language_code": "en-GB",
+    "num_books": 6,
+    "total_books_sold": 6,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Madagascar",
+    "language_code": "ger",
+    "num_books": 4,
+    "total_books_sold": 4,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Madagascar",
+    "language_code": "fre",
+    "num_books": 2,
+    "total_books_sold": 2,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Madagascar",
+    "language_code": "grc",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Madagascar",
+    "language_code": "ita",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Madagascar",
+    "language_code": "jpn",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Madagascar",
+    "language_code": "mul",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Madagascar",
+    "language_code": "srp",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Malaysia",
+    "language_code": "eng",
+    "num_books": 280,
+    "total_books_sold": 281,
+    "avg_books_sold_per_title": 1.00357142857143
+  },
+  {
+    "country_name": "Malaysia",
+    "language_code": "en-US",
+    "num_books": 46,
+    "total_books_sold": 46,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Malaysia",
+    "language_code": "en-GB",
+    "num_books": 7,
+    "total_books_sold": 7,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Malaysia",
+    "language_code": "fre",
+    "num_books": 5,
+    "total_books_sold": 5,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Malaysia",
+    "language_code": "spa",
+    "num_books": 4,
+    "total_books_sold": 4,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Malaysia",
+    "language_code": "swe",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Malaysia",
+    "language_code": "zho",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Malaysia",
+    "language_code": "ger",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Malaysia",
+    "language_code": "lat",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Malaysia",
+    "language_code": "mul",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Malaysia",
+    "language_code": "ara",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Mali",
+    "language_code": "eng",
+    "num_books": 103,
+    "total_books_sold": 104,
+    "avg_books_sold_per_title": 1.00970873786408
+  },
+  {
+    "country_name": "Mali",
+    "language_code": "en-US",
+    "num_books": 15,
+    "total_books_sold": 15,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Mali",
+    "language_code": "spa",
+    "num_books": 5,
+    "total_books_sold": 5,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Mali",
+    "language_code": "ger",
+    "num_books": 2,
+    "total_books_sold": 2,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Mali",
+    "language_code": "en-GB",
+    "num_books": 2,
+    "total_books_sold": 2,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Mali",
+    "language_code": "fre",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Mali",
+    "language_code": "en-CA",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Mali",
+    "language_code": "mul",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Mali",
+    "language_code": "swe",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Malta",
+    "language_code": "eng",
+    "num_books": 54,
+    "total_books_sold": 54,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Malta",
+    "language_code": "en-US",
+    "num_books": 8,
+    "total_books_sold": 8,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Malta",
+    "language_code": "spa",
+    "num_books": 3,
+    "total_books_sold": 3,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Malta",
+    "language_code": "ger",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Malta",
+    "language_code": "jpn",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Malta",
+    "language_code": "en-GB",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Mexico",
+    "language_code": "eng",
+    "num_books": 648,
+    "total_books_sold": 660,
+    "avg_books_sold_per_title": 1.01851851851852
+  },
+  {
+    "country_name": "Mexico",
+    "language_code": "en-US",
+    "num_books": 115,
+    "total_books_sold": 118,
+    "avg_books_sold_per_title": 1.02608695652174
+  },
+  {
+    "country_name": "Mexico",
+    "language_code": "en-GB",
+    "num_books": 16,
+    "total_books_sold": 17,
+    "avg_books_sold_per_title": 1.0625
+  },
+  {
+    "country_name": "Mexico",
+    "language_code": "spa",
+    "num_books": 14,
+    "total_books_sold": 15,
+    "avg_books_sold_per_title": 1.07142857142857
+  },
+  {
+    "country_name": "Mexico",
+    "language_code": "ger",
+    "num_books": 9,
+    "total_books_sold": 9,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Mexico",
+    "language_code": "fre",
+    "num_books": 8,
+    "total_books_sold": 8,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Mexico",
+    "language_code": "jpn",
+    "num_books": 5,
+    "total_books_sold": 5,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Mexico",
+    "language_code": "por",
+    "num_books": 4,
+    "total_books_sold": 4,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Mexico",
+    "language_code": "rus",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Mexico",
+    "language_code": "grc",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Mexico",
+    "language_code": "en-CA",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Micronesia",
+    "language_code": "eng",
+    "num_books": 82,
+    "total_books_sold": 83,
+    "avg_books_sold_per_title": 1.01219512195122
+  },
+  {
+    "country_name": "Micronesia",
+    "language_code": "en-US",
+    "num_books": 13,
+    "total_books_sold": 13,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Micronesia",
+    "language_code": "spa",
+    "num_books": 6,
+    "total_books_sold": 6,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Micronesia",
+    "language_code": "fre",
+    "num_books": 2,
+    "total_books_sold": 2,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Micronesia",
+    "language_code": "en-GB",
+    "num_books": 2,
+    "total_books_sold": 2,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Micronesia",
+    "language_code": "jpn",
+    "num_books": 2,
+    "total_books_sold": 2,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Micronesia",
+    "language_code": "ger",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Moldova",
+    "language_code": "eng",
+    "num_books": 91,
+    "total_books_sold": 92,
+    "avg_books_sold_per_title": 1.01098901098901
+  },
+  {
+    "country_name": "Moldova",
+    "language_code": "en-US",
+    "num_books": 12,
+    "total_books_sold": 12,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Moldova",
+    "language_code": "en-GB",
+    "num_books": 5,
+    "total_books_sold": 5,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Moldova",
+    "language_code": "fre",
+    "num_books": 2,
+    "total_books_sold": 2,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Moldova",
+    "language_code": "ger",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Moldova",
+    "language_code": "jpn",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Moldova",
+    "language_code": "en-CA",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Mongolia",
+    "language_code": "eng",
+    "num_books": 234,
+    "total_books_sold": 235,
+    "avg_books_sold_per_title": 1.0042735042735
+  },
+  {
+    "country_name": "Mongolia",
+    "language_code": "en-US",
+    "num_books": 33,
+    "total_books_sold": 33,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Mongolia",
+    "language_code": "en-GB",
+    "num_books": 11,
+    "total_books_sold": 11,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Mongolia",
+    "language_code": "spa",
+    "num_books": 5,
+    "total_books_sold": 5,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Mongolia",
+    "language_code": "ger",
+    "num_books": 5,
+    "total_books_sold": 5,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Mongolia",
+    "language_code": "fre",
+    "num_books": 4,
+    "total_books_sold": 4,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Mongolia",
+    "language_code": "por",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Montenegro",
+    "language_code": "eng",
+    "num_books": 90,
+    "total_books_sold": 90,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Montenegro",
+    "language_code": "en-US",
+    "num_books": 16,
+    "total_books_sold": 16,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Montenegro",
+    "language_code": "fre",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Montenegro",
+    "language_code": "ita",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Montenegro",
+    "language_code": "mul",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Morocco",
+    "language_code": "eng",
+    "num_books": 114,
+    "total_books_sold": 116,
+    "avg_books_sold_per_title": 1.01754385964912
+  },
+  {
+    "country_name": "Morocco",
+    "language_code": "en-US",
+    "num_books": 14,
+    "total_books_sold": 14,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Morocco",
+    "language_code": "mul",
+    "num_books": 2,
+    "total_books_sold": 2,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Morocco",
+    "language_code": "spa",
+    "num_books": 2,
+    "total_books_sold": 2,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Morocco",
+    "language_code": "ger",
+    "num_books": 2,
+    "total_books_sold": 2,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Morocco",
+    "language_code": "ita",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Morocco",
+    "language_code": "fre",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Morocco",
+    "language_code": "en-GB",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Myanmar",
+    "language_code": "eng",
+    "num_books": 79,
+    "total_books_sold": 79,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Myanmar",
+    "language_code": "en-US",
+    "num_books": 7,
+    "total_books_sold": 7,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Myanmar",
+    "language_code": "spa",
+    "num_books": 4,
+    "total_books_sold": 4,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Myanmar",
+    "language_code": "zho",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Myanmar",
+    "language_code": "en-GB",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Myanmar",
+    "language_code": "ger",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Myanmar",
+    "language_code": "grc",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Myanmar",
+    "language_code": "jpn",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Namibia",
+    "language_code": "eng",
+    "num_books": 75,
+    "total_books_sold": 75,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Namibia",
+    "language_code": "en-US",
+    "num_books": 9,
+    "total_books_sold": 9,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Namibia",
+    "language_code": "ger",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Namibia",
+    "language_code": "spa",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Nepal",
+    "language_code": "eng",
+    "num_books": 42,
+    "total_books_sold": 42,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Nepal",
+    "language_code": "en-US",
+    "num_books": 9,
+    "total_books_sold": 10,
+    "avg_books_sold_per_title": 1.11111111111111
+  },
+  {
+    "country_name": "Nepal",
+    "language_code": "ger",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Nepal",
+    "language_code": "jpn",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Nepal",
+    "language_code": "por",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Netherlands",
+    "language_code": "eng",
+    "num_books": 204,
+    "total_books_sold": 208,
+    "avg_books_sold_per_title": 1.01960784313725
+  },
+  {
+    "country_name": "Netherlands",
+    "language_code": "en-US",
+    "num_books": 25,
+    "total_books_sold": 25,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Netherlands",
+    "language_code": "fre",
+    "num_books": 4,
+    "total_books_sold": 4,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Netherlands",
+    "language_code": "en-GB",
+    "num_books": 3,
+    "total_books_sold": 4,
+    "avg_books_sold_per_title": 1.33333333333333
+  },
+  {
+    "country_name": "Netherlands",
+    "language_code": "ger",
+    "num_books": 2,
+    "total_books_sold": 2,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Netherlands",
+    "language_code": "jpn",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Netherlands",
+    "language_code": "mul",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Netherlands",
+    "language_code": "spa",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Netherlands",
+    "language_code": "wel",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "New Zealand",
+    "language_code": "eng",
+    "num_books": 200,
+    "total_books_sold": 202,
+    "avg_books_sold_per_title": 1.01
+  },
+  {
+    "country_name": "New Zealand",
+    "language_code": "en-US",
+    "num_books": 29,
+    "total_books_sold": 29,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "New Zealand",
+    "language_code": "en-GB",
+    "num_books": 7,
+    "total_books_sold": 7,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "New Zealand",
+    "language_code": "fre",
+    "num_books": 2,
+    "total_books_sold": 2,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "New Zealand",
+    "language_code": "grc",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "New Zealand",
+    "language_code": "jpn",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "New Zealand",
+    "language_code": "rus",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "New Zealand",
+    "language_code": "spa",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Nigeria",
+    "language_code": "eng",
+    "num_books": 736,
+    "total_books_sold": 764,
+    "avg_books_sold_per_title": 1.03804347826087
+  },
+  {
+    "country_name": "Nigeria",
+    "language_code": "en-US",
+    "num_books": 112,
+    "total_books_sold": 115,
+    "avg_books_sold_per_title": 1.02678571428571
+  },
+  {
+    "country_name": "Nigeria",
+    "language_code": "spa",
+    "num_books": 17,
+    "total_books_sold": 19,
+    "avg_books_sold_per_title": 1.11764705882353
+  },
+  {
+    "country_name": "Nigeria",
+    "language_code": "fre",
+    "num_books": 17,
+    "total_books_sold": 17,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Nigeria",
+    "language_code": "en-GB",
+    "num_books": 16,
+    "total_books_sold": 16,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Nigeria",
+    "language_code": "ger",
+    "num_books": 3,
+    "total_books_sold": 3,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Nigeria",
+    "language_code": "ita",
+    "num_books": 3,
+    "total_books_sold": 3,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Nigeria",
+    "language_code": "jpn",
+    "num_books": 3,
+    "total_books_sold": 3,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Nigeria",
+    "language_code": "por",
+    "num_books": 2,
+    "total_books_sold": 2,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Nigeria",
+    "language_code": "grc",
+    "num_books": 2,
+    "total_books_sold": 2,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Nigeria",
+    "language_code": "rus",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Nigeria",
+    "language_code": "mul",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "North Korea",
+    "language_code": "eng",
+    "num_books": 54,
+    "total_books_sold": 54,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "North Korea",
+    "language_code": "en-US",
+    "num_books": 7,
+    "total_books_sold": 7,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "North Korea",
+    "language_code": "en-GB",
+    "num_books": 2,
+    "total_books_sold": 2,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "North Korea",
+    "language_code": "spa",
+    "num_books": 2,
+    "total_books_sold": 2,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "North Korea",
+    "language_code": "fre",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "North Korea",
+    "language_code": "ger",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "North Korea",
+    "language_code": "en-CA",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Norway",
+    "language_code": "eng",
+    "num_books": 289,
+    "total_books_sold": 291,
+    "avg_books_sold_per_title": 1.00692041522491
+  },
+  {
+    "country_name": "Norway",
+    "language_code": "en-US",
+    "num_books": 42,
+    "total_books_sold": 44,
+    "avg_books_sold_per_title": 1.04761904761905
+  },
+  {
+    "country_name": "Norway",
+    "language_code": "fre",
+    "num_books": 9,
+    "total_books_sold": 9,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Norway",
+    "language_code": "ger",
+    "num_books": 5,
+    "total_books_sold": 5,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Norway",
+    "language_code": "spa",
+    "num_books": 5,
+    "total_books_sold": 5,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Norway",
+    "language_code": "zho",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Norway",
+    "language_code": "en-GB",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Norway",
+    "language_code": "ita",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Norway",
+    "language_code": "jpn",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Norway",
+    "language_code": "nl",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Pakistan",
+    "language_code": "eng",
+    "num_books": 243,
+    "total_books_sold": 243,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Pakistan",
+    "language_code": "en-US",
+    "num_books": 39,
+    "total_books_sold": 39,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Pakistan",
+    "language_code": "spa",
+    "num_books": 5,
+    "total_books_sold": 5,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Pakistan",
+    "language_code": "fre",
+    "num_books": 4,
+    "total_books_sold": 4,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Pakistan",
+    "language_code": "ger",
+    "num_books": 4,
+    "total_books_sold": 4,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Pakistan",
+    "language_code": "jpn",
+    "num_books": 3,
+    "total_books_sold": 3,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Pakistan",
+    "language_code": "en-GB",
+    "num_books": 3,
+    "total_books_sold": 3,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Pakistan",
+    "language_code": "mul",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Pakistan",
+    "language_code": "por",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Pakistan",
+    "language_code": "srp",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Palestine",
+    "language_code": "eng",
+    "num_books": 81,
+    "total_books_sold": 81,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Palestine",
+    "language_code": "en-US",
+    "num_books": 10,
+    "total_books_sold": 10,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Palestine",
+    "language_code": "en-GB",
+    "num_books": 2,
+    "total_books_sold": 2,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Palestine",
+    "language_code": "fre",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Palestine",
+    "language_code": "jpn",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Palestine",
+    "language_code": "mul",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Palestine",
+    "language_code": "spa",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Panama",
+    "language_code": "eng",
+    "num_books": 200,
+    "total_books_sold": 201,
+    "avg_books_sold_per_title": 1.005
+  },
+  {
+    "country_name": "Panama",
+    "language_code": "en-US",
+    "num_books": 36,
+    "total_books_sold": 37,
+    "avg_books_sold_per_title": 1.02777777777778
+  },
+  {
+    "country_name": "Panama",
+    "language_code": "fre",
+    "num_books": 5,
+    "total_books_sold": 5,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Panama",
+    "language_code": "spa",
+    "num_books": 5,
+    "total_books_sold": 5,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Panama",
+    "language_code": "en-GB",
+    "num_books": 5,
+    "total_books_sold": 5,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Panama",
+    "language_code": "ger",
+    "num_books": 2,
+    "total_books_sold": 2,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Panama",
+    "language_code": "ita",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Panama",
+    "language_code": "jpn",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Paraguay",
+    "language_code": "eng",
+    "num_books": 33,
+    "total_books_sold": 33,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Paraguay",
+    "language_code": "en-US",
+    "num_books": 5,
+    "total_books_sold": 5,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Paraguay",
+    "language_code": "fre",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Paraguay",
+    "language_code": "ger",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Paraguay",
+    "language_code": "en-GB",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Peru",
+    "language_code": "eng",
+    "num_books": 1281,
+    "total_books_sold": 1399,
+    "avg_books_sold_per_title": 1.09211553473849
+  },
+  {
+    "country_name": "Peru",
+    "language_code": "en-US",
+    "num_books": 189,
+    "total_books_sold": 208,
+    "avg_books_sold_per_title": 1.1005291005291
+  },
+  {
+    "country_name": "Peru",
+    "language_code": "en-GB",
+    "num_books": 36,
+    "total_books_sold": 37,
+    "avg_books_sold_per_title": 1.02777777777778
+  },
+  {
+    "country_name": "Peru",
+    "language_code": "spa",
+    "num_books": 31,
+    "total_books_sold": 31,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Peru",
+    "language_code": "fre",
+    "num_books": 21,
+    "total_books_sold": 24,
+    "avg_books_sold_per_title": 1.14285714285714
+  },
+  {
+    "country_name": "Peru",
+    "language_code": "ger",
+    "num_books": 11,
+    "total_books_sold": 12,
+    "avg_books_sold_per_title": 1.09090909090909
+  },
+  {
+    "country_name": "Peru",
+    "language_code": "jpn",
+    "num_books": 5,
+    "total_books_sold": 6,
+    "avg_books_sold_per_title": 1.2
+  },
+  {
+    "country_name": "Peru",
+    "language_code": "mul",
+    "num_books": 4,
+    "total_books_sold": 4,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Peru",
+    "language_code": "zho",
+    "num_books": 2,
+    "total_books_sold": 3,
+    "avg_books_sold_per_title": 1.5
+  },
+  {
+    "country_name": "Peru",
+    "language_code": "por",
+    "num_books": 2,
+    "total_books_sold": 2,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Peru",
+    "language_code": "rus",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Peru",
+    "language_code": "enm",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Peru",
+    "language_code": "glg",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Peru",
+    "language_code": "en-CA",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Philippines",
+    "language_code": "eng",
+    "num_books": 1992,
+    "total_books_sold": 2303,
+    "avg_books_sold_per_title": 1.15612449799197
+  },
+  {
+    "country_name": "Philippines",
+    "language_code": "en-US",
+    "num_books": 322,
+    "total_books_sold": 374,
+    "avg_books_sold_per_title": 1.16149068322981
+  },
+  {
+    "country_name": "Philippines",
+    "language_code": "spa",
+    "num_books": 56,
+    "total_books_sold": 61,
+    "avg_books_sold_per_title": 1.08928571428571
+  },
+  {
+    "country_name": "Philippines",
+    "language_code": "en-GB",
+    "num_books": 39,
+    "total_books_sold": 48,
+    "avg_books_sold_per_title": 1.23076923076923
+  },
+  {
+    "country_name": "Philippines",
+    "language_code": "fre",
+    "num_books": 33,
+    "total_books_sold": 40,
+    "avg_books_sold_per_title": 1.21212121212121
+  },
+  {
+    "country_name": "Philippines",
+    "language_code": "ger",
+    "num_books": 26,
+    "total_books_sold": 28,
+    "avg_books_sold_per_title": 1.07692307692308
+  },
+  {
+    "country_name": "Philippines",
+    "language_code": "jpn",
+    "num_books": 11,
+    "total_books_sold": 16,
+    "avg_books_sold_per_title": 1.45454545454545
+  },
+  {
+    "country_name": "Philippines",
+    "language_code": "mul",
+    "num_books": 8,
+    "total_books_sold": 8,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Philippines",
+    "language_code": "grc",
+    "num_books": 6,
+    "total_books_sold": 7,
+    "avg_books_sold_per_title": 1.16666666666667
+  },
+  {
+    "country_name": "Philippines",
+    "language_code": "en-CA",
+    "num_books": 4,
+    "total_books_sold": 5,
+    "avg_books_sold_per_title": 1.25
+  },
+  {
+    "country_name": "Philippines",
+    "language_code": "zho",
+    "num_books": 4,
+    "total_books_sold": 4,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Philippines",
+    "language_code": "por",
+    "num_books": 3,
+    "total_books_sold": 3,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Philippines",
+    "language_code": "rus",
+    "num_books": 2,
+    "total_books_sold": 2,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Philippines",
+    "language_code": "srp",
+    "num_books": 1,
+    "total_books_sold": 2,
+    "avg_books_sold_per_title": 2
+  },
+  {
+    "country_name": "Philippines",
+    "language_code": "swe",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Philippines",
+    "language_code": "tur",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Philippines",
+    "language_code": "ita",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Philippines",
+    "language_code": "gla",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Philippines",
+    "language_code": "ale",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Poland",
+    "language_code": "eng",
+    "num_books": 2005,
+    "total_books_sold": 2256,
+    "avg_books_sold_per_title": 1.12518703241895
+  },
+  {
+    "country_name": "Poland",
+    "language_code": "en-US",
+    "num_books": 295,
+    "total_books_sold": 327,
+    "avg_books_sold_per_title": 1.10847457627119
+  },
+  {
+    "country_name": "Poland",
+    "language_code": "en-GB",
+    "num_books": 62,
+    "total_books_sold": 66,
+    "avg_books_sold_per_title": 1.06451612903226
+  },
+  {
+    "country_name": "Poland",
+    "language_code": "spa",
+    "num_books": 58,
+    "total_books_sold": 61,
+    "avg_books_sold_per_title": 1.05172413793103
+  },
+  {
+    "country_name": "Poland",
+    "language_code": "fre",
+    "num_books": 33,
+    "total_books_sold": 38,
+    "avg_books_sold_per_title": 1.15151515151515
+  },
+  {
+    "country_name": "Poland",
+    "language_code": "ger",
+    "num_books": 19,
+    "total_books_sold": 23,
+    "avg_books_sold_per_title": 1.21052631578947
+  },
+  {
+    "country_name": "Poland",
+    "language_code": "jpn",
+    "num_books": 11,
+    "total_books_sold": 12,
+    "avg_books_sold_per_title": 1.09090909090909
+  },
+  {
+    "country_name": "Poland",
+    "language_code": "mul",
+    "num_books": 5,
+    "total_books_sold": 5,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Poland",
+    "language_code": "grc",
+    "num_books": 3,
+    "total_books_sold": 4,
+    "avg_books_sold_per_title": 1.33333333333333
+  },
+  {
+    "country_name": "Poland",
+    "language_code": "ita",
+    "num_books": 2,
+    "total_books_sold": 3,
+    "avg_books_sold_per_title": 1.5
+  },
+  {
+    "country_name": "Poland",
+    "language_code": "zho",
+    "num_books": 3,
+    "total_books_sold": 3,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Poland",
+    "language_code": "por",
+    "num_books": 2,
+    "total_books_sold": 3,
+    "avg_books_sold_per_title": 1.5
+  },
+  {
+    "country_name": "Poland",
+    "language_code": "nl",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Poland",
+    "language_code": "srp",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Poland",
+    "language_code": "lat",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Poland",
+    "language_code": "msa",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Poland",
+    "language_code": "en-CA",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Portugal",
+    "language_code": "eng",
+    "num_books": 1706,
+    "total_books_sold": 1906,
+    "avg_books_sold_per_title": 1.11723329425557
+  },
+  {
+    "country_name": "Portugal",
+    "language_code": "en-US",
+    "num_books": 267,
+    "total_books_sold": 304,
+    "avg_books_sold_per_title": 1.13857677902622
+  },
+  {
+    "country_name": "Portugal",
+    "language_code": "en-GB",
+    "num_books": 49,
+    "total_books_sold": 57,
+    "avg_books_sold_per_title": 1.16326530612245
+  },
+  {
+    "country_name": "Portugal",
+    "language_code": "spa",
+    "num_books": 39,
+    "total_books_sold": 42,
+    "avg_books_sold_per_title": 1.07692307692308
+  },
+  {
+    "country_name": "Portugal",
+    "language_code": "ger",
+    "num_books": 20,
+    "total_books_sold": 24,
+    "avg_books_sold_per_title": 1.2
+  },
+  {
+    "country_name": "Portugal",
+    "language_code": "fre",
+    "num_books": 21,
+    "total_books_sold": 23,
+    "avg_books_sold_per_title": 1.0952380952381
+  },
+  {
+    "country_name": "Portugal",
+    "language_code": "jpn",
+    "num_books": 10,
+    "total_books_sold": 10,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Portugal",
+    "language_code": "grc",
+    "num_books": 4,
+    "total_books_sold": 4,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Portugal",
+    "language_code": "mul",
+    "num_books": 3,
+    "total_books_sold": 4,
+    "avg_books_sold_per_title": 1.33333333333333
+  },
+  {
+    "country_name": "Portugal",
+    "language_code": "en-CA",
+    "num_books": 2,
+    "total_books_sold": 3,
+    "avg_books_sold_per_title": 1.5
+  },
+  {
+    "country_name": "Portugal",
+    "language_code": "zho",
+    "num_books": 2,
+    "total_books_sold": 2,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Portugal",
+    "language_code": "ita",
+    "num_books": 2,
+    "total_books_sold": 2,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Portugal",
+    "language_code": "lat",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Portugal",
+    "language_code": "por",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Portugal",
+    "language_code": "enm",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Portugal",
+    "language_code": "glg",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Russia",
+    "language_code": "eng",
+    "num_books": 2934,
+    "total_books_sold": 3503,
+    "avg_books_sold_per_title": 1.19393319700068
+  },
+  {
+    "country_name": "Russia",
+    "language_code": "en-US",
+    "num_books": 451,
+    "total_books_sold": 542,
+    "avg_books_sold_per_title": 1.20177383592018
+  },
+  {
+    "country_name": "Russia",
+    "language_code": "spa",
+    "num_books": 80,
+    "total_books_sold": 97,
+    "avg_books_sold_per_title": 1.2125
+  },
+  {
+    "country_name": "Russia",
+    "language_code": "en-GB",
+    "num_books": 75,
+    "total_books_sold": 86,
+    "avg_books_sold_per_title": 1.14666666666667
+  },
+  {
+    "country_name": "Russia",
+    "language_code": "fre",
+    "num_books": 50,
+    "total_books_sold": 62,
+    "avg_books_sold_per_title": 1.24
+  },
+  {
+    "country_name": "Russia",
+    "language_code": "ger",
+    "num_books": 41,
+    "total_books_sold": 49,
+    "avg_books_sold_per_title": 1.19512195121951
+  },
+  {
+    "country_name": "Russia",
+    "language_code": "jpn",
+    "num_books": 14,
+    "total_books_sold": 15,
+    "avg_books_sold_per_title": 1.07142857142857
+  },
+  {
+    "country_name": "Russia",
+    "language_code": "mul",
+    "num_books": 5,
+    "total_books_sold": 6,
+    "avg_books_sold_per_title": 1.2
+  },
+  {
+    "country_name": "Russia",
+    "language_code": "zho",
+    "num_books": 4,
+    "total_books_sold": 6,
+    "avg_books_sold_per_title": 1.5
+  },
+  {
+    "country_name": "Russia",
+    "language_code": "grc",
+    "num_books": 4,
+    "total_books_sold": 5,
+    "avg_books_sold_per_title": 1.25
+  },
+  {
+    "country_name": "Russia",
+    "language_code": "ita",
+    "num_books": 2,
+    "total_books_sold": 3,
+    "avg_books_sold_per_title": 1.5
+  },
+  {
+    "country_name": "Russia",
+    "language_code": "lat",
+    "num_books": 2,
+    "total_books_sold": 3,
+    "avg_books_sold_per_title": 1.5
+  },
+  {
+    "country_name": "Russia",
+    "language_code": "por",
+    "num_books": 3,
+    "total_books_sold": 3,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Russia",
+    "language_code": "rus",
+    "num_books": 2,
+    "total_books_sold": 3,
+    "avg_books_sold_per_title": 1.5
+  },
+  {
+    "country_name": "Russia",
+    "language_code": "en-CA",
+    "num_books": 2,
+    "total_books_sold": 2,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Russia",
+    "language_code": "glg",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Russia",
+    "language_code": "swe",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Russia",
+    "language_code": "tur",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Russia",
+    "language_code": "nor",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Rwanda",
+    "language_code": "eng",
+    "num_books": 62,
+    "total_books_sold": 62,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Rwanda",
+    "language_code": "en-US",
+    "num_books": 12,
+    "total_books_sold": 12,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Rwanda",
+    "language_code": "spa",
+    "num_books": 2,
+    "total_books_sold": 2,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Rwanda",
+    "language_code": "ger",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Rwanda",
+    "language_code": "en-GB",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Samoa",
+    "language_code": "eng",
+    "num_books": 55,
+    "total_books_sold": 55,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Samoa",
+    "language_code": "en-US",
+    "num_books": 6,
+    "total_books_sold": 6,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Samoa",
+    "language_code": "spa",
+    "num_books": 2,
+    "total_books_sold": 2,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Samoa",
+    "language_code": "zho",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Samoa",
+    "language_code": "ger",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Serbia",
+    "language_code": "eng",
+    "num_books": 506,
+    "total_books_sold": 514,
+    "avg_books_sold_per_title": 1.01581027667984
+  },
+  {
+    "country_name": "Serbia",
+    "language_code": "en-US",
+    "num_books": 89,
+    "total_books_sold": 91,
+    "avg_books_sold_per_title": 1.02247191011236
+  },
+  {
+    "country_name": "Serbia",
+    "language_code": "spa",
+    "num_books": 12,
+    "total_books_sold": 13,
+    "avg_books_sold_per_title": 1.08333333333333
+  },
+  {
+    "country_name": "Serbia",
+    "language_code": "en-GB",
+    "num_books": 10,
+    "total_books_sold": 11,
+    "avg_books_sold_per_title": 1.1
+  },
+  {
+    "country_name": "Serbia",
+    "language_code": "ger",
+    "num_books": 10,
+    "total_books_sold": 11,
+    "avg_books_sold_per_title": 1.1
+  },
+  {
+    "country_name": "Serbia",
+    "language_code": "fre",
+    "num_books": 9,
+    "total_books_sold": 9,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Serbia",
+    "language_code": "mul",
+    "num_books": 2,
+    "total_books_sold": 2,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Serbia",
+    "language_code": "en-CA",
+    "num_books": 2,
+    "total_books_sold": 2,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Serbia",
+    "language_code": "grc",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Serbia",
+    "language_code": "ita",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Serbia",
+    "language_code": "jpn",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Sierra Leone",
+    "language_code": "eng",
+    "num_books": 127,
+    "total_books_sold": 128,
+    "avg_books_sold_per_title": 1.00787401574803
+  },
+  {
+    "country_name": "Sierra Leone",
+    "language_code": "en-US",
+    "num_books": 17,
+    "total_books_sold": 17,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Sierra Leone",
+    "language_code": "spa",
+    "num_books": 4,
+    "total_books_sold": 4,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Sierra Leone",
+    "language_code": "fre",
+    "num_books": 3,
+    "total_books_sold": 3,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Sierra Leone",
+    "language_code": "en-GB",
+    "num_books": 2,
+    "total_books_sold": 2,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Sierra Leone",
+    "language_code": "ger",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Sierra Leone",
+    "language_code": "gla",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Sierra Leone",
+    "language_code": "lat",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Slovakia",
+    "language_code": "eng",
+    "num_books": 10,
+    "total_books_sold": 10,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Slovakia",
+    "language_code": "en-US",
+    "num_books": 2,
+    "total_books_sold": 2,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Slovakia",
+    "language_code": "en-GB",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Slovenia",
+    "language_code": "eng",
+    "num_books": 188,
+    "total_books_sold": 190,
+    "avg_books_sold_per_title": 1.01063829787234
+  },
+  {
+    "country_name": "Slovenia",
+    "language_code": "en-US",
+    "num_books": 23,
+    "total_books_sold": 23,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Slovenia",
+    "language_code": "en-GB",
+    "num_books": 5,
+    "total_books_sold": 5,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Slovenia",
+    "language_code": "spa",
+    "num_books": 4,
+    "total_books_sold": 4,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Slovenia",
+    "language_code": "fre",
+    "num_books": 3,
+    "total_books_sold": 3,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Slovenia",
+    "language_code": "ger",
+    "num_books": 3,
+    "total_books_sold": 3,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Slovenia",
+    "language_code": "por",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "South Africa",
+    "language_code": "eng",
+    "num_books": 303,
+    "total_books_sold": 305,
+    "avg_books_sold_per_title": 1.00660066006601
+  },
+  {
+    "country_name": "South Africa",
+    "language_code": "en-US",
+    "num_books": 37,
+    "total_books_sold": 37,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "South Africa",
+    "language_code": "en-GB",
+    "num_books": 7,
+    "total_books_sold": 7,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "South Africa",
+    "language_code": "spa",
+    "num_books": 5,
+    "total_books_sold": 5,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "South Africa",
+    "language_code": "fre",
+    "num_books": 4,
+    "total_books_sold": 4,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "South Africa",
+    "language_code": "ger",
+    "num_books": 3,
+    "total_books_sold": 3,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "South Africa",
+    "language_code": "grc",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "South Africa",
+    "language_code": "jpn",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "South Africa",
+    "language_code": "mul",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "South Africa",
+    "language_code": "por",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "South Korea",
+    "language_code": "eng",
+    "num_books": 94,
+    "total_books_sold": 95,
+    "avg_books_sold_per_title": 1.01063829787234
+  },
+  {
+    "country_name": "South Korea",
+    "language_code": "en-US",
+    "num_books": 13,
+    "total_books_sold": 13,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "South Korea",
+    "language_code": "en-GB",
+    "num_books": 6,
+    "total_books_sold": 6,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "South Korea",
+    "language_code": "spa",
+    "num_books": 2,
+    "total_books_sold": 2,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "South Korea",
+    "language_code": "fre",
+    "num_books": 2,
+    "total_books_sold": 2,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "South Korea",
+    "language_code": "ger",
+    "num_books": 2,
+    "total_books_sold": 2,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "South Korea",
+    "language_code": "grc",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Spain",
+    "language_code": "eng",
+    "num_books": 76,
+    "total_books_sold": 76,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Spain",
+    "language_code": "en-US",
+    "num_books": 9,
+    "total_books_sold": 9,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Spain",
+    "language_code": "en-GB",
+    "num_books": 3,
+    "total_books_sold": 3,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Spain",
+    "language_code": "ger",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Spain",
+    "language_code": "rus",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Spain",
+    "language_code": "spa",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Spain",
+    "language_code": "srp",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Sweden",
+    "language_code": "eng",
+    "num_books": 1393,
+    "total_books_sold": 1551,
+    "avg_books_sold_per_title": 1.11342426417803
+  },
+  {
+    "country_name": "Sweden",
+    "language_code": "en-US",
+    "num_books": 251,
+    "total_books_sold": 281,
+    "avg_books_sold_per_title": 1.1195219123506
+  },
+  {
+    "country_name": "Sweden",
+    "language_code": "en-GB",
+    "num_books": 31,
+    "total_books_sold": 33,
+    "avg_books_sold_per_title": 1.06451612903226
+  },
+  {
+    "country_name": "Sweden",
+    "language_code": "spa",
+    "num_books": 28,
+    "total_books_sold": 30,
+    "avg_books_sold_per_title": 1.07142857142857
+  },
+  {
+    "country_name": "Sweden",
+    "language_code": "fre",
+    "num_books": 18,
+    "total_books_sold": 21,
+    "avg_books_sold_per_title": 1.16666666666667
+  },
+  {
+    "country_name": "Sweden",
+    "language_code": "ger",
+    "num_books": 12,
+    "total_books_sold": 14,
+    "avg_books_sold_per_title": 1.16666666666667
+  },
+  {
+    "country_name": "Sweden",
+    "language_code": "jpn",
+    "num_books": 7,
+    "total_books_sold": 8,
+    "avg_books_sold_per_title": 1.14285714285714
+  },
+  {
+    "country_name": "Sweden",
+    "language_code": "zho",
+    "num_books": 3,
+    "total_books_sold": 4,
+    "avg_books_sold_per_title": 1.33333333333333
+  },
+  {
+    "country_name": "Sweden",
+    "language_code": "mul",
+    "num_books": 2,
+    "total_books_sold": 2,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Sweden",
+    "language_code": "grc",
+    "num_books": 2,
+    "total_books_sold": 2,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Sweden",
+    "language_code": "en-CA",
+    "num_books": 1,
+    "total_books_sold": 2,
+    "avg_books_sold_per_title": 2
+  },
+  {
+    "country_name": "Sweden",
+    "language_code": "por",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Sweden",
+    "language_code": "enm",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Syria",
+    "language_code": "eng",
+    "num_books": 278,
+    "total_books_sold": 282,
+    "avg_books_sold_per_title": 1.01438848920863
+  },
+  {
+    "country_name": "Syria",
+    "language_code": "en-US",
+    "num_books": 36,
+    "total_books_sold": 36,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Syria",
+    "language_code": "en-GB",
+    "num_books": 8,
+    "total_books_sold": 8,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Syria",
+    "language_code": "ger",
+    "num_books": 7,
+    "total_books_sold": 7,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Syria",
+    "language_code": "fre",
+    "num_books": 5,
+    "total_books_sold": 5,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Syria",
+    "language_code": "spa",
+    "num_books": 5,
+    "total_books_sold": 5,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Syria",
+    "language_code": "jpn",
+    "num_books": 2,
+    "total_books_sold": 2,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Syria",
+    "language_code": "mul",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Syria",
+    "language_code": "por",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Syria",
+    "language_code": "zho",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Syria",
+    "language_code": "grc",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Syria",
+    "language_code": "en-CA",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Taiwan",
+    "language_code": "eng",
+    "num_books": 69,
+    "total_books_sold": 69,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Taiwan",
+    "language_code": "en-US",
+    "num_books": 9,
+    "total_books_sold": 9,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Taiwan",
+    "language_code": "spa",
+    "num_books": 3,
+    "total_books_sold": 3,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Taiwan",
+    "language_code": "en-GB",
+    "num_books": 2,
+    "total_books_sold": 2,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Tajikistan",
+    "language_code": "eng",
+    "num_books": 144,
+    "total_books_sold": 146,
+    "avg_books_sold_per_title": 1.01388888888889
+  },
+  {
+    "country_name": "Tajikistan",
+    "language_code": "en-US",
+    "num_books": 18,
+    "total_books_sold": 18,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Tajikistan",
+    "language_code": "en-GB",
+    "num_books": 2,
+    "total_books_sold": 3,
+    "avg_books_sold_per_title": 1.5
+  },
+  {
+    "country_name": "Tajikistan",
+    "language_code": "fre",
+    "num_books": 2,
+    "total_books_sold": 2,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Tajikistan",
+    "language_code": "ger",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Tajikistan",
+    "language_code": "jpn",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Tajikistan",
+    "language_code": "spa",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Tanzania",
+    "language_code": "eng",
+    "num_books": 134,
+    "total_books_sold": 136,
+    "avg_books_sold_per_title": 1.01492537313433
+  },
+  {
+    "country_name": "Tanzania",
+    "language_code": "en-US",
+    "num_books": 21,
+    "total_books_sold": 22,
+    "avg_books_sold_per_title": 1.04761904761905
+  },
+  {
+    "country_name": "Tanzania",
+    "language_code": "en-GB",
+    "num_books": 3,
+    "total_books_sold": 3,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Tanzania",
+    "language_code": "fre",
+    "num_books": 2,
+    "total_books_sold": 2,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Tanzania",
+    "language_code": "ger",
+    "num_books": 2,
+    "total_books_sold": 2,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Tanzania",
+    "language_code": "nor",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Tanzania",
+    "language_code": "en-CA",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Thailand",
+    "language_code": "eng",
+    "num_books": 577,
+    "total_books_sold": 590,
+    "avg_books_sold_per_title": 1.02253032928943
+  },
+  {
+    "country_name": "Thailand",
+    "language_code": "en-US",
+    "num_books": 74,
+    "total_books_sold": 78,
+    "avg_books_sold_per_title": 1.05405405405405
+  },
+  {
+    "country_name": "Thailand",
+    "language_code": "en-GB",
+    "num_books": 18,
+    "total_books_sold": 18,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Thailand",
+    "language_code": "spa",
+    "num_books": 13,
+    "total_books_sold": 14,
+    "avg_books_sold_per_title": 1.07692307692308
+  },
+  {
+    "country_name": "Thailand",
+    "language_code": "fre",
+    "num_books": 12,
+    "total_books_sold": 12,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Thailand",
+    "language_code": "ger",
+    "num_books": 10,
+    "total_books_sold": 10,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Thailand",
+    "language_code": "por",
+    "num_books": 2,
+    "total_books_sold": 2,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Thailand",
+    "language_code": "gla",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Thailand",
+    "language_code": "jpn",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Tunisia",
+    "language_code": "eng",
+    "num_books": 352,
+    "total_books_sold": 356,
+    "avg_books_sold_per_title": 1.01136363636364
+  },
+  {
+    "country_name": "Tunisia",
+    "language_code": "en-US",
+    "num_books": 55,
+    "total_books_sold": 55,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Tunisia",
+    "language_code": "fre",
+    "num_books": 7,
+    "total_books_sold": 8,
+    "avg_books_sold_per_title": 1.14285714285714
+  },
+  {
+    "country_name": "Tunisia",
+    "language_code": "en-GB",
+    "num_books": 7,
+    "total_books_sold": 7,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Tunisia",
+    "language_code": "spa",
+    "num_books": 6,
+    "total_books_sold": 6,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Tunisia",
+    "language_code": "ger",
+    "num_books": 5,
+    "total_books_sold": 5,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Tunisia",
+    "language_code": "zho",
+    "num_books": 2,
+    "total_books_sold": 2,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Tunisia",
+    "language_code": "grc",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Tunisia",
+    "language_code": "mul",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Tunisia",
+    "language_code": "ara",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Uganda",
+    "language_code": "eng",
+    "num_books": 21,
+    "total_books_sold": 21,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Uganda",
+    "language_code": "en-US",
+    "num_books": 5,
+    "total_books_sold": 5,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Uganda",
+    "language_code": "spa",
+    "num_books": 2,
+    "total_books_sold": 2,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Uganda",
+    "language_code": "fre",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Ukraine",
+    "language_code": "eng",
+    "num_books": 853,
+    "total_books_sold": 885,
+    "avg_books_sold_per_title": 1.03751465416178
+  },
+  {
+    "country_name": "Ukraine",
+    "language_code": "en-US",
+    "num_books": 120,
+    "total_books_sold": 124,
+    "avg_books_sold_per_title": 1.03333333333333
+  },
+  {
+    "country_name": "Ukraine",
+    "language_code": "en-GB",
+    "num_books": 28,
+    "total_books_sold": 29,
+    "avg_books_sold_per_title": 1.03571428571429
+  },
+  {
+    "country_name": "Ukraine",
+    "language_code": "fre",
+    "num_books": 21,
+    "total_books_sold": 22,
+    "avg_books_sold_per_title": 1.04761904761905
+  },
+  {
+    "country_name": "Ukraine",
+    "language_code": "spa",
+    "num_books": 18,
+    "total_books_sold": 19,
+    "avg_books_sold_per_title": 1.05555555555556
+  },
+  {
+    "country_name": "Ukraine",
+    "language_code": "ger",
+    "num_books": 14,
+    "total_books_sold": 16,
+    "avg_books_sold_per_title": 1.14285714285714
+  },
+  {
+    "country_name": "Ukraine",
+    "language_code": "ita",
+    "num_books": 3,
+    "total_books_sold": 3,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Ukraine",
+    "language_code": "jpn",
+    "num_books": 3,
+    "total_books_sold": 3,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Ukraine",
+    "language_code": "zho",
+    "num_books": 3,
+    "total_books_sold": 3,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Ukraine",
+    "language_code": "mul",
+    "num_books": 1,
+    "total_books_sold": 2,
+    "avg_books_sold_per_title": 2
+  },
+  {
+    "country_name": "Ukraine",
+    "language_code": "por",
+    "num_books": 2,
+    "total_books_sold": 2,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Ukraine",
+    "language_code": "rus",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Ukraine",
+    "language_code": "gla",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Ukraine",
+    "language_code": "grc",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Ukraine",
+    "language_code": "srp",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "United Kingdom",
+    "language_code": "eng",
+    "num_books": 95,
+    "total_books_sold": 95,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "United Kingdom",
+    "language_code": "en-US",
+    "num_books": 18,
+    "total_books_sold": 18,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "United Kingdom",
+    "language_code": "spa",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "United Kingdom",
+    "language_code": "en-GB",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "United States of America",
+    "language_code": "eng",
+    "num_books": 1761,
+    "total_books_sold": 1960,
+    "avg_books_sold_per_title": 1.1130039750142
+  },
+  {
+    "country_name": "United States of America",
+    "language_code": "en-US",
+    "num_books": 297,
+    "total_books_sold": 337,
+    "avg_books_sold_per_title": 1.13468013468013
+  },
+  {
+    "country_name": "United States of America",
+    "language_code": "en-GB",
+    "num_books": 41,
+    "total_books_sold": 43,
+    "avg_books_sold_per_title": 1.04878048780488
+  },
+  {
+    "country_name": "United States of America",
+    "language_code": "spa",
+    "num_books": 35,
+    "total_books_sold": 38,
+    "avg_books_sold_per_title": 1.08571428571429
+  },
+  {
+    "country_name": "United States of America",
+    "language_code": "ger",
+    "num_books": 23,
+    "total_books_sold": 24,
+    "avg_books_sold_per_title": 1.04347826086957
+  },
+  {
+    "country_name": "United States of America",
+    "language_code": "fre",
+    "num_books": 20,
+    "total_books_sold": 23,
+    "avg_books_sold_per_title": 1.15
+  },
+  {
+    "country_name": "United States of America",
+    "language_code": "jpn",
+    "num_books": 14,
+    "total_books_sold": 17,
+    "avg_books_sold_per_title": 1.21428571428571
+  },
+  {
+    "country_name": "United States of America",
+    "language_code": "mul",
+    "num_books": 6,
+    "total_books_sold": 7,
+    "avg_books_sold_per_title": 1.16666666666667
+  },
+  {
+    "country_name": "United States of America",
+    "language_code": "por",
+    "num_books": 4,
+    "total_books_sold": 4,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "United States of America",
+    "language_code": "grc",
+    "num_books": 4,
+    "total_books_sold": 4,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "United States of America",
+    "language_code": "zho",
+    "num_books": 2,
+    "total_books_sold": 2,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "United States of America",
+    "language_code": "srp",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "United States of America",
+    "language_code": "rus",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "United States of America",
+    "language_code": "lat",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "United States of America",
+    "language_code": "ita",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "United States of America",
+    "language_code": "gla",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "United States of America",
+    "language_code": "glg",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "United States of America",
+    "language_code": "enm",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Uzbekistan",
+    "language_code": "eng",
+    "num_books": 140,
+    "total_books_sold": 141,
+    "avg_books_sold_per_title": 1.00714285714286
+  },
+  {
+    "country_name": "Uzbekistan",
+    "language_code": "en-US",
+    "num_books": 13,
+    "total_books_sold": 13,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Uzbekistan",
+    "language_code": "spa",
+    "num_books": 4,
+    "total_books_sold": 4,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Uzbekistan",
+    "language_code": "ger",
+    "num_books": 3,
+    "total_books_sold": 3,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Uzbekistan",
+    "language_code": "fre",
+    "num_books": 2,
+    "total_books_sold": 2,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Uzbekistan",
+    "language_code": "en-GB",
+    "num_books": 2,
+    "total_books_sold": 2,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Uzbekistan",
+    "language_code": "jpn",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Venezuela",
+    "language_code": "eng",
+    "num_books": 77,
+    "total_books_sold": 79,
+    "avg_books_sold_per_title": 1.02597402597403
+  },
+  {
+    "country_name": "Venezuela",
+    "language_code": "en-US",
+    "num_books": 11,
+    "total_books_sold": 11,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Venezuela",
+    "language_code": "en-GB",
+    "num_books": 4,
+    "total_books_sold": 4,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Venezuela",
+    "language_code": "spa",
+    "num_books": 3,
+    "total_books_sold": 3,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Venezuela",
+    "language_code": "fre",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Venezuela",
+    "language_code": "ger",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Venezuela",
+    "language_code": "lat",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Venezuela",
+    "language_code": "mul",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Vietnam",
+    "language_code": "eng",
+    "num_books": 530,
+    "total_books_sold": 559,
+    "avg_books_sold_per_title": 1.05471698113208
+  },
+  {
+    "country_name": "Vietnam",
+    "language_code": "en-US",
+    "num_books": 89,
+    "total_books_sold": 93,
+    "avg_books_sold_per_title": 1.04494382022472
+  },
+  {
+    "country_name": "Vietnam",
+    "language_code": "spa",
+    "num_books": 18,
+    "total_books_sold": 18,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Vietnam",
+    "language_code": "en-GB",
+    "num_books": 11,
+    "total_books_sold": 11,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Vietnam",
+    "language_code": "fre",
+    "num_books": 8,
+    "total_books_sold": 8,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Vietnam",
+    "language_code": "ger",
+    "num_books": 7,
+    "total_books_sold": 7,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Vietnam",
+    "language_code": "jpn",
+    "num_books": 3,
+    "total_books_sold": 3,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Vietnam",
+    "language_code": "mul",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Vietnam",
+    "language_code": "srp",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Yemen",
+    "language_code": "eng",
+    "num_books": 172,
+    "total_books_sold": 176,
+    "avg_books_sold_per_title": 1.02325581395349
+  },
+  {
+    "country_name": "Yemen",
+    "language_code": "en-US",
+    "num_books": 19,
+    "total_books_sold": 19,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Yemen",
+    "language_code": "fre",
+    "num_books": 5,
+    "total_books_sold": 5,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Yemen",
+    "language_code": "spa",
+    "num_books": 5,
+    "total_books_sold": 5,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Yemen",
+    "language_code": "en-GB",
+    "num_books": 3,
+    "total_books_sold": 3,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Yemen",
+    "language_code": "ger",
+    "num_books": 2,
+    "total_books_sold": 2,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Yemen",
+    "language_code": "mul",
+    "num_books": 2,
+    "total_books_sold": 2,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Yemen",
+    "language_code": "srp",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Yemen",
+    "language_code": "zho",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Yemen",
+    "language_code": "gla",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  },
+  {
+    "country_name": "Yemen",
+    "language_code": "jpn",
+    "num_books": 1,
+    "total_books_sold": 1,
+    "avg_books_sold_per_title": 1
+  }
+]

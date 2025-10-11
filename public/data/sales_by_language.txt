@@ -1,0 +1,23 @@
+language_name	num_books	total_books_sold	avg_books_sold_per_title
+Latin	1	2	2
+Swedish	1	2	2
+Russian	2	4	2
+Serbian	1	1	1
+Spanish	139	222	1
+Turkish	1	1	1
+United States English	926	1350	1
+Welsh	1	1	1
+Middle English	3	4	1
+Multiple Languages	12	19	1
+Norwegian	1	1	1
+Portuguese	8	14	1
+British English	142	220	1
+Canadian English	4	5	1
+Chinese	10	14	1
+Dutch	1	1	1
+English	5835	8700	1
+French	96	160	1
+German	65	95	1
+Greek	7	10	1
+Italian	4	5	1
+Japanese	30	41	1
