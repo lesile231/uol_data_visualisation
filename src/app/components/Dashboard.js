@@ -62,10 +62,10 @@ export default function Dashboard() {
 
   if (loading) {
     return (
-      <div className="min-h-screen flex items-center justify-center bg-gray-50">
+      <div className="min-h-screen flex items-center justify-center bg-white">
         <div className="text-center">
-          <div className="animate-spin rounded-full h-16 w-16 border-b-2 border-blue-600 mx-auto"></div>
-          <p className="mt-4 text-gray-600">Loading data...</p>
+          <div className="animate-spin rounded-full h-16 w-16 border-b-2 border-gray-800 mx-auto"></div>
+          <p className="mt-4 text-gray-700 font-serif">Loading data...</p>
         </div>
       </div>
     );
@@ -74,21 +74,24 @@ export default function Dashboard() {
   return (
     <div className="min-h-screen bg-white">
       <div className="container mx-auto px-8 py-12 max-w-7xl">
-        {/* Header */}
-        <header className="mb-12 pb-8 border-b-2 border-gray-900">
-          <h1 className="text-3xl font-serif font-bold text-gray-900 mb-3 tracking-tight">
-            Book Sales Analysis: Comprehensive Data Visualization Study
+        {/* Academic Header */}
+        <div className="border-b-2 border-gray-800 pb-6 mb-12">
+          <h1 className="text-4xl font-serif font-bold text-center mb-3 text-gray-900">
+            Book Sales Data Visualization Analysis
           </h1>
-          <p className="text-base text-gray-700 font-light leading-relaxed">
-            A multi-faceted analysis exploring sales performance, temporal trends, correlations, and geographic distribution
+          <p className="text-center text-gray-600 text-sm font-serif">
+            A Comprehensive Study of Sales Patterns, Trends, and Geographic Distribution
           </p>
-        </header>
+        </div>
 
         {/* Question 1: Bar and Line Chart */}
-        <div className="mb-12 bg-white border border-gray-300 p-8">
-          <h2 className="text-xl font-serif font-bold text-gray-900 mb-2 tracking-tight">
-            Question 1. What are our current sales for the last three months and how does this match expectations?
+        <section className="mb-16 bg-white border-2 border-gray-200 p-10 shadow-sm">
+          <h2 className="text-2xl font-serif font-bold text-gray-900 mb-1 tracking-tight border-b-2 border-gray-300 pb-3">
+            1. Current Sales Performance vs. Expectations
           </h2>
+          <p className="text-sm text-gray-600 font-serif italic mb-6">
+            Research Question: What are our current sales for the last three months and how does this match expectations?
+          </p>
           
           <div className="w-full">
             <BarLineChart 
@@ -123,13 +126,16 @@ export default function Dashboard() {
               </p>
             </div>
           </div>
-        </div>
+        </section>
 
         {/* Question 2: Control Chart */}
-        <div className="mb-12 bg-white border border-gray-300 p-8">
-          <h2 className="text-xl font-serif font-bold text-gray-900 mb-2 tracking-tight">
-            Question 2. Have sales been outside of the expected range any time in the past two years?
+        <section className="mb-16 bg-white border-2 border-gray-200 p-10 shadow-sm">
+          <h2 className="text-2xl font-serif font-bold text-gray-900 mb-1 tracking-tight border-b-2 border-gray-300 pb-3">
+            2. Sales Variability and Control Limits Analysis
           </h2>
+          <p className="text-sm text-gray-600 font-serif italic mb-6">
+            Research Question: Have sales been outside of the expected range any time in the past two years?
+          </p>
           <div className="flex justify-center">
             <ControlChart 
               data={salesControl24}
@@ -165,13 +171,16 @@ export default function Dashboard() {
               </p>
             </div>
           </div>
-        </div>
+        </section>
 
         {/* Question 3: Scatter Plot */}
-        <div className="mb-12 bg-white border border-gray-300 p-8">
-          <h2 className="text-xl font-serif font-bold text-gray-900 mb-2 tracking-tight">
-            Question 3. How do the cost of the book and the number of pages affect the number of books sold?
+        <section className="mb-16 bg-white border-2 border-gray-200 p-10 shadow-sm">
+          <h2 className="text-2xl font-serif font-bold text-gray-900 mb-1 tracking-tight border-b-2 border-gray-300 pb-3">
+            3. Correlation Analysis: Price and Page Count vs. Sales
           </h2>
+          <p className="text-sm text-gray-600 font-serif italic mb-6">
+            Research Question: How do the cost of the book and the number of pages affect the number of books sold?
+          </p>
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
             <div>
               <h3 className="text-base font-serif font-semibold text-gray-900 mb-4">Price vs Sales</h3>
@@ -228,13 +237,16 @@ export default function Dashboard() {
               </p>
             </div>
           </div>
-        </div>
+        </section>
 
         {/* Question 4: Small Multiples */}
-        <div className="mb-12 bg-white border border-gray-300 p-8">
-          <h2 className="text-xl font-serif font-bold text-gray-900 mb-2 tracking-tight">
-            Question 4. What are the factors that affect the total sales of a book?
+        <section className="mb-16 bg-white border-2 border-gray-200 p-10 shadow-sm">
+          <h2 className="text-2xl font-serif font-bold text-gray-900 mb-1 tracking-tight border-b-2 border-gray-300 pb-3">
+            4. Multivariate Analysis of Sales Determinants
           </h2>
+          <p className="text-sm text-gray-600 font-serif italic mb-6">
+            Research Question: What are the factors that affect the total sales of a book?
+          </p>
           <div className="flex justify-center">
             <SmallMultiplesScatter 
               data={booksEnhanced} 
@@ -282,13 +294,16 @@ export default function Dashboard() {
               </p>
             </div>
           </div>
-        </div>
+        </section>
 
         {/* Question 5: Geographic Analysis */}
-        <div className="mb-12 bg-white border border-gray-300 p-8">
-          <h2 className="text-xl font-serif font-bold text-gray-900 mb-2 tracking-tight">
-            Question 5. What geographical areas have the most sales and what are the trends for different countries?
+        <section className="mb-16 bg-white border-2 border-gray-200 p-10 shadow-sm">
+          <h2 className="text-2xl font-serif font-bold text-gray-900 mb-1 tracking-tight border-b-2 border-gray-300 pb-3">
+            5. Geographic Distribution and Temporal Trends
           </h2>
+          <p className="text-sm text-gray-600 font-serif italic mb-6">
+            Research Question: What geographical areas have the most sales and what are the trends for different countries?
+          </p>
           
           {/* Part 1: Choropleth Map */}
           <div className="mb-8">
@@ -344,7 +359,7 @@ export default function Dashboard() {
               </p>
             </div>
           </div>
-        </div>
+        </section>
       </div>
     </div>
   );
